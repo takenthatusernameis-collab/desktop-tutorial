@@ -20,7 +20,7 @@ echo "CAMPAIGN_ID=$CAMPAIGN_ID_VALUE" >> "$GITHUB_ENV"
 echo "CAMPAIGN_STARTED_UTC=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_ENV"
 CAMPAIGN_DUMMY="${CAMPAIGN_DUMMY:-false}"
 
-rsync -a --delete \
+rsync -a --no-owner --no-group --delete \
   --exclude="state/research/" \
   "$EHB_WORKER_DIR/" "$BASE_WORKSPACE/"
 mkdir -p "$BASE_WORKSPACE/state/campaign"
@@ -258,7 +258,7 @@ for index in $(seq 1 10); do
     correction_snapshot="$RUNNER_TEMP/ehb-campaign-agent-${agent_id}-pre-correction"
     rm -rf "$correction_snapshot"
     mkdir -p "$correction_snapshot"
-    if ! rsync -a --delete --exclude="state/campaign/RESULT.md" "$agent_dir/" "$correction_snapshot/"; then
+    if ! rsync -a --no-owner --no-group --delete --exclude="state/campaign/RESULT.md" "$agent_dir/" "$correction_snapshot/"; then
       echo "::error::Could not snapshot Agent $agent_id workspace before result correction; refusing the correction."
       exit 1
     fi
@@ -321,7 +321,7 @@ for index in $(seq 1 10); do
     # Enforce the recovery session's narrow write boundary deterministically:
     # preserve the corrected RESULT.md but restore every other path to its
     # exact pre-correction state, including removal of files created by it.
-    if ! rsync -a --delete --exclude="state/campaign/RESULT.md" "$correction_snapshot/" "$agent_dir/"; then
+    if ! rsync -a --no-owner --no-group --delete --exclude="state/campaign/RESULT.md" "$correction_snapshot/" "$agent_dir/"; then
       echo "::error::Could not restore Agent $agent_id workspace after result correction; aborting to prevent cross-session contamination."
       exit 1
     fi
@@ -412,7 +412,7 @@ done
 
 # Carry the shared research workspace to the outer persistence boundary.
 # Private Kilo session state is not carried; only durable filesystem research state is.
-rsync -a --delete \
+rsync -a --no-owner --no-group --delete \
   --exclude=".git/" \
   --exclude=".github/" \
   --exclude="state/research/" \
