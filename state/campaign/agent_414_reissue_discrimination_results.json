@@ -1,0 +1,1092 @@
+{
+  "session": "agent_414",
+  "campaign": "47007690540:attempt:1",
+  "frozen_anchor": {
+    "my_task_id": "task-414-test-prior-process-intervention-63cf4984f5",
+    "my_campaign": "47007690540:attempt:1",
+    "previous_decision": "IMPROVE",
+    "previous_task_id": "task-418-test-prior-process-intervention-06d20159f5",
+    "anchor_agent": 418,
+    "anchor_task_id": "task-418-test-prior-process-intervention-06d20159f5",
+    "anchor_campaign": "45686027954:attempt:1",
+    "anchor_self_referential": true,
+    "anchor_is_foreign_campaign": true
+  },
+  "template_pool_size": 3,
+  "template_pool": [
+    {
+      "question": "Does the preceding process decision improve the quality or discrimination of the next bounded research action?",
+      "count": 204
+    },
+    {
+      "question": "Did the preceding focused research task produce the predicted learning effect, or did it only create activity?",
+      "count": 165
+    },
+    {
+      "question": "Is current task selection over-favoring already-explored or low-yield directions?",
+      "count": 40
+    }
+  ],
+  "reissue_by_loaded_decision": {
+    "BLANK": {
+      "reissued": 39,
+      "total": 40,
+      "rate": 0.975
+    },
+    "IMPROVE": {
+      "reissued": 146,
+      "total": 146,
+      "rate": 1.0
+    },
+    "REJECT": {
+      "reissued": 42,
+      "total": 42,
+      "rate": 1.0
+    },
+    "RETAIN": {
+      "reissued": 43,
+      "total": 44,
+      "rate": 0.9773
+    },
+    "UNVERIFIED": {
+      "reissued": 136,
+      "total": 137,
+      "rate": 0.9927
+    }
+  },
+  "quality_improve_vs_blank": {
+    "IMPROVE": {
+      "positive": 83,
+      "total": 145,
+      "rate": 0.5724
+    },
+    "BLANK": {
+      "positive": 19,
+      "total": 40,
+      "rate": 0.475
+    },
+    "chi2": 1.2027,
+    "chi2_p": 0.2728,
+    "perm_p": 0.2874,
+    "nperm": 20000
+  },
+  "prior_answers_same_question": [
+    {
+      "agent": 12,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 14,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 16,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 18,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 20,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 22,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 24,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 26,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 28,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 30,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 32,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 34,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 36,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 38,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 40,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 42,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 44,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 46,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 48,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 50,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 52,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 54,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 56,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 58,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 60,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 62,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 64,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 66,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 68,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 70,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 72,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 74,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 76,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 78,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 80,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 82,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 84,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 86,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 88,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 90,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 92,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 94,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 96,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 98,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 100,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 102,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 104,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 106,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 108,
+      "outcome": "NO_NEW_INFORMATION",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 110,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 112,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 114,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 116,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 118,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 120,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 122,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 124,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 126,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 128,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 130,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 132,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 134,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 136,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 138,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 140,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 142,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 144,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 146,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 148,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 150,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 152,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 154,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 156,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 158,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 160,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 162,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 164,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 166,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 168,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 170,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 172,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 174,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 176,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 178,
+      "outcome": "FALSIFIED",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 180,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 182,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 184,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 186,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 188,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 190,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 192,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 194,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 196,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 198,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 200,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 202,
+      "outcome": "NO_NEW_INFORMATION",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 204,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 206,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 208,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 210,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 212,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 214,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 216,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 218,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 220,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 222,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 224,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 226,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 228,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 230,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 232,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 234,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 236,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 238,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 240,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 242,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 244,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 246,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 248,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 250,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 252,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 254,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 256,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 258,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 260,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 262,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 264,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 266,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 268,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 270,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 272,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 274,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 276,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 278,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 280,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 282,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 284,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 286,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 288,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 290,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 292,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 294,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 296,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 298,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 300,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 302,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 304,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 306,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 308,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 310,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 312,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 314,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 316,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 318,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 320,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 322,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 324,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 326,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 328,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 330,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 332,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 334,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 336,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 338,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 340,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 342,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 344,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 346,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 348,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 350,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 352,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 354,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 356,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 358,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 360,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 362,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 364,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 366,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 368,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 370,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 372,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 374,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 376,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 378,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 380,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 382,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 384,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 386,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 388,
+      "outcome": "FALSIFIED",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 390,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 392,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 394,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 396,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 398,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 400,
+      "outcome": "INFRASTRUCTURE_FAILURE",
+      "decision": "UNVERIFIED"
+    },
+    {
+      "agent": 402,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    },
+    {
+      "agent": 404,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 406,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 408,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 410,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "RETAIN"
+    },
+    {
+      "agent": 412,
+      "outcome": "FALSIFIED",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 416,
+      "outcome": "FALSIFIED",
+      "decision": "REJECT"
+    },
+    {
+      "agent": 418,
+      "outcome": "NEW_EVIDENCE",
+      "decision": "IMPROVE"
+    }
+  ],
+  "n_tasks": 409,
+  "n_results": 408
+}

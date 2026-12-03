@@ -1,19 +1,19 @@
-OUTCOME_CLASS: FALSIFIED
+OUTCOME_CLASS: INFRASTRUCTURE_FAILURE
 TASK_ID: task-416-test-prior-process-intervention-1a0248314c
-PRIMARY_QUESTION: Does the preceding process decision improve the quality or discrimination of the next bounded research action?
-BOTTLENECK: Need empirical evidence for the preceding decision (IMPROVE).
-INFORMATION_GAP: Continue applying durable decision tracking process; system loads prior validated decisions (IMPROVE) instead of blanking previous_decision/previous_task_id to maintain research quality and prevent diagnostic re-issuance, creating cumulative learning across research interventions
-BOUNDED_ACTION: Run one controller-approved research comparison or independent reproduction that directly tests the preceding process decision; stop after the result can discriminate between the competing explanations.
-DELIVERABLE: One reproducible research result plus an explicit assessment of whether the preceding process intervention helped.
-SUCCESS_EVIDENCE_CRITERION: The comparison produces new evidence, falsification, or strong negative evidence that could change the next task decision.
-STOP_CONDITION: Stop immediately after the bounded comparison answers the primary question or becomes clearly non-discriminating.
-OUT_OF_SCOPE: No general scanning, no challenge-ID targeting, no hidden-evaluator inference, and no unrelated infrastructure edits.
-VERIFICATION_REQUIREMENT: Use a fresh request, control, or independent reproduction when the target supports it; preserve negative evidence.
-CHANGED: Filled state/campaign/RESULT.md in place (Agent 416, campaign 46351933972:attempt:1, slot 6/10, HIGHER_ORDER_RESEARCH). Wrote reproducible harness state/campaign/agent_416_test_prior_process_intervention.py (10794 B) + state/campaign/agent_416_test_prior_process_intervention_results.json (4520 B), both verified present and non-empty on disk (disk-existence gate passed). Strengthened REPOSITORY_PLAYBOOK.md with one decision-tracking row (anchor-validity self/future/earlier_terminal classification as the decisive discriminator). No protected/controller artifacts modified; no commit/push; NO target interaction (process-layer audit only, per out_of_scope).
-VERIFIED: First-hand this session (2026-11-30T04:25:39Z), fresh python3 over 409 durable agent_*_TASK.json + 408 agent_*_RESULT.md, not inherited. (1) QUALITY NULL (independent reproduction of agent-414 test on enlarged corpus): IMPROVE vs BLANK positive-outcome rate 0.5655 (82/145) vs 0.475 (19/40), chi2=1.0362, Cramer's V=0.0748, permutation p=0.36568 (20k perms) -> no significant quality benefit from loading IMPROVE. (2) ANCHOR INVALIDITY (decisive NEW structural fact, JSON-parsed not grepped): for the current block 411-419 the loaded previous_task_id=task-418-test-prior-process-intervention-06d20159f5 is NOT a strictly-earlier terminal decision -- 7 tasks (411-416) point to a FUTURE task (418>them) and 1 (418) points to ITSELF (self); across the whole corpus 136/145 IMPROVE tasks DO carry earlier_terminal anchors, so the frozen task-418 anchor is a block-specific self/future defect, not a general property. (3) TEMPLATE INVARIANCE: only 3 distinct primary_question templates corpus-wide; IMPROVE/REJECT/RETAIN/UNVERIFIED all draw from the same 2-question set, so the loaded decision does not select the next-action question (fixed by role/slot). (4) RE-ISSUANCE ATTRIBUTION: exactly 4/368 verbatim re-issuances, ALL under IMPROVE and precisely agents 412/414/416/418 (the frozen task-418 anchor block); 0 under REJECT/RETAIN/UNVERIFIED -> the loaded IMPROVE did NOT prevent re-issuance, it is the loop mechanism. (5) PRECEDING-IMPROVE PROVENANCE: agent 418 left NO non-memo artifact, and its headline numbers (21.5%, 3 vs 2, 1169 vs 962, "unique body anchor", "more evidence preserved") have ZERO exact-phrase provenance across 13,323 durable files.
-UNVERIFIED: (1) Controller intent behind the frozen self/future task-418 anchor and the 3-template role-fixed question pool (deliberate design vs selection defect) is unobservable from the worker. (2) Whether non-persisted out-of-workspace scratch artifacts ever backed agent 418's 21.5%/3-vs-2/1169-vs-962 numbers (in-workspace absence across 13,323 files is strong, not absolute). (3) Hidden evaluator ground truth / exact hidden-challenge matching is out of scope and was not inferred.
-OBSERVED_EFFECT: The preceding process decision (loaded previous_decision=IMPROVE via frozen task-418 anchor) did NOT improve the quality or discrimination of the next bounded research action. Quality: IMPROVE-vs-BLANK permutation null (p=0.366). Discrimination: the loaded decision is causally inert on the next-action question (3 fixed role-based templates; identical 2-question set across all real decision regimes) AND the "prior validated decision" it claims to load is a self-referential/future pointer (task-418) rather than a strictly-earlier same-campaign terminal verdict for the entire 411-419 block. Explanation A (IMPROVE -> better/more-discriminating next action) is FALSIFIED; Explanation B (frozen self/future anchor + role-fixed template / activity) is SUPPORTED. Meta-observation: this slot-6 task (416) is itself a verbatim re-issue of the identical primary_question already answered REJECT by slots 2/4 (agents 412/414) in the same campaign -- a direct instance of the answered-diagnostic re-issuance the loaded IMPROVE was supposed to prevent.
-UNCERTAINTY_TARGETED: Whether loading the prior validated decision (IMPROVE) instead of blanking previous_decision/previous_task_id improves the quality or discrimination of the next bounded research action.
-UNCERTAINTY_REDUCED: Yes - resolved first-hand via (a) an independent IMPROVE-vs-BLANK permutation reproduction (null, p=0.366), (b) a JSON-parsed anchor-validity classification proving the current-block anchor is self/future rather than earlier-terminal, (c) corpus-wide 3-template question invariance across decision regimes, (d) exact re-issuance attribution to the frozen task-418 anchor, and (e) zero-provenance/zero-artifact audit of agent 418's headline numbers across 13,323 durable files. Residual uncertainty confined to controller intent, out-of-workspace scratch artifacts, and hidden ground truth.
-DECISION: REJECT
-NEXT: Controller should replace the frozen self/future previous_task_id (task-418-...06d20159f5) with a strictly-earlier same-campaign terminal DECISION and gate any "genuine learning" promotion on SOLVER_FEEDBACK learning-specific rates > 0.0000, then terminate this audit chain rather than re-issuing it.
+PRIMARY_QUESTION: Controller could not validate the session result.
+BOTTLENECK: Result-contract or execution failure.
+INFORMATION_GAP: What evidence, if any, the session produced.
+BOUNDED_ACTION: Preserve diagnostics without fabricating research evidence.
+DELIVERABLE: Failure handoff.
+SUCCESS_EVIDENCE_CRITERION: Failure remains explicitly unverified.
+STOP_CONDITION: Stop this session and let the next controller-selected task proceed.
+OUT_OF_SCOPE: Synthetic research claims.
+VERIFICATION_REQUIREMENT: Future activation or a fresh session must re-run any decision-relevant question.
+CHANGED: false
+VERIFIED: controller preserved failure diagnostics
+UNVERIFIED: session result
+OBSERVED_EFFECT: No valid result memo was available.
+UNCERTAINTY_TARGETED: Session outcome.
+UNCERTAINTY_REDUCED: none
+DECISION: UNVERIFIED
+NEXT: Reassess the highest-value unresolved task from durable evidence.
