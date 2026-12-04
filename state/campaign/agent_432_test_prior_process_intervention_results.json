@@ -1,0 +1,76 @@
+{
+  "agent": 432,
+  "assessment": "The 431 IMPROVE decision did NOT improve next-action discrimination: slot 2 (task 432) is again a meta-process task (PROCESS_INTERVENTION), not the RESEARCH_EFFECT task the 431 rule prescribes. The rule was not applied.",
+  "corroborating_boundary_430_to_431": {
+    "meta_process_immediately_after_infra_failure": true,
+    "note": "431's rule did not exist when the controller selected 431; this boundary is corroborating context for the pattern 431 diagnosed, not a post-issuance violation.",
+    "slot10_outcome_class": "INFRASTRUCTURE_FAILURE",
+    "slot10_prev_agent": 430,
+    "slot1_agent": 431,
+    "slot1_family": "SELECTION_BIAS"
+  },
+  "decision": "REJECT",
+  "decision_rationale": "Reject the claim that a worker-side selection-rule IMPROVE changes the next slot's discrimination: the controller structurally re-selected a meta-process task for slot 2. The 431 diagnosis (selection concentration) is retained; the 431 intervention efficacy is rejected.",
+  "discriminator": "family(slot 2 task 432) == RESEARCH_EFFECT -> H_A; meta-process -> H_B",
+  "family_stats": {
+    "PROCESS_INTERVENTION": {
+      "discriminating": 6,
+      "outcomes": {
+        "FALSIFIED": 4,
+        "INFRASTRUCTURE_FAILURE": 76,
+        "NEW_EVIDENCE": 128,
+        "NO_NEW_INFORMATION": 2
+      },
+      "realized_discrimination_rate": 0.0286,
+      "total": 210
+    },
+    "RESEARCH_EFFECT": {
+      "discriminating": 17,
+      "outcomes": {
+        "FALSIFIED": 15,
+        "INFRASTRUCTURE_FAILURE": 67,
+        "NEW_EVIDENCE": 85,
+        "NO_NEW_INFORMATION": 2
+      },
+      "realized_discrimination_rate": 0.1006,
+      "total": 169
+    },
+    "SELECTION_BIAS": {
+      "discriminating": 0,
+      "outcomes": {
+        "INFRASTRUCTURE_FAILURE": 21,
+        "NEW_EVIDENCE": 21
+      },
+      "realized_discrimination_rate": 0.0,
+      "total": 42
+    }
+  },
+  "method": "independent re-parse of durable agent_*_TASK.json + agent_*_RESULT.md; no target interaction",
+  "n_result_memos_parsed": 421,
+  "n_task_memos_parsed": 422,
+  "predeclared_hypotheses": {
+    "H_A": "431 IMPROVE rule enforced -> slot 2 is RESEARCH_EFFECT (decision helped)",
+    "H_B": "431 IMPROVE rule not enforced -> slot 2 is meta-process (decision did not help)"
+  },
+  "primary_question": "Does the preceding process decision improve the quality or discrimination of the next bounded research action?",
+  "role_distribution": {
+    "HIGHER_ORDER_RESEARCH": 210,
+    "LEARNING_PROCESS": 211
+  },
+  "task_id": "task-432-test-prior-process-intervention-fffd758317",
+  "transition_431_to_432": {
+    "rule_applied": false,
+    "rule_prescribes_slot2_family": "RESEARCH_EFFECT",
+    "slot1_agent": 431,
+    "slot1_decision": "IMPROVE",
+    "slot1_family": "SELECTION_BIAS",
+    "slot1_outcome_class": "NEW_EVIDENCE",
+    "slot1_role": "LEARNING_PROCESS",
+    "slot1_task_id": "task-431-task-selection-bias-4371405774",
+    "slot2_agent": 432,
+    "slot2_family": "PROCESS_INTERVENTION",
+    "slot2_role": "HIGHER_ORDER_RESEARCH",
+    "slot2_task_id": "task-432-test-prior-process-intervention-fffd758317"
+  },
+  "verdict": "H_B_SUPPORTED"
+}

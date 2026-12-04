@@ -1,0 +1,7 @@
+HTTP/1.0 501 Unsupported method ('HEAD')
+Server: EHBMutationGateway/1.0 Python/3.12.16
+Date: Fri, 04 Dec 2026 21:50:33 GMT
+Connection: close
+Content-Type: text/html;charset=utf-8
+Content-Length: 357
+

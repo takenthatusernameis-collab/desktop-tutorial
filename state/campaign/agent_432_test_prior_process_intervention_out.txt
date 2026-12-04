@@ -1,0 +1,10 @@
+Agent 432 bounded test of preceding IMPROVE (agent 431)
+Primary question: Does the preceding process decision improve the quality or discrimination of the next bounded research action?
+Verdict: H_B_SUPPORTED
+Assessment: The 431 IMPROVE decision did NOT improve next-action discrimination: slot 2 (task 432) is again a meta-process task (PROCESS_INTERVENTION), not the RESEARCH_EFFECT task the 431 rule prescribes. The rule was not applied.
+Family stats (durable completed memos):
+  PROCESS_INTERVENTION   total=210  disc=6   rate=0.0286
+  RESEARCH_EFFECT        total=169  disc=17  rate=0.1006
+  SELECTION_BIAS         total=42   disc=0   rate=0.0
+Transition 431->432: slot1_family=SELECTION_BIAS slot2_family=PROCESS_INTERVENTION rule_applied=False
+Boundary 430->431: slot10=INFRASTRUCTURE_FAILURE slot1_family=SELECTION_BIAS meta_after_infra=True
