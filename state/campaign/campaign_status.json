@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
   "status": "FAILED",
-  "campaign_id": "47007690540:attempt:1",
+  "campaign_id": "47346030020:attempt:1",
   "agent_count": 10,
-  "starting_agent_number": 411,
-  "ending_agent_number": 420,
-  "success_count": 4,
-  "failure_count": 6,
+  "starting_agent_number": 421,
+  "ending_agent_number": 430,
+  "success_count": 3,
+  "failure_count": 7,
   "final_agent_status": "FAILED",
   "finalization_status": 0,
-  "finished_utc": "2026-12-03T01:11:44Z"
+  "finished_utc": "2026-12-04T13:59:07Z"
 }

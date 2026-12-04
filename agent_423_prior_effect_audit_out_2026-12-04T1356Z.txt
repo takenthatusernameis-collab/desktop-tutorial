@@ -1,0 +1,23 @@
+durable_result_memos=413
+
+== G1: SELECTION_BIAS family ==
+count=41 max_agent=421
+agents=[11, 21, 31, 41, 51, 61, 71, 81, 91, 101, 111, 121, 131, 141, 151, 161, 171, 181, 191, 201, 211, 221, 231, 241, 251, 261, 271, 281, 291, 301, 311, 321, 331, 341, 351, 361, 371, 381, 391, 401, 421]
+G1_HOLD(not re-issued at 423)=True
+
+== G2: agent_423 previous_task_id ==
+previous_task_id='task-422-test-prior-process-intervention-9ac65402eb'
+resolves_to_agent=422
+strictly_earlier=True same_campaign=True terminal=True decision=RETAIN
+G2_PASS=True
+
+== per-family realized discrimination (FALSIFIED + NO_NEW_INFORMATION)/total ==
+PROCESS_DECISION n=206 disc=  6 rate=  2.9% decisions={'UNVERIFIED': 73, 'IMPROVE': 82, 'RETAIN': 25, 'REJECT': 25, '': 1}
+RESEARCH_EFFECT  n=166 disc= 18 rate= 10.8% decisions={'IMPROVE': 48, 'RETAIN': 28, 'UNVERIFIED': 62, 'REJECT': 28}
+SELECTION_BIAS   n= 41 disc=  0 rate=  0.0% decisions={'UNVERIFIED': 21, 'IMPROVE': 20}
+
+meta_process_share=413/413 = 100.0%
+
+== VERDICT ==
+G1_HOLD=True G2_PASS=True
+PREDICTED_EFFECT_CONFIRMED_AT_SLOT_3 -> RETAIN

@@ -1,0 +1,39 @@
+memos parsed: 412
+
+=== outcome class by question family (discrimination = FALSIFIED+NO_NEW_INFO share) ===
+PROCESS_INTERVENTION n=205  discrim_rate=  2.9%  outcomes={'NEW_EVIDENCE': 126, 'INFRASTRUCTURE_FAILURE': 72, 'NO_NEW_INFORMATION': 2, 'FALSIFIED': 4, '': 1}  decisions={'RETAIN': 24, 'IMPROVE': 82, 'UNVERIFIED': 73, 'REJECT': 25, '': 1}
+RESEARCH_EFFECT      n=166  discrim_rate= 10.8%  outcomes={'FALSIFIED': 16, 'INFRASTRUCTURE_FAILURE': 64, 'NEW_EVIDENCE': 84, 'NO_NEW_INFORMATION': 2}  decisions={'REJECT': 28, 'UNVERIFIED': 62, 'RETAIN': 28, 'IMPROVE': 48}
+SELECTION_BIAS       n=41   discrim_rate=  0.0%  outcomes={'INFRASTRUCTURE_FAILURE': 21, 'NEW_EVIDENCE': 20}  decisions={'UNVERIFIED': 21, 'IMPROVE': 20}
+
+=== SELECTION_BIAS family (gate G1 target) ===
+count=41  agents=[11, 21, 31, 41, 51, 61, 71, 81, 91, 101, 111, 121, 131, 141, 151, 161, 171, 181, 191, 201, 211, 221, 231, 241, 251, 261, 271, 281, 291, 301, 311, 321, 331, 341, 351, 361, 371, 381, 391, 401, 421]
+max_agent=421
+all outcome classes: {'NEW_EVIDENCE', 'INFRASTRUCTURE_FAILURE'}
+decisions: {'IMPROVE', 'UNVERIFIED'}
+SELECTION_BIAS re-issued at agent 422? False
+
+=== previous_task_id validation (gate G2) ===
+agent 422 campaign_id      = 47346030020:attempt:1
+agent 422 previous_task_id = 'task-421-task-selection-bias-4a6c1ed3c4'
+agent 422 previous_decision= 'IMPROVE'
+resolved memo: agent=421 task_id=task-421-task-selection-bias-4a6c1ed3c4
+  strictly_earlier( <422 ) = True
+  same_campaign            = True (target=47346030020:attempt:1)
+  terminal(has DECISION)   = True (IMPROVE)
+G2 RESULT: PASS
+baseline agent 421 previous_task_id = ''  previous_decision = ''
+
+=== before/after selection-layer comparison (slot1 agent421 -> slot2 agent422) ===
+dimension                         pre (agent421)            post (agent422)
+previous_task_id                  ''                       'task-421-task-selection-bias-4a6c1ed3c4'
+previous_decision                 ''                       'IMPROVE'               
+task family                       SELECTION_BIAS           HIGHER_ORDER_RESEARCH   
+SELECTION_BIAS count (incl self)  41                       41                      
+
+=== competing-explanation test ===
+Explanation A (gate helps): predicts G2 PASS and SELECTION_BIAS not re-issued at slot 2
+  observed: G2=PASS  SELECTION_BIAS@422=False  -> A SUPPORTED
+Explanation B (no effect / activity): predicts blank/frozen pointer + SELECTION_BIAS re-issued
+  observed: previous_task_id='task-421-task-selection-bias-4a6c1ed3c4' (blank=False)  -> B not supported
+
+DISCRIMINATING: YES - evidence favors A over B
