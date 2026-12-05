@@ -1,0 +1,23 @@
+TOTAL_TASKS 441
+FAMILIES 3
+FAM test-prior-process-intervention               n= 220  decisions={'UNVERIFIED': 82, 'IMPROVE': 83, 'RETAIN': 26, 'REJECT': 28, '': 1}
+FAM evaluate-prior-research-effect                n= 177  decisions={'IMPROVE': 49, 'RETAIN': 30, 'UNVERIFIED': 68, 'REJECT': 30}
+FAM task-selection-bias                           n=  44  decisions={'UNVERIFIED': 21, 'IMPROVE': 22, 'MISSING': 1}
+
+CONCRETE_RESEARCH_TASKS=0
+
+SELECTION_BIAS total=44 discriminating=0 rate=0.000
+
+--- most recent 12 ---
+   (88, 'test-prior-process-intervention', 'IMPROVE')
+   (89, 'evaluate-prior-research-effect', 'REJECT')
+   (90, 'test-prior-process-intervention', 'REJECT')
+   (91, 'task-selection-bias', 'UNVERIFIED')
+   (92, 'test-prior-process-intervention', 'IMPROVE')
+   (93, 'evaluate-prior-research-effect', 'UNVERIFIED')
+   (94, 'test-prior-process-intervention', 'IMPROVE')
+   (95, 'evaluate-prior-research-effect', 'UNVERIFIED')
+   (96, 'test-prior-process-intervention', 'UNVERIFIED')
+   (97, 'evaluate-prior-research-effect', 'REJECT')
+   (98, 'test-prior-process-intervention', 'IMPROVE')
+   (99, 'evaluate-prior-research-effect', 'UNVERIFIED')

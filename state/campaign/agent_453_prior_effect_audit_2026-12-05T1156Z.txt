@@ -1,0 +1,8 @@
+=== Agent 453 independent parse (regex method) ===
+task_files=443 result_files=443 joined_agents=443
+CONCRETE_RESEARCH_TASKS=0
+family_slug | trials | FALSIFIED+NO_NEW_INFORMATION | realized_discrimination
+  test-prior-process-intervention        |  221 |   10 | 0.0452
+  evaluate-prior-research-effect         |  178 |   21 | 0.1180
+  task-selection-bias                    |   44 |    0 | 0.0000
+worker-DECISION->next_concrete propagation = 0/442

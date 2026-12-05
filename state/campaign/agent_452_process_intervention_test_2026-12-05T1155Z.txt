@@ -1,0 +1,21 @@
+TOTAL_TASKS 442
+FAMILIES 3
+FAM test-prior-process-intervention            n= 221 decisions={'RETAIN': 26, 'IMPROVE': 83, 'UNVERIFIED': 82, 'REJECT': 28, '': 1, 'MISSING': 1}
+FAM evaluate-prior-research-effect             n= 177 decisions={'UNVERIFIED': 68, 'RETAIN': 30, 'REJECT': 30, 'IMPROVE': 49}
+FAM task-selection-bias                        n=  44 decisions={'UNVERIFIED': 21, 'IMPROVE': 22, 'REJECT': 1}
+
+CONCRETE_RESEARCH_TASKS 0
+
+REALIZED_DISCRIMINATION (FALSIFIED + NO_NEW_INFORMATION / n):
+  test-prior-process-intervention            0/221 = 0.000
+  evaluate-prior-research-effect             0/177 = 0.000
+  task-selection-bias                        0/44 = 0.000
+
+THIS_SESSION_452 fam=test-prior-process-intervention dec=MISSING
+PREV_451       fam=task-selection-bias dec=REJECT
+NEXT_ACTION_IS_CONCRETE False
+
+PROPAGATION terminal(IMPROVE|REJECT)->next_concrete = 0/213 = 0.000
+JIT_451_RESULT_to_452_TASK_sec = 0.1029 (positive => DECISION available, unconsumed)
+
+TAIL_6: [(447, 'evaluate-prior-research-effect', 'UNVERIFIED'), (448, 'test-prior-process-intervention', 'UNVERIFIED'), (449, 'evaluate-prior-research-effect', 'UNVERIFIED'), (450, 'test-prior-process-intervention', 'UNVERIFIED'), (451, 'task-selection-bias', 'REJECT'), (452, 'test-prior-process-intervention', 'MISSING')]

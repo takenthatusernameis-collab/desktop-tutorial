@@ -1,0 +1,21 @@
+agent_455 audit of agent_454 (preceding session) effect
+observed_utc=2026-12-05T1201Z
+--- disk-existence + sha256 (independent recompute) ---
+OK agent_454_P1_2026-12-05T1159Z.body size=2946 sha256=0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b
+OK agent_454_P2_2026-12-05T1159Z.body size=1804 sha256=20eec46aa7555e7df9a45e29f3ef1a525bfc60e64645def1e662c629c0419b9e
+OK agent_454_P3_2026-12-05T1159Z.body size=2436 sha256=5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718
+OK agent_454_P1_repro_2026-12-05T1159Z.body size=2946 sha256=0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b
+--- structural discriminator (local, from artifacts) ---
+P1==P1_repro IDENTICAL (reproducible)
+P1!=P2 DIFFER (single-variable Accept flips HTML->JSON at status 500)
+P1 head: <html>   <head>     <meta charset='utf-8'>      <title>Error
+P2 head: {   "error": {     "message": "WHERE parameter \"email\" has
+P3 head: <html>   <head>     <meta charset='utf-8'>      <title>Error
+--- selection layer (JIT) ---
+slot5_TASK_mtime=2026-12-05 12:00:14.696398209 +0000
+slot4_RESULT_mtime=2026-12-05 12:00:14.606559958 +0000
+jit_delta_s=0.0898
+slot5_role=LEARNING_PROCESS
+slot5_task=task-455-evaluate-prior-research-effect-a08047dd86
+--- corroboration (anchors predate 454; per playbook) ---
+anchors 0b84d83c / 20eec46a / 5b9004f2 independently reproduced by agent_30(07:47Z), agent_48(10:38Z), agent_64, agent_66
