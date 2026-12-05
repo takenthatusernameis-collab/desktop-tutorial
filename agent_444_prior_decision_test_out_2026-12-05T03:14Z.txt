@@ -1,0 +1,20 @@
+=== TASK LAYER (deduped by task_id) ===
+distinct task_ids: 434
+  test-prior-process-intervention           217  [META]
+  evaluate-prior-research-effect            174  [META]
+  task-selection-bias                        43  [META]
+CONCRETE research tasks found: 0
+
+=== SELECTION_BIAS realized discrimination ===
+selection-bias results: 43  FALSIFIED/NO_NEW_INFORMATION: 0
+
+=== PROPAGATION worker DECISION(IMPROVE/REJECT) -> next-slot CONCRETE ===
+0/188
+
+=== MTIME DISCRIMINATOR 443 -> 444 ===
+443_RESULT mtime: 2026-12-05T03:14:15.071090+00:00
+444_TASK  mtime: 2026-12-05T03:14:15.127710+00:00
+delta seconds: +0.056619
+444 task created AFTER 443 REJECT existed: True
+
+DONE

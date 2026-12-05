@@ -1,0 +1,20 @@
+AGENT 443 INDEPENDENT AUDIT OF PRECEDING (442) EFFECT
+============================================================
+tasks_parsed=433
+FAMILY DISTRIBUTION:
+  EVAL_PRIOR_RESEARCH       174
+  PROCESS_INTERVENTION      216
+  SELECTION_BIAS             43
+concrete RESEARCH_EFFECT tasks = 0
+
+PROPAGATION TEST (442 REJECT -> slot 3 = this session):
+  442 DECISION = REJECT
+  443 (next) family = EVAL_PRIOR_RESEARCH  task_id=task-443-evaluate-prior-research-effect-52ecc00c4c
+  next action is CONCRETE target research? False
+  REJECT propagated to concrete research at next slot? False
+
+MTIME DISCRIMINATOR (static-vs-adaptive):
+  442 result mtime = 2026-12-05T03:11:57.385724Z
+  443 task   mtime = 2026-12-05T03:11:57.439976Z
+  443_task_minus_442_result = 0.054 s  (>0 => selected AFTER 442 REJECT existed)
+  => just-in-time selection with REJECT available but unconsumed: True

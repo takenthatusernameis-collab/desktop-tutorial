@@ -1,0 +1,10 @@
+AGENT 442 MTIME DISCRIMINATOR (static-vs-adaptive selection)
+captured_utc=2026-12-05T03:11:29Z
+
+441 result written:
+  2026-12-05 03:10:30.707944304 +0000  agent_441_RESULT.md
+442 task created:
+  2026-12-05 03:10:30.772534573 +0000  agent_442_TASK.json
+
+442_task_minus_441_result = 0.065 s  (>0 => 442 selected AFTER 441 result existed)
+=> selection is just-in-time; controller had 441 IMPROVE available and still chose meta-process: True

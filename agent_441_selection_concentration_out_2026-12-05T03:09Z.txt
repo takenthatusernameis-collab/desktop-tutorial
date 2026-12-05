@@ -1,0 +1,25 @@
+AGENT 441 SELECTION-CONCENTRATION COMPARISON
+============================================================
+tasks_parsed=431 results_parsed=430
+
+PER-FAMILY (task/question layer):
+family                  total   disc     rate
+PROCESS_INTERVENTION      215      7   0.0326
+EVAL_PRIOR_RESEARCH       173     19   0.1098
+SELECTION_BIAS             43      0   0.0000
+
+meta-process tasks = 431/431 = 100.0%
+
+SELECTION_BIAS re-issue count = 43
+SELECTION_BIAS agents = [11, 21, 31, 41, 51, 61, 71, 81, 91, 101, 111, 121, 131, 141, 151, 161, 171, 181, 191, 201, 211, 221, 231, 241, 251, 261, 271, 281, 291, 301, 311, 321, 331, 341, 351, 361, 371, 381, 391, 401, 421, 431, 441]
+SELECTION_BIAS realized discrimination = 0/43
+
+OUTCOME CLASS by family:
+  EVAL_PRIOR_RESEARCH: FALSIFIED=17, INFRASTRUCTURE_FAILURE=68, NEW_EVIDENCE=86, NO_NEW_INFORMATION=2
+  PROCESS_INTERVENTION: FALSIFIED=5, INFRASTRUCTURE_FAILURE=78, NEW_EVIDENCE=130, NO_NEW_INFORMATION=2
+  SELECTION_BIAS: INFRASTRUCTURE_FAILURE=21, MISSING=1, NEW_EVIDENCE=21
+
+worker-IMPROVE -> next-slot RESEARCH_EFFECT propagation = 0/154
+
+CURRENT BLOCK 441-450 composition:
+  agent 441: SELECTION_BIAS       role=LEARNING_PROCESS     decision=? outcome=?

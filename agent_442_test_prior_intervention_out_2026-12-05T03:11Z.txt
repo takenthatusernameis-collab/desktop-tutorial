@@ -1,0 +1,27 @@
+AGENT 442 INDEPENDENT TEST OF PRECEDING INTERVENTION (441)
+================================================================
+tasks_parsed=432 results_parsed=431
+
+INDEPENDENT FAMILY DISTRIBUTION (suffix-slug classifier):
+family                  total   disc     rate
+PROCESS_INTERVENTION      216      7   0.0324
+EVAL_PRIOR_RESEARCH       173     19   0.1098
+SELECTION_BIAS             43      0   0.0000
+
+meta-process tasks = 432/432 (100.0%); concrete RESEARCH_EFFECT = 0
+
+DECISIVE LIVE TEST (does 441 IMPROVE improve the NEXT action?):
+  prev agent 441: family=SELECTION_BIAS decision=IMPROVE
+  next agent 442: family=PROCESS_INTERVENTION task_id=task-442-test-prior-process-intervention-3b760fb73f
+  next action is CONCRETE target research? False
+  IMPROVE propagated to concrete research at next slot? False
+
+RULE SIMULATION (Agent 441 proposed gate):
+  SELECTION_BIAS realized discrimination = 0/43
+  rule says retire SELECTION_BIAS? True
+  rule expects slot 2 = RESEARCH_EFFECT; actual = PROCESS_INTERVENTION
+  rule applied at slot 2? False
+
+worker-IMPROVE -> next-slot CONCRETE propagation = 0/155
+
+VERDICT: FALSIFIED: preceding IMPROVE did NOT improve next-action discrimination
