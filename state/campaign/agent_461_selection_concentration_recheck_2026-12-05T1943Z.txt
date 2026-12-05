@@ -1,0 +1,19 @@
+tasks=451 results=450 distinct_families=3
+concrete_target_research_tasks=0 []
+  test-prior-process-intervention    n= 225 discriminating= 10 (4.4%) infra=84
+  evaluate-prior-research-effect     n= 181 discriminating= 22 (12.2%) infra=72
+  task-selection-bias                n=  44 discriminating=  0 (0.0%) infra=21
+worker_IMPROVE=154 followed_by_concrete=0
+recent 12 slots (task_mtime - prev_result_mtime):
+  450 test-prior-process-intervention    INFRASTRUCTURE_FAILURE/UNVERIFIED +0.000s
+  451 task-selection-bias                NEW_EVIDENCE/REJECT     +0.001s
+  452 test-prior-process-intervention    FALSIFIED/REJECT     +0.000s
+  453 evaluate-prior-research-effect     FALSIFIED/REJECT     +0.000s
+  454 test-prior-process-intervention    NEW_EVIDENCE/REJECT     +0.000s
+  455 evaluate-prior-research-effect     NEW_EVIDENCE/RETAIN     +0.000s
+  456 test-prior-process-intervention    INFRASTRUCTURE_FAILURE/UNVERIFIED +0.000s
+  457 evaluate-prior-research-effect     INFRASTRUCTURE_FAILURE/UNVERIFIED +0.000s
+  458 test-prior-process-intervention    INFRASTRUCTURE_FAILURE/UNVERIFIED +0.001s
+  459 evaluate-prior-research-effect     INFRASTRUCTURE_FAILURE/UNVERIFIED +0.001s
+  460 test-prior-process-intervention    INFRASTRUCTURE_FAILURE/UNVERIFIED +0.000s
+  461 task-selection-bias                ?/?          +64.555s

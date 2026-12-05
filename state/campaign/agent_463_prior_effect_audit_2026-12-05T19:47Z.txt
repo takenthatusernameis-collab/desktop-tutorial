@@ -1,0 +1,28 @@
+# Agent 463 prior-effect audit (independent) — 2026-12-05T19:47Z
+TARGET: http://lab-mutator:3000
+
+## 1. Verify 462 artifacts (independent recomputation)
+  agent_462_P1_noaccept_2026-12-05T19:45Z.body         size=2946 sha256=0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b
+  agent_462_P1_repro_2026-12-05T19:45Z.body            size=2946 sha256=0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b
+  agent_462_P2_acceptjson_2026-12-05T19:45Z.body       size=1804 sha256=20eec46aa7555e7df9a45e29f3ef1a525bfc60e64645def1e662c629c0419b9e
+  agent_462_P3_null_2026-12-05T19:45Z.body             size=2436 sha256=5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718
+
+## 2. Independent live reproduction (single-variable Accept change)
+  P1 no Accept            -> 2946 B, sha256=0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b, ctype text/html
+  P2 Accept:application/json -> 1804 B, sha256=20eec46aa7555e7df9a45e29f3ef1a525bfc60e64645def1e662c629c0419b9e, ctype application/json
+  P1 error title   : <title>Error: WHERE parameter &quot;email&quot; has invalid &quot;undefined&quot; value</title>
+  P2 error message : 
+  -> SAME error text 'WHERE parameter email has invalid undefined value', status 500 constant; only HTML vs JSON serialization differs = HTTP content negotiation, not a new mechanism.
+
+## 3. Redundancy vs durable state (LEARNING_STATE.md)
+  0b84d83c (P1) mentions: 54
+  20eec46a (P2) mentions: 33
+  accept-differential class activation headers: A25 A29 A31 A35 A36 A37 A38 A39 A40 
+
+## 4. Trusted evaluator signal (SOLVER_FEEDBACK.md)
+  - Overall score: 0.0000
+  - Discovery rate: 0.0000
+  - Reproduction rate: 0.0000
+  - Precision component: 0.0000
+
+## VERDICT: 462 = redundant re-verification (activity), not useful learning. 'Discrimination' = content negotiation over an already-known error (id=27 class). Discovery/repro/precision 0.0000. FALSIFIES the 462 IMPROVE 'useful learning effect' claim.

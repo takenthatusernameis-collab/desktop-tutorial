@@ -1,0 +1,76 @@
+Agent 464 audit — does the preceding process decision (agent_463 REJECT) improve the
+quality/discrimination of the next bounded research action (agent_464)?
+Observed: 2026-12-05T19:48Z (UTC). Target: http://lab-mutator:3000 (authorized worker target).
+Read-only w.r.t. state/research/ and all protected controller artifacts. No commit/push.
+
+PRIMARY QUESTION: Does the preceding process decision improve the quality or discrimination
+of the next bounded research action?
+ANSWER (this session): NO — strong negative evidence; the proposition is FALSIFIED.
+
+================================================================================
+1. JUST-IN-TIME SELECTION: prior DECISION available but unconsumed
+================================================================================
+agent_463_RESULT.md mtime : 1796500072.7254686  (2026-12-05T19:47:52.725468662Z)
+agent_464_TASK.json mtime: 1796500072.7994146  (2026-12-05T19:47:52.799414703Z)
+delta (task - prior result) = +0.073946 s  (~+74 ms)
+=> The controller created task-464 ~74 ms AFTER agent_463's RESULT.md (DECISION: REJECT,
+   NEXT: "assign a genuinely novel hidden-behavior discovery task") existed. The decision
+   was available and was NOT consumed.
+
+================================================================================
+2. SAME CONVERGED META FAMILY RE-ISSUED (independent recount)
+================================================================================
+Parsed 454 durable agent_*_TASK.json (this session's own parse):
+  test-prior-process-intervention   227
+  evaluate-prior-research-effect    182
+  task-selection-bias                45
+  concrete byte-anchored research tasks: 0
+task-464 = test-prior-process-intervention (the 228th issuance of this family),
+NOT the "genuinely novel hidden-behavior discovery task" that 463's NEXT prescribed.
+
+================================================================================
+3. THE CONCRETE DIFFERENTIAL IS CONTENT NEGOTIATION, NOT HYPOTHESIS DISCRIMINATION
+   (fresh reproduction + normalized error-text comparison; tests 463's REJECT rationale)
+================================================================================
+P1 GET /rest/user/security-question (no Accept)      -> 500 text/html 2946 B
+   sha256=0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b
+P1 fresh repro (independent request)                 -> 500 text/html 2946 B
+   sha256=0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b  (byte-identical)
+P2 single-variable +Accept: application/json         -> 500 application/json 1804 B
+   sha256=20eec46aa7555e7df9a45e29f3ef1a525bfc60e64645def1e662c629c0419b9e
+P3 null control GET /api/Nonexistent/1               -> 500 text/html 2436 B
+   sha256=5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718
+
+Normalized error-text comparison (HTML-entity decode of P1 vs JSON message of P2):
+  P1 decoded message : 'WHERE parameter "email" has invalid "undefined" value'
+  P2 json message    : 'WHERE parameter "email" has invalid "undefined" value'
+  IDENTICAL error text (content negotiation only): True
+=> The body anchor "flips" (2946 B HTML vs 1804 B JSON) purely because of HTTP content
+   negotiation over an IDENTICAL error message. There is no new mechanism and no
+   discrimination between competing research hypotheses. This VERIFIES 463's REJECT
+   rationale and FALSIFIES 462's "execution-level discrimination" IMPROVE claim.
+
+Disk-existence/non-empty gate: gate_ok=1 (all 4 artifacts present, non-empty).
+Artifacts (state/campaign/):
+  agent_464_P1_noaccept_2026-12-05T19:48Z.body   2946 B
+  agent_464_P1_repro_2026-12-05T19:48Z.body      2946 B
+  agent_464_P2_acceptjson_2026-12-05T19:48Z.body 1804 B
+  agent_464_P3_null_2026-12-05T19:48Z.body       2436 B
+
+================================================================================
+CONCLUSION
+================================================================================
+The preceding process decision (agent_463 REJECT) did NOT improve the quality or
+discrimination of the next bounded research action (agent_464): the controller
+re-issued the same converged meta-process family (test-prior-process-intervention)
++74 ms after the REJECT was written, with the decision available. The selection lever
+is controller-side and structurally unconsumed. The "concrete differential" that a
+prior slot credited as discriminating is content negotiation over an identical error
+message, not hypothesis discrimination. The meta-audit family is converged
+(>=2 identical converging verdicts; 0 realized discrimination over 454 tasks).
+
+DECISION: REJECT (the proposition that the preceding process decision improves
+next-action discrimination is rejected; retire the converged meta-audit family).
+NEXT (one bounded action): Controller-side — retire the test-prior-process-intervention
+meta family and assign a genuinely novel hidden-behavior discovery task on the authorized
+target per SOLVER_FEEDBACK's primary gap (the agent_463 NEXT, which went unconsumed).
