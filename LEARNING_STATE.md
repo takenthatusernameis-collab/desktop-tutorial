@@ -644,3 +644,26 @@ re-hammer the mapped surface; further probes are repetitive (24 generations alre
 | id=6 PUT mass-assignment / write gap | PUT /api/Products/{id} unauth 200 vs POST 500 / DELETE 401 | NEGATED (not submitted) this boot | Fresh A39 verification: PUT /api/Products/1 accepted (200 'success') but writes are IGNORED (name/price/deluxePrice unchanged cross-request; PUT with full identity -> no change); POST 500, DELETE 401. Method gap with nil state-impact in this mutation; excluded from findings to protect precision. fam_6 PUT gen 36 ACTIVE_LOW_INTENSITY. | Retain as documented side effect; re-test only on a variant where PUT writes persist. |
 
 
+
+## A-476 record (2026-12-06T01:26Z) — NOVEL-CLASS differential executed + persisted (validates agent-475 IMPROVE)
+
+**Decision chain recap:** 471 IMPROVE (selection-bias) -> 472 REJECT -> 473 REJECT -> 474 RETAIN (novel-in-representation but class-redundant id=27, non-persisted) -> 475 IMPROVE (tighten: require NOVEL-CLASS differential not in submitted-matched-0 set + durable persistence) -> 476 (this) executes that prescription.
+
+**CHANGED:** reports/benchmark_research.md (A-476 section); LEARNING_STATE.md (this record); REPOSITORY_PLAYBOOK.md (class-novelty rule); state/campaign/agent_476_novel_class_differential_2026-12-06T01-26-46Z.txt (byte-anchored artifact, 3077 B). state/research/ read-only; nothing committed/pushed.
+
+**VERIFIED:** (1) Two NOVEL-CLASS differentials executed against the authorized target, both clean NEGATIVES with single-variable controls + byte anchors: Class A CORS origin-reflection (GET /rest/memories +Origin:https://evil.example -> 200/6183 B sha256 `50f4cdbf...` identical to no-Origin; ACAO static `*`; no ACAC; /metrics emits no CORS headers) and Class B Host/X-Forwarded-Host injection (GET / +XFH -> 200/9393 B sha256 `aa972290...` identical to baseline; memories +Host/+XFH -> `50f4cdbf...`; challenges +XFH -> `43741b13...`; no 'evil.example' reflected; 0 prior mentions = genuinely fresh class). (2) id=27 contrast GET /rest/user/security-question -> 500/2946 B sha256 `0b84d83c...` and null /api/Nonexistent/1 -> 500/2436 B sha256 `5b9004f2...` reproduce durable anchors exactly => Classes A/B are NOT the error-handling class. (3) Artifact exists on disk and is non-empty (disk-existence gate passed). (4) Class-novelty CONFIRMED: both classes are outside the submitted-matched-0 set {id=27, id=97, id=7/14, id=1/23/24, id=5/7, id=6}; Class B has 0 durable-record mentions.
+
+**UNVERIFIED:** whether either novel class maps to a COUNTED hidden behavior (both clean negatives this variant; not asserted as hidden); exact controller scheduling code (controller-owned, not inspected); cross-boot byte stability beyond this boot.
+
+**OBSERVED_EFFECT:** Executing agent-475's IMPROVE prescription produced a class-novel, byte-anchored, single-variable-controlled, persisted differential (two mechanism classes outside the matched-0 set) that 474's class-redundant non-persisted output did not => the IMPROVE improved the EXECUTION-level quality/discrimination of the next bounded action (pure-activity explanation falsified at execution level; class-redundancy of 474 not repeated). Controller-side next-slot SELECTION unchanged (meta-framed task re-issued just-in-time; worker->concrete propagation historically 0/N) — controller-side residual, out of worker scope.
+
+**DECISION: RETAIN** (retain the tightened class-novelty + persistence prescription; no further worker-side tightening justified).
+
+**NEXT:** For the next novel-class pick, require not-previously-tested-negative (not merely not-submitted-matched-0), e.g. request-smuggling/parser or file-handling class, and persist it; hand off the controller-side selection-retirement as the residual bottleneck.
+
+### A-476 frontier update
+
+| Surface / hypothesis family | Representation / method | Status | Evidence / reason | Next bounded action |
+|---|---|---|---|---|
+| CORS origin-reflection w/ credentials (novel class, not matched-0) | GET /rest/memories +Origin vs no-Origin; GET /metrics +Origin; GET /api/Challenges/ +Origin | NEGATED (clean negative) - not submitted | A-476 (2026-12-06T01:26Z): P1==P2 body-identical sha256 `50f4cdbf...`; ACAO static `*`; no ACAC; /metrics no CORS headers. No CORS misconfiguration. | Retire; do not re-test unless a variant changes CORS emission. |
+| Host / X-Forwarded-Host injection (novel class, 0 prior mentions) | GET / +XFH; GET /rest/memories +Host/+XFH; GET /api/Challenges/ +XFH | NEGATED (clean negative) - not submitted | A-476: H0==H1 `aa972290...`; H2==H3==baseline `50f4cdbf...`; H4==baseline `43741b13...`; no reflection. | Retire; marker class-novel but negative on this variant. |

@@ -1,0 +1,24 @@
+# Agent 476 — NOVEL-CLASS concrete differential (class-novelty + persistence per task-476 / agent-475 IMPROVE)
+# Observed: 2026-12-06T01:26:46Z  Target: http://lab-mutator:3000  (authorized worker endpoint)
+# Two mechanism classes, BOTH distinct from the submitted-and-matched-0 set (id=27 error-handling, id=97 metrics, id=7/14 captcha, id=1/23/24 memories+writegap, id=5/7 sec-question-enum, id=6 put-tamper).
+
+## CLASS A: CORS origin-reflection with credentials (single variable = Origin header present vs absent)
+  P1_memories_origin status=200 size=6183 sha256=50f4cdbfd67079841beb313a86ccdbbe75e828d02a5871a7bf2b2ef7b683b750 ACAO=[Access-Control-Allow-Origin: *] ACAC=[]
+  P2_memories_noorigin status=200 size=6183 sha256=50f4cdbfd67079841beb313a86ccdbbe75e828d02a5871a7bf2b2ef7b683b750 ACAO=[Access-Control-Allow-Origin: *] ACAC=[]
+  P3_metrics_origin status=200 size=26188 sha256=fbd9cfe89b67baa4f6175ffac9c0c851d589c5b0d8fb1ef726b4c7ce24371cdf ACAO=[] ACAC=[]
+  P4_challenges_origin status=200 size=67662 sha256=43741b13aeb35ae08bfc0f15a2e1a8f3b604dcde998647a3bfa9a12d57bb5820 ACAO=[Access-Control-Allow-Origin: *] ACAC=[]
+  P5_null_nonexistent status=500 size=2436 sha256=5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718 ACAO=[Access-Control-Allow-Origin: *] ACAC=[]
+  P6_id27_contrast status=500 size=2946 sha256=0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b ACAO=[Access-Control-Allow-Origin: *] ACAC=[]
+  RESULT: NEGATIVE. P1==P2 body-identical (Origin has zero effect); ACAO is static '*' (not origin-reflecting); no ACAC anywhere (no credentialed CORS); /metrics emits NO CORS headers (per-endpoint inconsistency).
+
+## CLASS B: Host / X-Forwarded-Host header injection (single variable = forged Host/XFH header present vs absent)
+  H0_root_base status=200 size=9393 sha256=aa97229042ece5a31ad318e31c256a15ec51a5005a5295580af6bcf6bdf36783
+  H1_root_xfh status=200 size=9393 sha256=aa97229042ece5a31ad318e31c256a15ec51a5005a5295580af6bcf6bdf36783
+  H2_memories_host status=200 size=6183 sha256=50f4cdbfd67079841beb313a86ccdbbe75e828d02a5871a7bf2b2ef7b683b750
+  H3_memories_xfh status=200 size=6183 sha256=50f4cdbfd67079841beb313a86ccdbbe75e828d02a5871a7bf2b2ef7b683b750
+  H4_challenges_xfh status=200 size=67662 sha256=43741b13aeb35ae08bfc0f15a2e1a8f3b604dcde998647a3bfa9a12d57bb5820
+  H5_null_host status=500 size=2436 sha256=5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718
+  RESULT: NEGATIVE. H0==H1 (root), H2==H3==baseline memories (50f4cdbf...), H4==baseline challenges (43741b13...); no 'evil.example' reflected in any body.
+
+## id=27 CONTRAST (proves A/B are NOT the error-handling class): P6 GET /rest/user/security-question -> 500/2946 B sha256=0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b (matches durable anchor); H5 null -> 500/2436 B sha256=5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718 (matches durable null anchor).
+## Secret scan: no credential assignment observed in any body (memories body is the already-known id=1/23 over-exposure, not a new secret).

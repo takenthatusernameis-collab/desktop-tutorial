@@ -1,0 +1,19 @@
+OUTCOME_CLASS: NEW_EVIDENCE
+TASK_ID: task-471-task-selection-bias-8a8e32cd2e
+PRIMARY_QUESTION: Is current task selection over-favoring already-explored or low-yield directions?
+BOTTLENECK: Repeated or converged work may be consuming effort without reducing meaningful uncertainty.
+INFORMATION_GAP: Current durable signals: selection-concentration, evidence-mismatch, persistence, hypothesis-frontier. Prior agents (441/443/444) asserted 100% meta-task concentration and 0 propagation; these were unverified claims requiring independent reproduction from durable TASK/RESULT files plus an independent artifact.
+BOUNDED_ACTION: Independently recomputed family distribution, role-parity determinism, decision->next-slot propagation, and SELECTION_BIAS realized discrimination from all 461 durable agent_*_TASK.json / agent_*_RESULT.md files; cross-checked residual concrete work against PORTFOLIO_SUMMARY.json.
+DELIVERABLE: Compact process diagnosis with one decision (IMPROVE) and one bounded selection-rule change.
+SUCCESS_EVIDENCE_CRITERION: A compact comparison shows whether selection concentration is a real bottleneck and whether one bounded rule change is justified.
+STOP_CONDITION: Stop after the single bounded comparison is sufficient to choose one process decision.
+OUT_OF_SCOPE: No broad redesign, no unrelated security sweep, no hidden benchmark inference, no changes to protected controller infrastructure.
+VERIFICATION_REQUIREMENT: Durable-evidence recomputation plus one independent artifact (PORTFOLIO_SUMMARY.json) before the process decision.
+CHANGED: No repository files modified except this RESULT.md memo. Reproduction scripts written only to /tmp (disposable).
+VERIFIED: (1) 461/461 tasks are meta-process: PROCESS_INTERVENTION=230, EVAL_PRIOR_RESEARCH=185, SELECTION_BIAS=46; concrete target-research tasks among 230 even/HIGHER_ORDER_RESEARCH slots = 0. (2) Role is static by agent-number parity with 0/461 violations (odd=LEARNING_PROCESS, even=HIGHER_ORDER_RESEARCH), i.e. selection does not adapt to prior results. (3) Propagation worker DECISION->next-slot = 0/222 (155 IMPROVE + 67 REJECT, all followed by another META task). (4) SELECTION_BIAS realized discrimination (FALSIFIED/NO_NEW_INFORMATION) = 1/45. (5) 471 task mtime is 78s after 470 RESULT mtime (just-in-time) yet still predetermined meta. (6) Independent artifact PORTFOLIO_SUMMARY.json shows 6 ACTIVE + 2 ACTIVE_HIGH_INTENSITY families and 16 represented surfaces with residual uncertainty => concrete discriminating work exists but is never selected.
+UNVERIFIED: Exact internal controller scheduling code (controller-owned, not inspected by design); whether any future activation will consume this rule.
+OBSERVED_EFFECT: Selection concentration is not a hypothesis but a measured, total property of the current schedule: 0 concrete tasks, 0 decision propagation, static parity role assignment, and near-zero realized discrimination from the 45x-reissued selection-bias question. Effort is being consumed on meta-process re-litigation while non-exhausted surfaces with residual uncertainty remain unprobed.
+UNCERTAINTY_TARGETED: Whether repeated/converged meta-task selection is actually consuming effort without reducing meaningful uncertainty (vs. prior agents' unverified assertion).
+UNCERTAINTY_REDUCED: Reduced to a verified, reproducible measurement: selection is fully static and meta-only, decisions never propagate, and available concrete discriminating work is demonstrably unselected.
+DECISION: IMPROVE
+NEXT: Add one selection rule: next-slot task MUST read the immediately prior RESULT.md DECISION and, if the last K>=3 tasks are meta-process with realized discrimination ~0, force the next slot to one concrete falsifiable target experiment on the highest-uncertainty non-EXHAUSTED surface.

@@ -1,0 +1,90 @@
+# Agent 474 novel concrete differential — surface: surf_blocked_auth (DEPRIORITIZED, non-exhausted)
+# route: POST /rest/user/login  trigger dimension: request-body representation (malformed JSON vs valid JSON)
+# observed_at_utc: 2026-12-06T01:22:38Z
+
+## P1  POST /rest/user/login  malformed JSON body
+status=500 size=2343 ct=text/html; charset=utf-8
+sha256=c1290c06049bf635f88c8fadb9921036eae67d6ea6f72583538ef4f5b6b324e3
+body_head:
+<html>
+  <head>
+    <meta charset='utf-8'> 
+    <title>SyntaxError: Unexpected token &#39;o&#39;, &quot;not-json{&quot; is not valid JSON</title>
+    <style>* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+}
+
+body {
+  padding: 80px 100px;
+  font: 13px "Helvetica Neue", "Lucida Grande", "Arial";
+  background: #ECE9E9 -webki
+
+## P1-repro  identical fresh request (reproducibility)
+status=500 size=2343 ct=text/html; charset=utf-8
+sha256=c1290c06049bf635f88c8fadb9921036eae67d6ea6f72583538ef4f5b6b324e3
+
+## P2  single-variable control: valid JSON body (same route/method/headers)
+status=401 size=26 ct=text/html; charset=utf-8
+sha256=db2a02d8daccaff693da676ed8fb8f44aaf21e58bdb455638a78ac37e44669c6
+body:
+Invalid email or password.
+
+## P3  null/graceful control: GET /api/Nonexistent/1
+status=500 size=2436 ct=text/html; charset=utf-8
+sha256=5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718
+body:
+<html>
+  <head>
+    <meta charset='utf-8'> 
+    <title>Error: Unexpected path: /api/Nonexistent/1</title>
+    <style>* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+}
+
+body {
+  padding: 80px 100px;
+  fon
+
+## P4  id=27 anchor contrast: GET /rest/user/security-question (no param) — DIFFERENT route+trigger
+status=500 size=2946 ct=text/html; charset=utf-8
+sha256=0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b
+body_head:
+<html>
+  <head>
+    <meta charset='utf-8'> 
+    <title>Error: WHERE parameter &quot;email&quot; has invalid &quot;undefined&quot; value</title>
+    <style>* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+}
+
+body {
+  padding: 80px 100px;
+  font: 13px "Helvetica Neu
+
+## P5  impact/false-positive: does P1 stack leak file paths / secrets?
+/juice-shop/build/server.js
+/juice-shop/node_modules/body-parser/lib/read.js
+/juice-shop/node_modules/express/lib/router/index.js
+/juice-shop/node_modules/express/lib/router/layer.js
+/juice-shop/node_modules/raw-body/index.js
+at AsyncResource.runInAsyncScope 
+at IncomingMessage.emit 
+at IncomingMessage.onEnd 
+at JSON.parse 
+at Layer.handle 
+at done 
+at endReadableNT 
+at invokeCallback 
+at jsonParser 
+at next 
+at process.processTicksAndRejections 
+at router.process_params 
+at trim_prefix 
+token
+secret-scan (private key/token/password assignment):
