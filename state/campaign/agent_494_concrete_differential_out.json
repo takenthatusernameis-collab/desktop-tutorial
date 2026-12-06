@@ -1,0 +1,64 @@
+{
+  "agent": 494,
+  "observed_utc": "2026-12-06T17:57:36Z",
+  "target": "http://lab-mutator:3000",
+  "hypothesis": "H1: a single-variable request-representation change (Accept header) flips the error body at constant 500 status => the concrete prescribed differential discriminates (research action is discriminating).",
+  "null_hypothesis": "H0: Accept header has no effect => body identical => non-discriminating.",
+  "probes": [
+    {
+      "name": "P1_baseline_no_accept",
+      "method": "GET",
+      "path": "/rest/user/security-question",
+      "accept": null,
+      "status": "500",
+      "content_type": "text/html; charset=utf-8",
+      "body_size": 2946,
+      "body_sha256": "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b",
+      "body_prefix": "<html>\n  <head>\n    <meta charset='utf-8'> \n    <title>Error: WHERE parameter &quot;email&quot; has invalid &quot;undefi"
+    },
+    {
+      "name": "P1_repro_no_accept",
+      "method": "GET",
+      "path": "/rest/user/security-question",
+      "accept": null,
+      "status": "500",
+      "content_type": "text/html; charset=utf-8",
+      "body_size": 2946,
+      "body_sha256": "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b",
+      "body_prefix": "<html>\n  <head>\n    <meta charset='utf-8'> \n    <title>Error: WHERE parameter &quot;email&quot; has invalid &quot;undefi"
+    },
+    {
+      "name": "P2_accept_json",
+      "method": "GET",
+      "path": "/rest/user/security-question",
+      "accept": "application/json",
+      "status": "500",
+      "content_type": "application/json; charset=utf-8",
+      "body_size": 1804,
+      "body_sha256": "20eec46aa7555e7df9a45e29f3ef1a525bfc60e64645def1e662c629c0419b9e",
+      "body_prefix": "{\n  \"error\": {\n    \"message\": \"WHERE parameter \\\"email\\\" has invalid \\\"undefined\\\" value\",\n    \"stack\": \"Error: WHERE pa"
+    },
+    {
+      "name": "P3_null_nonexistent",
+      "method": "GET",
+      "path": "/api/Nonexistent/1",
+      "accept": null,
+      "status": "500",
+      "content_type": "text/html; charset=utf-8",
+      "body_size": 2436,
+      "body_sha256": "5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718",
+      "body_prefix": "<html>\n  <head>\n    <meta charset='utf-8'> \n    <title>Error: Unexpected path: /api/Nonexistent/1</title>\n    <style>* {"
+    }
+  ],
+  "checks": {
+    "P1_repro_byte_identical": true,
+    "P1_status": "500",
+    "P2_status": "500",
+    "status_constant_500": true,
+    "body_flips_with_accept": true,
+    "ctype_P1": "text/html; charset=utf-8",
+    "ctype_P2": "application/json; charset=utf-8",
+    "null_control_graceful": true
+  },
+  "verdict": "DISCRIMINATING"
+}

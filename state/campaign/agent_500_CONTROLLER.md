@@ -1,0 +1,7 @@
+AGENT_NUMBER: 500
+TASK_ID: task-500-test-prior-process-intervention-bfdbfa6bab
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-06T18:01:40Z

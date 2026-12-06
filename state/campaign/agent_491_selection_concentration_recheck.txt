@@ -1,0 +1,15 @@
+=== FRESH INDEPENDENT PARSE (agent_491) ===
+durable TASK.json parsed: 481  RESULT.md parsed: 480
+family            total   discrim(FALS/NO_NEW)   infra
+PROCESS_INTERVENTION   240      13 (  5.4%)          92
+RESEARCH_EFFECT      193      26 ( 13.5%)          78
+SELECTION_BIAS        48       1 (  2.1%)          21
+
+worker DECISION=IMPROVE total: 158
+worker IMPROVE -> next-slot CONCRETE: 0/158
+
+boundary 490->491: +74.088241 s
+491 previous_task_id='' -> agent None; previous_decision=''; strictly-earlier-valid=False
+
+SELECTION_BIAS re-issue count: 48; realized discrimination: 1
+CONCRETE target-research tasks ever selected: 0
