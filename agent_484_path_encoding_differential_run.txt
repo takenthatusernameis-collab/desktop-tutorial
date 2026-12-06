@@ -1,0 +1,31 @@
+== BASELINE ==
+  /rest/user/security-question -> 500/2946B 0b84d83c08cc2842 | Error: WHERE parameter &quot;email&quot; has invalid &quot;undefined&quot; value
+== VARIANTS (path-as-is) ==
+  /rest/user/security-question/ -> 500/2946B 0b84d83c08cc2842 [collapses-to-baseline] | Error: WHERE parameter &quot;email&quot; has invalid &quot;undefined&quot; value
+  /REST/USER/SECURITY-QUESTION -> 500/2946B 0b84d83c08cc2842 [collapses-to-baseline] | Error: WHERE parameter &quot;email&quot; has invalid &quot;undefined&quot; value
+  //rest//user//security-question -> 500/2946B 0b84d83c08cc2842 [collapses-to-baseline] | Error: WHERE parameter &quot;email&quot; has invalid &quot;undefined&quot; value
+  /rest/./user/security-question -> 500/2460B 717b0988dfd348c0 [DIFFERS-FROM-BASELINE] | Error: Unexpected path: /rest/./user/security-question
+  /rest/%75ser/security-question -> 500/2460B 82f02d1f77cb7f36 [DIFFERS-FROM-BASELINE] | Error: Unexpected path: /rest/%75ser/security-question
+  /rest/user/security-question%00 -> 500/2462B 0d4d951f82744636 [DIFFERS-FROM-BASELINE] | Error: Unexpected path: /rest/user/security-question%00
+  /rest/user%2fsecurity-question -> 500/2460B bea4e432a610d874 [DIFFERS-FROM-BASELINE] | Error: Unexpected path: /rest/user%2fsecurity-question
+  /rest/user/security-question/..;/ -> 500/2466B 7ea33ee8720423a6 [DIFFERS-FROM-BASELINE] | Error: Unexpected path: /rest/user/security-question/..;/
+== NULL CONTROL ==
+  /api/Nonexistent/1 -> 500/2436B 5b9004f21283f4ac | Error: Unexpected path: /api/Nonexistent/1
+== BLOCK-BYPASS CONTROL (/api/Users canonical 401) ==
+  /api/Users -> 401/972B 75f50e0265066064 | UnauthorizedError: No Authorization header was found
+  /api/Users/ -> 401/972B 75f50e0265066064 | UnauthorizedError: No Authorization header was found
+  /API/USERS -> 401/972B 75f50e0265066064 | UnauthorizedError: No Authorization header was found
+  //api//Users -> 401/972B 75f50e0265066064 | UnauthorizedError: No Authorization header was found
+  /api/./Users -> 500/2424B 45c88374ae223634 | Error: Unexpected path: /api/./Users
+  /api/%55sers -> 500/2424B 55f7c77ee215b1e1 | Error: Unexpected path: /api/%55sers
+  /api/Users%00 -> 500/2426B ebd7d505cb44f04b | Error: Unexpected path: /api/Users%00
+== REPRODUCTION (fresh second request, byte-stability) ==
+  baseline /rest/user/security-question -> 500/2946B 0b84d83c08cc2842
+  dot /rest/./user/security-question -> 500/2460B 717b0988dfd348c0
+  pct75 /rest/%75ser/security-question -> 500/2460B 82f02d1f77cb7f36
+  null /rest/user/security-question%00 -> 500/2462B 0d4d951f82744636
+  nullctrl /api/Nonexistent/1 -> 500/2436B 5b9004f21283f4ac
+== WITHIN-BOOT BYTE-STABLE (repro==first): True ==
+== AUTH BYPASS OBSERVED (any variant 200): False ==
+
+WROTE agent_484_path_encoding_differential_2026-12-06T09-10-13Z.json

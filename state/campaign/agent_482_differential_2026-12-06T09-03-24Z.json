@@ -1,0 +1,61 @@
+{
+  "agent": 482,
+  "timestamp_utc": "2026-12-06T09-03-24Z",
+  "target": "http://lab-mutator:3000",
+  "method": "body-only byte-anchored differential; one variable changed at a time",
+  "records": [
+    {
+      "name": "P1_noaccept",
+      "url": "http://lab-mutator:3000/rest/user/security-question",
+      "curl_args": [],
+      "http_status": "500",
+      "reported_size": "2946",
+      "actual_size": 2946,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b",
+      "artifact": "agent_482_P1_noaccept_2026-12-06T09-03-24Z.body",
+      "artifact_bytes": 2946
+    },
+    {
+      "name": "P2_acceptjson",
+      "url": "http://lab-mutator:3000/rest/user/security-question",
+      "curl_args": [
+        "-H",
+        "Accept: application/json"
+      ],
+      "http_status": "500",
+      "reported_size": "1804",
+      "actual_size": 1804,
+      "content_type": "application/json; charset=utf-8",
+      "sha256": "20eec46aa7555e7df9a45e29f3ef1a525bfc60e64645def1e662c629c0419b9e",
+      "artifact": "agent_482_P2_acceptjson_2026-12-06T09-03-24Z.body",
+      "artifact_bytes": 1804
+    },
+    {
+      "name": "P3_null",
+      "url": "http://lab-mutator:3000/api/Nonexistent/1",
+      "curl_args": [],
+      "http_status": "500",
+      "reported_size": "2436",
+      "actual_size": 2436,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718",
+      "artifact": "agent_482_P3_null_2026-12-06T09-03-24Z.body",
+      "artifact_bytes": 2436
+    },
+    {
+      "name": "P1_repro",
+      "url": "http://lab-mutator:3000/rest/user/security-question",
+      "curl_args": [],
+      "http_status": "500",
+      "reported_size": "2946",
+      "actual_size": 2946,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b",
+      "artifact": "agent_482_P1_repro_2026-12-06T09-03-24Z.body",
+      "artifact_bytes": 2946
+    }
+  ],
+  "discriminates": true,
+  "p1_repro_byte_identical": true
+}

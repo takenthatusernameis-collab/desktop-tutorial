@@ -1,0 +1,47 @@
+Agent 481 — Selection-Concentration Independent Audit (2026-12-06T08:59Z)
+TASK_ID: task-481-task-selection-bias-2168a9c56c
+Method: fresh read-only parse of all durable state/campaign/agent_*_TASK.json + agent_*_RESULT.md
+         (independent of prior agents' parses; not inherited). Plus 480->481 boundary mtime/pointer check.
+
+PRIMARY QUESTION: Is current task selection over-favoring already-explored or low-yield directions?
+ANSWER (measured): YES — total, at the task/question layer.
+
+=== TASK FAMILY DISTRIBUTION (471 durable pairs) ===
+  PROCESS_INTERVENTION   235 (49.9%)
+  RESEARCH_EFFECT        189 (40.1%)
+  SELECTION_BIAS          47 (10.0%)
+  CONCRETE                 0 ( 0.0%)   <-- zero concrete target-research tasks ever selected
+  => 100% meta-process.
+
+=== REALIZED DISCRIMINATION (FALSIFIED + NO_NEW_INFORMATION) ===
+  PROCESS_INTERVENTION  13/235 ( 5.5%)  infra_fail=88
+  RESEARCH_EFFECT       25/189 (13.2%)  infra_fail=75
+  SELECTION_BIAS         1/ 47 ( 2.1%)  infra_fail=21   (0 FALSIFIED, 1 NO_NEW_INFORMATION)
+
+=== DECISION BY FAMILY ===
+  SELECTION_BIAS: IMPROVE 23, UNVERIFIED 21, REJECT 2, MISSING 1
+
+=== WORKER DECISION -> NEXT-SLOT CONCRETE PROPAGATION ===
+  worker IMPROVE decisions: 159
+  next slot CONCRETE:        0  (0.0%)
+
+=== BOUNDARY 480 -> 481 (just-in-time / pointer) ===
+  agent_480_RESULT.md mtime 2026-12-06T08:58:16.930633401Z (INFRASTRUCTURE_FAILURE/UNVERIFIED)
+  agent_481_TASK.json mtime 2026-12-06T08:59:27.651776806Z  (task created ~+70.7 s AFTER 480 result)
+  previous_task_id: ''  previous_decision: ''  (blank pointer again)
+
+=== TAIL (recency) ===
+  478/479/480 = 3 consecutive INFRASTRUCTURE_FAILURE (zero-output convergence)
+
+INTERPRETATION:
+- Selection concentration is a REAL, measured, total property of the task/question layer
+  (100% meta-process, 0 concrete, SELECTION_BIAS 47x at 2.1% realized discrimination).
+- A bounded decision rule that WOULD preferentially select a more discriminating question
+  already exists in the durable playbook: retire any family with >=10 trials and 0 FALSIFIED;
+  prefer the highest-realized-discrimination family (RESEARCH_EFFECT 13.2%); assign the next
+  slot a concrete falsifiable target experiment on a non-EXHAUSTED surface.
+- The rule is documented but NOT enforced: worker IMPROVE -> concrete propagation is 0/159 and
+  the SELECTION_BIAS family is re-issued regardless. The selection lever is controller-side and
+  structurally unconsumed; a 48th worker IMPROVE verdict would be the activity the playbook forbids.
+- DECISION: RETAIN the existing verified diagnosis + rule; hand off controller-side enforcement.
+- This audit did NOT reduce the dominant hidden-behavior-discovery uncertainty (still 0.0000).

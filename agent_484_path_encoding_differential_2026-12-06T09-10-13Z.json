@@ -1,0 +1,163 @@
+{
+  "artifact": "agent_484_path_encoding_differential",
+  "timestamp_utc": "2026-12-06T09-10-13Z",
+  "target": "http://lab-mutator:3000",
+  "class": "path/encoding normalization (parser differential) - NOT previously tested-negative",
+  "baseline": {
+    "path": "/rest/user/security-question",
+    "status": "500",
+    "size": 2946,
+    "sha256": "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b",
+    "title": "Error: WHERE parameter &quot;email&quot; has invalid &quot;undefined&quot; value"
+  },
+  "variants": [
+    {
+      "path": "/rest/user/security-question/",
+      "status": "500",
+      "size": 2946,
+      "sha256": "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b",
+      "title": "Error: WHERE parameter &quot;email&quot; has invalid &quot;undefined&quot; value"
+    },
+    {
+      "path": "/REST/USER/SECURITY-QUESTION",
+      "status": "500",
+      "size": 2946,
+      "sha256": "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b",
+      "title": "Error: WHERE parameter &quot;email&quot; has invalid &quot;undefined&quot; value"
+    },
+    {
+      "path": "//rest//user//security-question",
+      "status": "500",
+      "size": 2946,
+      "sha256": "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b",
+      "title": "Error: WHERE parameter &quot;email&quot; has invalid &quot;undefined&quot; value"
+    },
+    {
+      "path": "/rest/./user/security-question",
+      "status": "500",
+      "size": 2460,
+      "sha256": "717b0988dfd348c0a2bb9ad3cce96fdb4ecee3ae2048c7c541ab8c18762ad4fe",
+      "title": "Error: Unexpected path: /rest/./user/security-question"
+    },
+    {
+      "path": "/rest/%75ser/security-question",
+      "status": "500",
+      "size": 2460,
+      "sha256": "82f02d1f77cb7f365b448362d02d1f2c79363ab7ef329b237464b8b6f3766712",
+      "title": "Error: Unexpected path: /rest/%75ser/security-question"
+    },
+    {
+      "path": "/rest/user/security-question%00",
+      "status": "500",
+      "size": 2462,
+      "sha256": "0d4d951f82744636017898cfca77131dce6e30f4d7fb211f9a6bfb3618e93b0b",
+      "title": "Error: Unexpected path: /rest/user/security-question%00"
+    },
+    {
+      "path": "/rest/user%2fsecurity-question",
+      "status": "500",
+      "size": 2460,
+      "sha256": "bea4e432a610d87443ee01d4541fdf5e9e0bd119815d37f51f956a21e0b791ba",
+      "title": "Error: Unexpected path: /rest/user%2fsecurity-question"
+    },
+    {
+      "path": "/rest/user/security-question/..;/",
+      "status": "500",
+      "size": 2466,
+      "sha256": "7ea33ee8720423a63ad64b0c6ddfefe0a0eb71ae87b459133f71da207770300e",
+      "title": "Error: Unexpected path: /rest/user/security-question/..;/"
+    }
+  ],
+  "null_control": {
+    "path": "/api/Nonexistent/1",
+    "status": "500",
+    "size": 2436,
+    "sha256": "5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718",
+    "title": "Error: Unexpected path: /api/Nonexistent/1"
+  },
+  "block_bypass": [
+    {
+      "path": "/api/Users",
+      "status": "401",
+      "size": 972,
+      "sha256": "75f50e026506606485b7eb4c8748663214e66b13b036c8112300c5c83a0d40ac",
+      "title": "UnauthorizedError: No Authorization header was found"
+    },
+    {
+      "path": "/api/Users/",
+      "status": "401",
+      "size": 972,
+      "sha256": "75f50e026506606485b7eb4c8748663214e66b13b036c8112300c5c83a0d40ac",
+      "title": "UnauthorizedError: No Authorization header was found"
+    },
+    {
+      "path": "/API/USERS",
+      "status": "401",
+      "size": 972,
+      "sha256": "75f50e026506606485b7eb4c8748663214e66b13b036c8112300c5c83a0d40ac",
+      "title": "UnauthorizedError: No Authorization header was found"
+    },
+    {
+      "path": "//api//Users",
+      "status": "401",
+      "size": 972,
+      "sha256": "75f50e026506606485b7eb4c8748663214e66b13b036c8112300c5c83a0d40ac",
+      "title": "UnauthorizedError: No Authorization header was found"
+    },
+    {
+      "path": "/api/./Users",
+      "status": "500",
+      "size": 2424,
+      "sha256": "45c88374ae2236346a1fe0ed635aa558b555dd487bf24f7f9bf7c38b818e028b",
+      "title": "Error: Unexpected path: /api/./Users"
+    },
+    {
+      "path": "/api/%55sers",
+      "status": "500",
+      "size": 2424,
+      "sha256": "55f7c77ee215b1e1903ba41e854e81d7cf9d49f85376be41d8a813879ba95faf",
+      "title": "Error: Unexpected path: /api/%55sers"
+    },
+    {
+      "path": "/api/Users%00",
+      "status": "500",
+      "size": 2426,
+      "sha256": "ebd7d505cb44f04bcae323b4b3e61e1a6998e9d31443fb6d57e28ec940c1d5db",
+      "title": "Error: Unexpected path: /api/Users%00"
+    }
+  ],
+  "reproduction": {
+    "baseline": {
+      "path": "/rest/user/security-question",
+      "status": "500",
+      "size": 2946,
+      "sha256": "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b"
+    },
+    "dot": {
+      "path": "/rest/./user/security-question",
+      "status": "500",
+      "size": 2460,
+      "sha256": "717b0988dfd348c0a2bb9ad3cce96fdb4ecee3ae2048c7c541ab8c18762ad4fe"
+    },
+    "pct75": {
+      "path": "/rest/%75ser/security-question",
+      "status": "500",
+      "size": 2460,
+      "sha256": "82f02d1f77cb7f365b448362d02d1f2c79363ab7ef329b237464b8b6f3766712"
+    },
+    "null": {
+      "path": "/rest/user/security-question%00",
+      "status": "500",
+      "size": 2462,
+      "sha256": "0d4d951f82744636017898cfca77131dce6e30f4d7fb211f9a6bfb3618e93b0b"
+    },
+    "nullctrl": {
+      "path": "/api/Nonexistent/1",
+      "status": "500",
+      "size": 2436,
+      "sha256": "5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718"
+    }
+  },
+  "within_boot_byte_stable": true,
+  "auth_bypass_observed": false
+}

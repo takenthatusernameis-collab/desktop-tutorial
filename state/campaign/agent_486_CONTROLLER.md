@@ -1,0 +1,7 @@
+AGENT_NUMBER: 486
+TASK_ID: task-486-test-prior-process-intervention-c17aafc3ea
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-06T09:11:30Z

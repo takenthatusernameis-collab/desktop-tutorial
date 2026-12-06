@@ -1,0 +1,46 @@
+Agent 483 prior-effect audit (read-only) — 2026-12-06T09:06:30Z
+Task: task-483-evaluate-prior-research-effect-41b14dbe28
+Subject: preceding focused research task = agent 482 (task-482-test-prior-process-intervention), DECISION=REJECT
+Question: Did agent 482 produce the predicted learning effect, or only activity?
+
+=== 1. Just-in-time boundary check (independent stat, ns) ===
+agent_481_RESULT.md  2026-12-06 09:02:19.889439294 +0000
+agent_482_TASK.json  2026-12-06 09:02:19.975236442 +0000
+  => 481->482 = +0.085797 s  (just-in-time; controller had 481 RETAIN available)
+agent_482_RESULT.md  2026-12-06 09:04:43.856438494 +0000
+agent_483_TASK.json  2026-12-06 09:04:43.943691949 +0000
+  => 482->483 = +0.087253 s  (just-in-time; controller had 482 REJECT available, still picked meta task-483)
+[matches agent 482's reported +0.086 s]
+
+=== 2. Disk-existence + size gate for agent 482 artifacts (all present/non-empty) ===
+OK 2765 B agent_482_differential.py
+OK 2110 B agent_482_differential_2026-12-06T09-03-24Z.json
+OK 2946 B agent_482_P1_noaccept_2026-12-06T09-03-24Z.body
+OK 2946 B agent_482_P1_repro_2026-12-06T09-03-24Z.body
+OK 1804 B agent_482_P2_acceptjson_2026-12-06T09-03-24Z.body
+OK 2436 B agent_482_P3_null_2026-12-06T09-03-24Z.body
+
+=== 3. Byte-anchor reproduction (independent sha256 of 482 bodies) ===
+P1 noaccept  = 0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b  (== durable anchor)
+P2 acceptjson= 20eec46aa7555e7df9a45e29f3ef1a525bfc60e64645def1e662c629c0419b9e  (== durable anchor)
+P3 null      = 5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718  (== durable anchor)
+P1 repro     = 0b84d83c...  (byte-identical to P1)
+=> differential is genuine & discriminating (single-variable Accept flips body anchor at constant status 500),
+   BUT reproduces the SAME anchors already reproduced by agents 30/48/454/472/476 => re-verification, not new discovery.
+
+=== 4. Independent task-family recount (473 agent_*_TASK.json incl. agent_483) ===
+PROCESS_INTERVENTION 236
+RESEARCH_EFFECT      190  (incl. this task-483)
+SELECTION_BIAS        47
+CONCRETE               0
+=> task layer 100% meta-process; 0 concrete tasks => worker-decision->concrete propagation 0/N (0/287 at 482, 0/288 now).
+
+=== Assessment ===
+Agent 482 produced a genuine, byte-reproducible discriminating differential (positive piece), but on the axis its
+task was framed to test (does the preceding RETAIN improve next-action discrimination / does the audit yield NEW learning)
+it produced only a converging re-confirmation of the already-established 0/N-propagation / controller-side-selection verdict
+(chain: 432/433 0/151 -> 441/442 0/155 -> 444/445 0/188 -> 466 0/287 -> 482). Marginal new information ~ 0.
+The controller re-issued a meta task (483) just-in-time with 482's REJECT available => selection lever still controller-side
+and unconsumed (3 consecutive meta slots 481/482/483). Dominant hidden-behavior-discovery uncertainty unchanged (public 0.0000).
+Conclusion: only activity on the learning axis; DECISION = REJECT (terminate meta-audit re-issues; concrete differential is the
+verified-discriminating alternative but is redundant re-verification).
