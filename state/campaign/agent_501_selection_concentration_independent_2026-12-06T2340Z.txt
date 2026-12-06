@@ -1,0 +1,30 @@
+=== FAMILY DISTRIBUTION (distinct task_id slugs) ===
+  PROCESS_INTERVENTION   245
+  RESEARCH_EFFECT        197
+  SELECTION_BIAS         49
+  distinct slugs total: 3
+
+=== TOP SLUGS ===
+   245  test-prior-process-intervention
+   197  evaluate-prior-research-effect
+    49  task-selection-bias
+
+=== REALIZED DISCRIMINATION PER FAMILY ===
+  SELECTION_BIAS         n=  49 realized(FALS+NO_NEW)=  1 rate=0.020  detail={'FALSIFIED': 0, 'NO_NEW_INFORMATION': 1, 'NEW_EVIDENCE': 26, 'NEW_HYPOTHESIS': 0, 'INFRASTRUCTURE_FAILURE': 21, 'OTHER': 1}
+  PROCESS_INTERVENTION   n= 245 realized(FALS+NO_NEW)= 14 rate=0.057  detail={'FALSIFIED': 12, 'NO_NEW_INFORMATION': 2, 'NEW_EVIDENCE': 136, 'NEW_HYPOTHESIS': 0, 'INFRASTRUCTURE_FAILURE': 95, 'OTHER': 0}
+  RESEARCH_EFFECT        n= 197 realized(FALS+NO_NEW)= 27 rate=0.137  detail={'FALSIFIED': 24, 'NO_NEW_INFORMATION': 3, 'NEW_EVIDENCE': 89, 'NEW_HYPOTHESIS': 0, 'INFRASTRUCTURE_FAILURE': 81, 'OTHER': 0}
+
+=== WORKER IMPROVE -> NEXT-SLOT PROPAGATION ===
+  IMPROVE decisions: 160
+  next slot CONCRETE: 0
+  propagation rate: 0.0000
+
+=== POINTER VALIDITY (last 8 slots) ===
+  agent 494: fam=PROCESS_INTERVENTION prev_dec=REJECT         ptr=valid_earlier
+  agent 495: fam=RESEARCH_EFFECT      prev_dec=RETAIN         ptr=valid_earlier
+  agent 496: fam=PROCESS_INTERVENTION prev_dec=UNVERIFIED     ptr=valid_earlier
+  agent 497: fam=RESEARCH_EFFECT      prev_dec=UNVERIFIED     ptr=valid_earlier
+  agent 498: fam=PROCESS_INTERVENTION prev_dec=UNVERIFIED     ptr=valid_earlier
+  agent 499: fam=RESEARCH_EFFECT      prev_dec=UNVERIFIED     ptr=valid_earlier
+  agent 500: fam=PROCESS_INTERVENTION prev_dec=UNVERIFIED     ptr=valid_earlier
+  agent 501: fam=SELECTION_BIAS       prev_dec=<blank>        ptr=blank

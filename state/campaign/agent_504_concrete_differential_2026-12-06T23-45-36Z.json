@@ -1,0 +1,77 @@
+{
+  "agent": 504,
+  "all_anchors_match": true,
+  "anchor_checks": {
+    "P0_baseline_GET_root": {
+      "all_match": true,
+      "sha_match": true,
+      "size_match": true,
+      "status_match": true
+    },
+    "P1_repro_security_question_no_accept": {
+      "all_match": true,
+      "sha_match": true,
+      "size_match": true,
+      "status_match": true
+    },
+    "P1_security_question_no_accept": {
+      "all_match": true,
+      "sha_match": true,
+      "size_match": true,
+      "status_match": true
+    },
+    "P2_security_question_accept_json": {
+      "all_match": true,
+      "sha_match": true,
+      "size_match": true,
+      "status_match": true
+    },
+    "P3_null_nonexistent": {
+      "all_match": true,
+      "sha_match": true,
+      "size_match": true,
+      "status_match": true
+    }
+  },
+  "capture": "body-only (curl -s equivalent)",
+  "cases": {
+    "P0_baseline_GET_root": {
+      "ctype": "text/html; charset=UTF-8",
+      "sha256": "aa97229042ece5a31ad318e31c256a15ec51a5005a5295580af6bcf6bdf36783",
+      "size": 9393,
+      "status": 200
+    },
+    "P1_repro_security_question_no_accept": {
+      "ctype": "text/html; charset=utf-8",
+      "sha256": "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b",
+      "size": 2946,
+      "status": 500
+    },
+    "P1_security_question_no_accept": {
+      "ctype": "text/html; charset=utf-8",
+      "sha256": "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b",
+      "size": 2946,
+      "status": 500
+    },
+    "P2_security_question_accept_json": {
+      "ctype": "application/json; charset=utf-8",
+      "sha256": "20eec46aa7555e7df9a45e29f3ef1a525bfc60e64645def1e662c629c0419b9e",
+      "size": 1804,
+      "status": 500
+    },
+    "P3_null_nonexistent": {
+      "ctype": "text/html; charset=utf-8",
+      "sha256": "5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718",
+      "size": 2436,
+      "status": 500
+    }
+  },
+  "discrimination": {
+    "body_anchor_flips": true,
+    "discriminating": true,
+    "status_constant_500": true
+  },
+  "observed_utc": "2026-12-06T23:45:36Z",
+  "p1_repro_byte_identical": true,
+  "target": "http://lab-mutator:3000"
+}
