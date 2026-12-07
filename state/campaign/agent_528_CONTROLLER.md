@@ -1,0 +1,7 @@
+AGENT_NUMBER: 528
+TASK_ID: task-528-test-prior-process-intervention-2b31e6dbae
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-07T19:21:53Z
