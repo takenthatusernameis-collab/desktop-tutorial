@@ -1,0 +1,12 @@
+{
+  "behavioral_differences": 1,
+  "candidate_count": 1,
+  "family_id": "fam_97_metrics_baseline",
+  "generation": 320,
+  "generation_id": "gen-0320-fam_97_metrics_baseline",
+  "information_gain": 1.0,
+  "observed_at": "2026-12-09T02:15:48Z",
+  "promising_candidates": [],
+  "repeat_reproductions": 0,
+  "surface_id": "surf_97_metrics"
+}
