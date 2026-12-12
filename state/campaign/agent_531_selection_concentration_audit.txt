@@ -1,0 +1,20 @@
+TASK parsed 521 RESULTS parsed 520
+Top primary questions (all-time):
+   260  Does the preceding process decision improve the quality or discrimination of the next boun
+   209  Did the preceding focused research task produce the predicted learning effect, or did it o
+    52  Is current task selection over-favoring already-explored or low-yield directions?
+
+SEL exact re-issues: 52 agents [11, 21, 31, 41, 51, 61, 71, 81, 91, 101, 111, 121, 131, 141, 151, 161, 171, 181, 191, 201, 211, 221, 231, 241, 251, 261, 271, 281, 291, 301, 311, 321, 331, 341, 351, 361, 371, 381, 391, 401, 421, 431, 441, 451, 461, 471, 481, 491, 501, 511, 521, 531]
+Gaps: Counter({10: 50, 20: 1})  mod10: Counter({1: 52})
+Outcomes: {'INFRASTRUCTURE_FAILURE': 22, 'NEW_EVIDENCE': 27, 'NO_NEW_INFORMATION': 1, 'NEW_HYPOTHESIS': 1, 'MISSING': 1}
+Decisions: {'UNVERIFIED': 22, 'IMPROVE': 26, 'REJECT': 2, 'RETAIN': 1, 'MISSING': 1}
+SEL_all: valid-discrimination 1/29 = 3.4% [461]
+SEL_421+: valid-discrimination 1/10 = 10.0% [461]
+OTHER_421+: valid-discrimination 20/42 = 47.6% [453, 503, 464, 463, 473, 444, 492, 443, 493, 445, 442, 432, 452, 466, 437, 472, 502, 465, 433, 483]
+
+Next-agent primary question after SEL:
+   51  Does the preceding process decision improve the quality or discrimination of the next boun
+
+SEL IMPROVE total 26; >=421 IMPROVE 7 [421, 431, 441, 471, 491, 501, 521]
+Concrete (non-meta) follow-on after >=421 IMPROVE: 0/7
+Task-id slugs all-time: {'test-prior-process-intervention': 260, 'evaluate-prior-research-effect': 209, 'task-selection-bias': 52}

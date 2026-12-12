@@ -1,0 +1,34 @@
+Agent 533 audit of agent 532 (slot 2/10) - independent verification
+observed_at: 2026-12-12T04:33:52Z (fresh session, SECURITY_RESEARCH_TARGET=http://lab-mutator:3000)
+
+DISK GATE (532 artifacts claimed in CHANGED):
+- state/campaign/agent_532_conjunctive_filter_test.py EXISTS 4926B sha256_16=ca24f6480866b3fa
+- state/campaign/agent_532_conjunctive_filter_test_out.json EXISTS 5952B sha256_16=efadf352d92cdcb7 observed_at=2026-12-12T04:29:24Z
+- state/campaign/agent_532_RESULT.md EXISTS 4308B OUTCOME=NEW_EVIDENCE DECISION=RETAIN
+
+FRESH REPRODUCTION (9 decisive probes, all MATCH532=True byte-for-byte):
+- /api/Challenges/ 200/67662 sha=9cd7ed12ce600927 count=116
+- /api/Challenges/?solved=true 200/1125 sha=4231cd7facfe8552 ids=[27,97]
+- /api/Challenges/?difficulty=1 200/6893 sha=58d3ad6726e3bc1e count=13
+- /api/Challenges/?difficulty=2 200/11332 sha=117d2f97c50cd3e9 count=19
+- /api/Challenges/?solved=true&difficulty=2 200/30 sha=20bc1392a17b383b count=0
+- /api/Challenges/?difficulty=2&solved=true 200/30 sha=20bc1392a17b383b count=0 (order-invariant)
+- /api/Challenges/?difficulty=1&difficulty=2 200/18196 sha=b3420d2cabe6c4d1 count=32=13+19 (union)
+- /api/Challenges/?difficulty=2&difficulty=1 200/18196 sha=b3420d2cabe6c4d1 count=32 (order-invariant)
+- /api/Challenges/?search=zzzz_nonexistent_999 200/67662 sha=9cd7ed12ce600927 == baseline (null ignored)
+Verdict re-derived: H1 all-AND FALSIFIED (dup unions); H2 first-wins FALSIFIED (order-invariant);
+H3 all-OR FALSIFIED (cross->0 not 21); H4 precedence FALSIFIED (0 is neither single result).
+Supported: distinct-param AND; same-param-duplicate OR; unknown params ignored.
+
+NOVELTY vs DURABLE RECORD:
+- A40 (LEARNING_STATE.md:108,132) verified single-filter only; grep for conjunctive/empty-intersection/distinct-param AND in reports/benchmark_research.md+LEARNING_STATE.md returns only single-filter rows (0 composition mentions). Composition rule is new discriminating information.
+
+PRE-INTERVENTION CONTRAST (independent re-parse this session):
+- 523 TASK / 523 RESULT. Exactly 3 primary questions: process-decision 261, research-effect 210, selection-bias 52 = 100% meta, 0 concrete by framing.
+- SEL family 52x: outcomes NEW_EVIDENCE 28 / INFRASTRUCTURE_FAILURE 22 / NO_NEW_INFO 1 / NEW_HYPOTHESIS 1; decisions IMPROVE 26 / UNVERIFIED 22 / REJECT 3 / RETAIN 1. Corroborates 531 (52x, 1/29=3.4% valid >=421 context, 0/7 concrete follow-ons); +1/+1 delta vs 531 parse = slots 532/533 themselves.
+
+BOUNDARY / PROPAGATION SPLIT:
+- 532_RESULT mtime 2026-12-12T04:33:17.347102Z vs 533_TASK 2026-12-12T04:33:17.420475Z delta=+0.0734s just-in-time.
+- 531_RESULT->532_TASK delta=+0.0634s. 533 is LEARNING_PROCESS meta (evaluate-prior-research-effect), NOT 532 NEXT prescription (fresh-boot stability evaluation). Content propagated as evidence; worker DECISION did not change next-slot selection (controller-side residual, established 0/N pattern).
+
+SPLIT VERDICT: CONTENT RETAIN-verified (on-disk artifacts + fresh byte-identical reproduction + novelty). SELECTION residual controller-side; do not re-audit propagation again.

@@ -1,0 +1,19 @@
+Agent 535 audit of agent 534 (slot 4/10) - effect vs activity, artifact-only (no 4th target probe: 532 origin + 533 repro + 534 repro saturate same-boot reproduction)
+observed_at: 2026-12-12T04:41:19Z boundary; audit recomputed from stored artifacts predating/postdating 534 independently of its RESULT prose.
+
+DISK+HASH GATE (534 CHANGED claims):
+- agent_534_freshboot_composition_probe.py EXISTS 6899B sha16=5f13e8ed6b8fde9d (claims 6899B/5f13e8ed MATCH)
+- agent_534_freshboot_composition_probe_out.json EXISTS 5344B sha16=a39a6d76fb7b47f0 observed_at 2026-12-12T04:39:07Z (claims 5344B/a39a6d76 MATCH)
+- agent_534_RESULT.md EXISTS 4189B sha16=11ff53cd1cbfc2b6 OUTCOME=NEW_EVIDENCE DECISION=RETAIN
+
+PREDECLARATION CHECK: harness embeds 532 expectations (9cd7ed12/4231cd7f/20bc1392/b3420d2c) and mutually exclusive outcomes A absolute+rule / B rule-only / C rule broken / D unreachable BEFORE first request; rule checks recomputed from THIS session's singles so volatile solved-set drift cannot falsely falsify/confirm.
+
+INDEPENDENT COMPARISON 532(out 04:29:24Z) vs 534(out 04:39:07Z), 9 shared probes all match sha+count+ids:
+baseline 67662B 9cd7ed12/116; solved=true 1125B 4231cd7f/[27,97]; d1 6893B 58d3ad67/13; d2 11332B 117d2f97/19; solved&d2 30B 20bc1392/0 both orders; d1&d2 18196B b3420d2c/32 both orders; null search==baseline.
+Rule recomputed from 534 stored sets: cross==solved∩d2 True; dup==d1∪d2 True; both order-invariant True; null==baseline True. Verdict A_absolute_and_rule_stable_fresh_session confirmed from bytes, not prose.
+
+SCOPE LIMIT (534 itself marks UNVERIFIED): fresh-session != fresh-boot. Same boot, ~10 min span (04:29->04:39Z); worker cannot reboot target. Cross-boot/power-cycle stability remains open; outcome A = data+rule stability cross-session on this boot, stronger than B rule-only, weaker than true reboot proof.
+
+BOUNDARY/SPLIT: 533 RESULT mtime 04:36:30.294Z vs 534 TASK 04:36:30.355Z (+0.061s just-in-time) and 534 executed 533 NEXT verbatim (one decisive probe, no propagation re-audit) => content prescription propagated odd->even this block. 534 RESULT 04:41:18.984Z vs 535 TASK 04:41:19.046Z (+0.062s) yet slot5 is again LEARNING_PROCESS meta, not 534 NEXT final-synthesis evaluation => selection layer remains controller-side 0/N residual; does not discount verified content.
+
+VERDICT: Useful learning at content layer (predeclared discriminating probe, strongest outcome, independently corroborated vs pre-534 artifacts 532/533). RETAIN the probe protocol; correct label fresh-boot->fresh-session; hand off true-boot test + selection retirement to controller/final synthesis. Do not re-probe composition on this boot.

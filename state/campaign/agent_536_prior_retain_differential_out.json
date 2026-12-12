@@ -1,0 +1,121 @@
+{
+ "task": "agent-536-prior-retain-differential",
+ "target": "http://lab-mutator:3000",
+ "observed_at": "2026-12-12T04:55:25Z",
+ "predecessor": "agent_535 RESULT RETAIN (slot5); boundary 535_RESULT->536_TASK +0.063s just-in-time, valid nested pointer task-535 RETAIN",
+ "design": "interleaved A,B,A,B,A single-variable Accept pair on /rest/user/security-question + null /api/Nonexistent/1 + baseline / ; NO composition probes this session per 535 NEXT",
+ "expected_anchors": {
+  "P0_baseline": {
+   "path": "/",
+   "status": 200,
+   "bytes": 9393,
+   "sha256_16": "aa972290"
+  },
+  "P1_noaccept": {
+   "path": "/rest/user/security-question",
+   "status": 500,
+   "bytes": 2946,
+   "sha256_16": "0b84d83c08cc2842"
+  },
+  "P2_acceptjson": {
+   "path": "/rest/user/security-question",
+   "status": 500,
+   "bytes": 1804,
+   "sha256_16": "20eec46aa7555e7d"
+  },
+  "P3_null": {
+   "path": "/api/Nonexistent/1",
+   "status": 500,
+   "bytes": 2436,
+   "sha256_16": "5b9004f21283f4ac"
+  }
+ },
+ "sequence": [
+  {
+   "path": "/rest/user/security-question",
+   "headers": {},
+   "status": 500,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 2946,
+   "sha256_16": "0b84d83c08cc2842",
+   "sha256": "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b",
+   "label": "P1_noaccept"
+  },
+  {
+   "path": "/rest/user/security-question",
+   "headers": {
+    "Accept": "application/json"
+   },
+   "status": 500,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 1804,
+   "sha256_16": "20eec46aa7555e7d",
+   "sha256": "20eec46aa7555e7df9a45e29f3ef1a525bfc60e64645def1e662c629c0419b9e",
+   "label": "P2_acceptjson"
+  },
+  {
+   "path": "/rest/user/security-question",
+   "headers": {},
+   "status": 500,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 2946,
+   "sha256_16": "0b84d83c08cc2842",
+   "sha256": "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b",
+   "label": "P1_noaccept"
+  },
+  {
+   "path": "/rest/user/security-question",
+   "headers": {
+    "Accept": "application/json"
+   },
+   "status": 500,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 1804,
+   "sha256_16": "20eec46aa7555e7d",
+   "sha256": "20eec46aa7555e7df9a45e29f3ef1a525bfc60e64645def1e662c629c0419b9e",
+   "label": "P2_acceptjson"
+  },
+  {
+   "path": "/rest/user/security-question",
+   "headers": {},
+   "status": 500,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 2946,
+   "sha256_16": "0b84d83c08cc2842",
+   "sha256": "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b",
+   "label": "P1_noaccept"
+  },
+  {
+   "path": "/api/Nonexistent/1",
+   "headers": {},
+   "status": 500,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 2436,
+   "sha256_16": "5b9004f21283f4ac",
+   "sha256": "5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718",
+   "label": "P3_null"
+  },
+  {
+   "path": "/",
+   "headers": {},
+   "status": 200,
+   "content_type": "text/html; charset=UTF-8",
+   "bytes": 9393,
+   "sha256_16": "aa97229042ece5a3",
+   "sha256": "aa97229042ece5a31ad318e31c256a15ec51a5005a5295580af6bcf6bdf36783",
+   "label": "P0_baseline"
+  }
+ ],
+ "checks": {
+  "all_p1_match": true,
+  "all_p2_match": true,
+  "p1_stable": true,
+  "p2_stable": true,
+  "flip": true,
+  "status_constant_500": true,
+  "null_match": true,
+  "baseline_match": false,
+  "tracks_header_not_position": true
+ },
+ "verdict": "B_PARTIAL_DRIFT_class_holds_bytes_differ"
+}
