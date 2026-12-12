@@ -1,0 +1,23 @@
+Agent 542 slot-2 concrete differential (2026-12-12T19:55:50Z observed)
+Target: http://lab-mutator:3000 (SECURITY_RESEARCH_TARGET)
+Predecessor: agent 541 REJECT (retire slot-1 selection-bias family; assign slot 2 one concrete falsifiable differential)
+
+P1 conjunctive (new session, read-only GETs):
+ P1a ?solved=true&difficulty=1 -> 200, 1125B, n=2 ids=[27,97], sha256[:12]=3e6cf1028c16
+ P1b ?solved=true&difficulty=2 -> 200, 30B, n=0, sha=20bc1392a17b (empty set {"data":[]})
+ P1c ?key=errorHandlingChallenge&solved=true -> 200, 570B, n=1 ids=[27], sha=d96914126e71
+ P1d ?key=errorHandlingChallenge&difficulty=2 -> 200, 30B, n=0, sha=20bc1392a17b
+ P1e ?category=Security%20Misconfiguration&difficulty=1 -> 200, 570B, n=1 ids=[27], sha=d96914126e71
+P2 single-filter controls:
+ P2a baseline /api/Challenges/ -> 200, 67662B, n=116, sha=730283c1bd89
+ P2b ?solved=true -> 200, 1125B, n=2 ids=[27,97], sha=3e6cf1028c16
+ P2c ?key=errorHandlingChallenge -> 200, 570B, n=1 ids=[27], sha=d96914126e71
+ P2d ?difficulty=1 -> 200, 6893B, n=13, sha=a6f36928706c
+P3 null controls:
+ P3 ?solved=true&search=zzzz -> 200, 1125B, n=2 (search ignored; identical to P2b)
+ P3 ?Solved=true&difficulty=1 -> 200, 6893B, n=13 (keys case-sensitive; Solved ignored, identical to P2d)
+Fresh reproduction (new requests):
+ REPRO P1b -> n=0 sha=20bc1392a17b383b ; REPRO P1a -> n=2 ids=[27,97] sha=3e6cf1028c1685fa ; REPRO P1d -> n=0 sha=20bc1392a17b383b
+
+Discrimination: conjunctive AND semantics. P1b/P1d empty falsify (i) first-value-wins, (ii) last-value-wins, (iii) single-filter dominance, all of which predict non-empty. Composition = intersection of single-filter sets.
+Overlap note: agents 532/534 ran ?solved=true&difficulty=2 -> 0 on earlier boots; this session is a cross-boot replication. Counts stable; bytes drift (baseline sha 730283c1bd89 here vs 9cd7ed12 in 532; solved=true sha 3e6cf1028c16 here vs 4231cd7f in 532/534) at identical sizes/counts.

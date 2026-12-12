@@ -1,0 +1,8 @@
+agent_546 single-variable Accept generalization on GET /redirect?continue=http://example.com
+observed_at 2026-12-12T20:38:57Z target http://lab-mutator:3000 (read-only GETs, bodies hashed not stored)
+P0 no-Accept            500 text/html        2531B sha256 020023ff4f9ae2b934531ecd4f7f04d012a055a23b67e99de52dbc3f7ec4ec48 (matches durable anchor)
+N1 Accept:text/plain    500 text/plain       1292B sha256 bf58cb8ac2e9d3945621da4a66b3fb772392eaf1cde302542a6e3c9319ccff7d (NEW)
+N1b fresh repro          500 text/plain       1292B sha256 bf58cb8ac2e9d3945621da4a66b3fb772392eaf1cde302542a6e3c9319ccff7d (byte-identical)
+P2 Accept:application/json 500 application/json 1419B sha256 c051464f89c42028703dc36328fbd4c21ead3d5c03e2beafc34cef6688045bcc (NEW control anchor)
+P3 null /api/Nonexistent/1 500 text/html     2436B sha256 5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718 (durable anchor match)
+Verdict: status constant 500, body anchor flips per Accept; 3 representations separated. Falsifies Accept-ignored and binary html/json-only models; supports per-Accept representation selection on independent /redirect TypeError route (generalizes 544 security-question text/plain finding).

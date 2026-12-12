@@ -1,0 +1,9 @@
+Agent 548 slot-8 generalization probe (ts 2026-12-12T20:50:21Z, target http://lab-mutator:3000, fresh session)
+P1_memories_noAccept         GET /rest/memories Accept=None -> 200 ct=application/json; charset=utf-8 len=6183 sha256=6e52ce185a9c3e77b415412765ad27b9d90b77448c17895cac01756b15921bca
+P2_memories_textplain        GET /rest/memories Accept='text/plain' -> 200 ct=application/json; charset=utf-8 len=6183 sha256=6e52ce185a9c3e77b415412765ad27b9d90b77448c17895cac01756b15921bca
+P3_memories_json             GET /rest/memories Accept='application/json' -> 200 ct=application/json; charset=utf-8 len=6183 sha256=6e52ce185a9c3e77b415412765ad27b9d90b77448c17895cac01756b15921bca
+P1b_memories_repro           GET /rest/memories Accept=None -> 200 ct=application/json; charset=utf-8 len=6183 sha256=6e52ce185a9c3e77b415412765ad27b9d90b77448c17895cac01756b15921bca
+N1_memories_html_ctrl        GET /rest/memories Accept='text/html' -> 200 ct=application/json; charset=utf-8 len=6183 sha256=6e52ce185a9c3e77b415412765ad27b9d90b77448c17895cac01756b15921bca
+NULL_textplain               GET /rest/NonexistentRoute123 Accept='text/plain' -> 500 ct=text/plain; charset=utf-8 len=1245 sha256=1efd309779d678c1a9cd887162fd96dbe2dd8a1cf2c26d026d6fed26634dfd18
+NULL_noAccept                GET /rest/NonexistentRoute123 Accept=None -> 500 ct=text/html; charset=utf-8 len=2450 sha256=50ebae5b737d749ffdf2633da2a42b0b73d14374f6f6eab4dab5a1bd9227d785
+INTERPRETATION: success route /rest/memories invariant across Accept (byte-identical 200 JSON); nonexistent-route null flips with Accept (2450B text/html -> 1245B text/plain, status constant 500) = global Express error-handler negotiation, not route-specific feature. Falsifies route-specific representation model implied by 544/546; supports global-error-handler model.

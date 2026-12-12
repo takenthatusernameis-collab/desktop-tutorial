@@ -1,0 +1,20 @@
+Agent 550 bounded test of 549 REJECT (REJECT of 548: reclassify 544/546 Accept anchors as global error-handler artifacts)
+TS 2026-12-12T21:01:17Z
+Target http://lab-mutator:3000
+
+S0 /api/Challenges/ Accept=(none) -> 200 application/json; charset=utf-8 67662B sha256=730283c1bd899fcdc4657187ded3e2894b829f43490942e7d87714a6980fd846
+S1 /api/Challenges/ Accept=text/plain -> 200 application/json; charset=utf-8 67662B sha256=730283c1bd899fcdc4657187ded3e2894b829f43490942e7d87714a6980fd846
+S2 /api/Challenges/ Accept=application/json -> 200 application/json; charset=utf-8 67662B sha256=730283c1bd899fcdc4657187ded3e2894b829f43490942e7d87714a6980fd846
+S3 /api/Challenges/ Accept=text/html -> 200 application/json; charset=utf-8 67662B sha256=730283c1bd899fcdc4657187ded3e2894b829f43490942e7d87714a6980fd846
+S1b /api/Challenges/ Accept=text/plain -> 200 application/json; charset=utf-8 67662B sha256=730283c1bd899fcdc4657187ded3e2894b829f43490942e7d87714a6980fd846
+E0 /rest/NonexistentXYZ550 Accept=(none) -> 500 text/html; charset=utf-8 2446B sha256=d8ff52b80d5ee485ac49f49ce6168efcd5488e61dc35b4f28f87dfb55262d136
+E1 /rest/NonexistentXYZ550 Accept=text/plain -> 500 text/plain; charset=utf-8 1243B sha256=d040ae1eb8161fc7f206b0cf4a7b965778b12aa6cd91de66bf6627d3517ccbe4
+E2 /rest/NonexistentXYZ550 Accept=application/json -> 500 application/json; charset=utf-8 1354B sha256=9f69f5071ee80d150d753a730811846229c24555f33408ec4fe8249f8acb46e1
+C0 /rest/memories Accept=(none) -> 200 application/json; charset=utf-8 6183B sha256=6e52ce185a9c3e77b415412765ad27b9d90b77448c17895cac01756b15921bca
+C1 /rest/memories Accept=text/plain -> 200 application/json; charset=utf-8 6183B sha256=6e52ce185a9c3e77b415412765ad27b9d90b77448c17895cac01756b15921bca
+N0 /rest/NonexistentRoute123 Accept=(none) -> 500 text/html; charset=utf-8 2450B sha256=50ebae5b737d749ffdf2633da2a42b0b73d14374f6f6eab4dab5a1bd9227d785
+N1 /rest/NonexistentRoute123 Accept=text/plain -> 500 text/plain; charset=utf-8 1245B sha256=1efd309779d678c1a9cd887162fd96dbe2dd8a1cf2c26d026d6fed26634dfd18
+
+success_invariant=True
+error_flips=True
+memories_control=6e52ce185a9c3e77b415412765ad27b9d90b77448c17895cac01756b15921bca

@@ -1,0 +1,8 @@
+agent_541 selection-concentration independent recount (fresh parse this session)
+distinct TASK agents: 531 (range 11-541)
+slug counts: test-prior-process-intervention=265 (49.9%), evaluate-prior-research-effect=213 (40.1%), task-selection-bias=53 (10.0%)
+concrete target-research tasks: 0/531 (only 3 meta slugs exist)
+task-selection-bias: 53 incl. current 541; outcomes={'INFRASTRUCTURE_FAILURE': 22, 'NEW_EVIDENCE': 28, 'NO_MEMO': 1, 'NEW_HYPOTHESIS': 1, 'NO_NEW_INFORMATION': 1}
+  realized discrimination FALSIFIED+NO_NEW_INFO=1/52 completed; valid-only (excl INFRASTRUCTURE_FAILURE) =1/30
+candidate layer (PROGRAM.json): surfaces=16 families=22 policy={'exploration_reserve_fraction': 0.3, 'max_candidates_per_generation': 12, 'max_generations_per_activation': 24} -> breadth-maximal, concentration is task/question-layer only
+541 previous_task_id/previous_decision: blank (top-level None; selection_basis previous_*='')
