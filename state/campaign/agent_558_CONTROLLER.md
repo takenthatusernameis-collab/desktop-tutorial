@@ -1,0 +1,7 @@
+AGENT_NUMBER: 558
+TASK_ID: task-558-test-prior-process-intervention-adda7ec64b
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-13T09:03:14Z

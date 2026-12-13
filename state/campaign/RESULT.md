@@ -1,19 +1,19 @@
-OUTCOME_CLASS: NEW_EVIDENCE
-TASK_ID: task-550-test-prior-process-intervention-cd8bc6d0a7
+OUTCOME_CLASS:
+TASK_ID: task-560-test-prior-process-intervention-3b16534bdc
 PRIMARY_QUESTION: Does the preceding process decision improve the quality or discrimination of the next bounded research action?
-BOTTLENECK: Need empirical evidence for the preceding decision (REJECT).
-INFORMATION_GAP: Slot 10 final synthesis: reclassify 544/546 Accept anchors as global error-handler artifacts (per 548 null flip, reproduced 549), do not promote as route-level features, and retire meta families controller-side.
+BOTTLENECK: Need empirical evidence for the preceding decision (UNVERIFIED).
+INFORMATION_GAP: Reassess the highest-value unresolved task from durable evidence.
 BOUNDED_ACTION: Run one controller-approved research comparison or independent reproduction that directly tests the preceding process decision; stop after the result can discriminate between the competing explanations.
 DELIVERABLE: One reproducible research result plus an explicit assessment of whether the preceding process intervention helped.
 SUCCESS_EVIDENCE_CRITERION: The comparison produces new evidence, falsification, or strong negative evidence that could change the next task decision.
 STOP_CONDITION: Stop immediately after the bounded comparison answers the primary question or becomes clearly non-discriminating.
 OUT_OF_SCOPE: No general scanning, no challenge-ID targeting, no hidden-evaluator inference, and no unrelated infrastructure edits.
 VERIFICATION_REQUIREMENT: Use a fresh request, control, or independent reproduction when the target supports it; preserve negative evidence.
-CHANGED: state/campaign/RESULT.md filled in place; created state/campaign/agent_550_global_handler_test_20261212T210117Z.txt (2171 B, sha256 3086b557f37cbc324d95a27612b745e8adbaef57a60b46201c51abb473d8b70c, verified on disk); 12 read-only GETs to authorized target http://lab-mutator:3000 at 2026-12-12T21:01:17Z; zero /redirect, zero security-question probes; no candidate findings/PROGRAM artifacts created (slot-10 final: promotion of anchors as route features is explicitly not recommended below, so no candidate artifact is warranted); no protected files touched.
-VERIFIED: Predecessor 549 verified from durable context (DECISION REJECT; 548 artifact on disk 1809 B sha ad9684776a5b matches its claim; 546 artifact 1201 B sha b4849633fe41 matches). Applying 549's reclassification prescription on two routes never used for Accept tests before (durable-record novelty: Accept variants prior only on security-question, /redirect, /metrics, /rest/memories, /rest/NonexistentRoute123): fresh SUCCESS route GET /api/Challenges/ is Accept-invariant - no-Accept/text-plain/application-json/text-html/fresh-repeat all 200 application/json 67662 B sha256 730283c1bd899fcd... byte-identical, status constant; fresh ERROR route GET /rest/NonexistentXYZ550 (no route logic at all) flips across all three representations - no-Accept 500 text/html 2446 B d8ff52b8..., text/plain 500 1243 B d040ae1e..., application/json 500 1354 B 9f69f507..., status constant 500. 549 controls reproduced byte-identically this session: /rest/memories no-Accept and text/plain both 6e52ce185a9c... (548/549 anchor), /rest/NonexistentRoute123 no-Accept 50ebae5b... vs text/plain 1efd3097... flip. The route-level representation-selection model falsified by 548 predicts an Accept flip on /api/Challenges/ (as on /redirect) - refuted a second time on a new success route; global error-handler negotiation survives on a new error route.
-UNVERIFIED: Whether controller final synthesis actually reclassifies/demotes the 544/546 anchors and retires meta families (outside worker authority, not observable this session); cross-boot stability of the new 730283c1/d8ff52b8/d040ae1e/9f69f507 anchors (single boot, cross-session within boot only); any hidden-solve relevance (aggregate SOLVER_FEEDBACK discovery 0.0000 only, no inference made); internal mechanism of the handler negotiation (inferred from null-flip pattern, not source-observed).
-OBSERVED_EFFECT: Split verdict on 549 REJECT, content layer YES it helped: because 549 REJECTed the route-level framing and prescribed reclassification instead of promotion, this slot ran a two-new-route discrimination test (fresh success + fresh error) instead of promoting or re-probing the 544/546 anchors - the result is cleanly discriminating (success invariant across 4 Accept values, error flips across 3, controls byte-identical to 548/549), confirming the global-handler model on routes never used to build it and removing the last plausible route-specific reading. Selection layer still NO: 549_RESULT mtime 20:59:35.496Z vs 550_TASK.json 20:59:35.576Z = +0.080s just-in-time with the synthesis prescription verbatim in this task's information gap, yet slot 10 remains the meta test-prior-process-intervention family - 7th consecutive just-in-time non-propagation (543->550); the prescription reached the final slot's text but worker tokens still do not change next-slot family selection.
-UNCERTAINTY_TARGETED: Does the preceding process decision (549 REJECT: reclassify 544/546 Accept anchors as global error-handler artifacts, do not promote as route-level features) improve quality/discrimination of the slot-10 bounded action?
-UNCERTAINTY_REDUCED: Yes at content layer (the reclassification prescription produced a decisive fresh-route test in 12 GETs: route-level model refuted a second time on an independent success route, global-handler model corroborated on an independent error route, 548/549 controls byte-stable); no at selection layer (meta non-propagation reached 7 consecutive just-in-time instances; retirement remains controller-side and undecidable at worker level).
-DECISION: RETAIN
-NEXT: Controller final synthesis: reclassify 544/546/550 error-route Accept anchors as global error-handler artifacts (not route features), retain 730283c1/6e52ce18 success-invariance as negative evidence, and retire meta families controller-side.
+CHANGED:
+VERIFIED:
+UNVERIFIED:
+OBSERVED_EFFECT:
+UNCERTAINTY_TARGETED:
+UNCERTAINTY_REDUCED:
+DECISION:
+NEXT:

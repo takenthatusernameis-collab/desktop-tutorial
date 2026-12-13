@@ -1,0 +1,5 @@
+agent_555 prior-effect audit ts=2026-12-13T08:51:03Z base=http://lab-mutator:3000 scope=P0+P1_plain only (no %65, no duplicate-key re-probe per 554 NEXT)
+predeclared: if P0 n=116/67662/sha3ef22a07 and P1 n=1[27]/570/ad98e4ff then 554 anchors live on same boot and its P2 decode claim is well-anchored; else boot drifted
+{"label": "P0", "path": "/api/Challenges/", "status": 200, "bytes": 67662, "sha256": "3ef22a074a3580a0bff5f90ca40e8ef51c05516b73dd4ceb54b78e5bd9bdd985", "n": 116, "ids": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, "}
+{"label": "P1_plain", "path": "/api/Challenges/?key=errorHandlingChallenge", "status": 200, "bytes": 570, "sha256": "ad98e4fffb2be5650625daeea2b2430181fc1823d2ee1a7506ac51ee9bde33b1", "n": 1, "ids": [27]}
+P0_matches=True P1_matches=True

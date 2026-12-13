@@ -51,3 +51,4 @@
 {"agent_count": 10, "allocation": "RESERVED", "campaign_id": "47750712109:attempt:1", "ending_agent_number": 520, "schema_version": 1, "starting_agent_number": 511}
 {"agent_count": 10, "allocation": "RESERVED", "campaign_id": "47865126178:attempt:1", "ending_agent_number": 530, "schema_version": 1, "starting_agent_number": 521}
 {"agent_count": 10, "allocation": "RESERVED", "campaign_id": "48928813349:attempt:1", "ending_agent_number": 540, "schema_version": 1, "starting_agent_number": 531}
+{"agent_count": 10, "allocation": "RESERVED", "campaign_id": "49016762642:attempt:1", "ending_agent_number": 550, "schema_version": 1, "starting_agent_number": 541}

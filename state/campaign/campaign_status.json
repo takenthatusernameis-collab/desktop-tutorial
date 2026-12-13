@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "status": "COMPLETE",
-  "campaign_id": "49016762642:attempt:1",
+  "status": "FAILED",
+  "campaign_id": "49085545053:attempt:1",
   "agent_count": 10,
-  "starting_agent_number": 541,
-  "ending_agent_number": 550,
-  "success_count": 10,
-  "failure_count": 0,
-  "final_agent_status": "SUCCESS",
+  "starting_agent_number": 551,
+  "ending_agent_number": 560,
+  "success_count": 6,
+  "failure_count": 4,
+  "final_agent_status": "FAILED",
   "finalization_status": 0,
-  "finished_utc": "2026-12-12T21:02:31Z"
+  "finished_utc": "2026-12-13T09:03:44Z"
 }

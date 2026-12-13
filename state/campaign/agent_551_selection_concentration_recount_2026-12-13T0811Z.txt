@@ -1,0 +1,5 @@
+state/campaign/agent_551_TASK.json: task_id=task-551-task-selection-bias-65fba019f9 selection_basis.previous_task_id='' previous_decision=''
+COUNTS: 541 TASK files (agents 11-551), 540 RESULT files (11-550)
+slugs: test-prior-process-intervention=270 evaluate-prior-research-effect=217 task-selection-bias=54 (3 distinct, 0 concrete)
+SELECTION_BIAS completed=53 outcomes NEW_EVIDENCE=29 INFRASTRUCTURE_FAILURE=22 NEW_HYPOTHESIS=1 NO_NEW_INFORMATION=1 FALSIFIED=0 realized_discrimination=1/53 (1.9%; 1/31 valid-only)
+preceding slot-1 verdicts: 531 REJECT, 541 REJECT; neither propagated (542 PROCESS_INTERVENTION meta w/ valid nested pointer to task-541; 551 = 54th re-issue w/ BLANK previous pointer)

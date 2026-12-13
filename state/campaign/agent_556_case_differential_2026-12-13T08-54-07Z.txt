@@ -1,0 +1,14 @@
+agent_556_case_differential 2026-12-13T08:54:07Z target=http://lab-mutator:3000
+Predeclared models: M1 case-insensitive match (P2==P1,n=1); M2 exact case-sensitive (P2 n=0); M3 ignore-param (P2 n=116)
+Single variable: letter case of key value only. Distinct from duplicate-key composition (552/553) and %65 encoding (554/555); neither re-probed semantically here.
+P0 /api/Challenges/ -> 200/67662B sha256=3ef22a074a3580a0 n=116 (same-boot anchor ==552/553/554/555)
+P1 ?key=errorHandlingChallenge -> 200/570B sha256=ad98e4fffb2be565 n=1 ids=[27] (==552/553/554/555 plain anchor)
+P2 ?key=ERRORHANDLINGCHALLENGE -> 200/30B sha256=20bc1392a17b383b n=0 ids=[] (== null empty-result anchor)
+P2b fresh repro P2 -> byte-identical to P2 (20bc1392a17b383b)
+P2c ?key=errorhandlingchallenge (all-lower) -> 200/30B sha256=20bc1392a17b383b n=0
+P3 null ?key=NoSuchChallengeKey556 -> 200/30B sha256=20bc1392a17b383b n=0
+CHECKS: M1=False M2=True M3=False; status constant 200 all rows; P0_boot_anchor=True
+VERDICT: M2_case_sensitive_survives_INFORMATIVE_NEGATIVE
+Novelty: grep of agent_55x RESULTs/reports found no prior case-variant key test (only word "case" in 552 phrase "keys case/counts" describing payload sensitivity, not a case differential).
+Boundary: agent_555_RESULT mtime 1797151924.433190Z vs agent_556_TASK 1797151924.497770Z delta +0.0646s just-in-time; selection_basis previous_task_id=task-555-evaluate-prior-research-effect-391b26b10d previous_decision=RETAIN valid same campaign 49085545053:attempt:1; slot 6 is meta-framed test-prior-process-intervention yet executed concrete differential per 555 NEXT.
+Artifact gate: 555 audit on disk 851B sha256 a07cb8bb5e7896703afe7878338afee0b38bbaef9519e2ff14bb0a10de2613c1 == claim; 554 artifact 2214B sha256 4862fd41... == claim.
