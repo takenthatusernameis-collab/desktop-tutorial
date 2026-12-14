@@ -1,0 +1,77 @@
+{
+ "ts": "2026-12-14T00:29:45Z",
+ "base": "http://lab-mutator:3000",
+ "probes": [
+  {
+   "label": "cat_trailing",
+   "path": "/api/Challenges/?category=Injection%20",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639"
+  },
+  {
+   "label": "cat_exact",
+   "path": "/api/Challenges/?category=Injection",
+   "status": 200,
+   "len": 8509,
+   "sha256": "205dc9e4a0a53c76e88cf32c0b4749e60a6ea147c699b28f36403000a002241f"
+  },
+  {
+   "label": "diff_trailing",
+   "path": "/api/Challenges/?difficulty=1%20",
+   "status": 200,
+   "len": 6893,
+   "sha256": "61a0f213e2a28f02e6cd90a300039a6b0605c538352d4ae5419aca82cac44742"
+  },
+  {
+   "label": "diff_exact",
+   "path": "/api/Challenges/?difficulty=1",
+   "status": 200,
+   "len": 6893,
+   "sha256": "61a0f213e2a28f02e6cd90a300039a6b0605c538352d4ae5419aca82cac44742"
+  },
+  {
+   "label": "no_param",
+   "path": "/api/Challenges/",
+   "status": 200,
+   "len": 67662,
+   "sha256": "4b64d321e12b4429bdda266859ef6488dc49050e5d56dd3f589a86d586088c23"
+  },
+  {
+   "label": "exact_key",
+   "path": "/api/Challenges/?key=passwordHashLeakChallenge",
+   "status": 200,
+   "len": 582,
+   "sha256": "7460e4a24a1d84ce07acffea4260d487c092537794ef3097a70e8ef87ac5bdee"
+  },
+  {
+   "label": "novel_solved_trailing",
+   "path": "/api/Challenges/?solved=true%20",
+   "status": 200,
+   "len": 1125,
+   "sha256": "11aa2dd79672538868b0bf4b78853003db48084865103596b08ded1c151e9fbb"
+  },
+  {
+   "label": "novel_solved_exact",
+   "path": "/api/Challenges/?solved=true",
+   "status": 200,
+   "len": 1125,
+   "sha256": "11aa2dd79672538868b0bf4b78853003db48084865103596b08ded1c151e9fbb"
+  },
+  {
+   "label": "novel_diff_plusespace",
+   "path": "/api/Challenges/?difficulty=1+",
+   "status": 200,
+   "len": 6893,
+   "sha256": "61a0f213e2a28f02e6cd90a300039a6b0605c538352d4ae5419aca82cac44742"
+  },
+  {
+   "label": "novel_cat_plus",
+   "path": "/api/Challenges/?category=Injection+",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639"
+  }
+ ],
+ "artifact_of": "agent-567 audit of 566 RETAIN"
+}

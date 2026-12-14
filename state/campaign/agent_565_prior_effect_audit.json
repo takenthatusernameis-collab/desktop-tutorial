@@ -1,0 +1,48 @@
+{
+ "ts": "2026-12-14T00:19:19Z",
+ "base": "http://lab-mutator:3000",
+ "probes": [
+  {
+   "label": "cat trailing%20",
+   "path": "/api/Challenges/?category=Injection%20",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639"
+  },
+  {
+   "label": "cat exact",
+   "path": "/api/Challenges/?category=Injection",
+   "status": 200,
+   "len": 8509,
+   "sha256": "205dc9e4a0a53c76e88cf32c0b4749e60a6ea147c699b28f36403000a002241f"
+  },
+  {
+   "label": "diff trailing%20",
+   "path": "/api/Challenges/?difficulty=1%20",
+   "status": 200,
+   "len": 6893,
+   "sha256": "61a0f213e2a28f02e6cd90a300039a6b0605c538352d4ae5419aca82cac44742"
+  },
+  {
+   "label": "diff exact",
+   "path": "/api/Challenges/?difficulty=1",
+   "status": 200,
+   "len": 6893,
+   "sha256": "61a0f213e2a28f02e6cd90a300039a6b0605c538352d4ae5419aca82cac44742"
+  },
+  {
+   "label": "no-param null",
+   "path": "/api/Challenges/",
+   "status": 200,
+   "len": 67662,
+   "sha256": "4b64d321e12b4429bdda266859ef6488dc49050e5d56dd3f589a86d586088c23"
+  },
+  {
+   "label": "root",
+   "path": "/",
+   "status": 200,
+   "len": 9393,
+   "sha256": "aa97229042ece5a31ad318e31c256a15ec51a5005a5295580af6bcf6bdf36783"
+  }
+ ]
+}

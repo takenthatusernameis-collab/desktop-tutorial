@@ -1,0 +1,8 @@
+agent_561 selection-concentration independent recount (fresh parse this session, 2026-12-13)
+tasks: 551 (agents 11-561 incl current) results: 550 (11-560)
+slugs: test-prior-process-intervention=275 evaluate-prior-research-effect=221 task-selection-bias=55 (3 distinct, 0 concrete target-research)
+selection-bias family: 54 completed outcomes NEW_EVIDENCE=30 INFRASTRUCTURE_FAILURE=22 NEW_HYPOTHESIS=1 NO_NEW_INFORMATION=1 FALSIFIED=0 ; decisions IMPROVE=26 UNVERIFIED=22 REJECT=5 RETAIN=1 ; realized discrimination 1/54 completed (1/32 valid-only, sole discriminator agent 461)
+other meta families: 45/295 valid-only discrimination (15.3%)
+recent windows: 521-560 sel 0/4 valid-only, other 2/22 (548,549 FALSIFIED concrete Accept differentials); 541-560 sel 0/2, other 2/14; 551-560 sel 0/1, other 0/5
+slot-1 chain: 511/521/531/541/551/561 all blank previous_task_id/previous_decision (top None, basis ''); next agent after each sel is always test-prior-process-intervention regardless of verdict (incl. 531 REJECT->532, 541 REJECT->542, 551 REJECT->552 with valid nested pointer)
+independent artifacts checked: agent_551 recount (541 tasks, matching trend), agent_541 recount, agent_531 audit, agent_548/549 FALSIFIED concrete differentials (memories Accept-invariance + null flip, byte-stable) as contrast class

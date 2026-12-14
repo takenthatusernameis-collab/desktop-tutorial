@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-14T00:15:10Z",
+ "base": "http://lab-mutator:3000",
+ "probes": [
+  {
+   "label": "P0 baseline",
+   "path": "/api/Challenges/",
+   "status": 200,
+   "len": 67662,
+   "sha256": "4b64d321e12b4429bdda266859ef6488dc49050e5d56dd3f589a86d586088c23",
+   "preview": "{\"status\":\"success\",\"data\":[{\"id\":1,\"key\":\"passwordHashLeakChallenge\",\"name\":\"Password Hash Leak\",\"category\":\"Sensitive "
+  },
+  {
+   "label": "P1 A-exact category",
+   "path": "/api/Challenges/?category=Injection",
+   "status": 200,
+   "len": 8509,
+   "sha256": "205dc9e4a0a53c76e88cf32c0b4749e60a6ea147c699b28f36403000a002241f",
+   "preview": "{\"status\":\"success\",\"data\":[{\"id\":16,\"key\":\"christmasSpecialChallenge\",\"name\":\"Christmas Special\",\"category\":\"Injection\""
+  },
+  {
+   "label": "P2 A-trailing%20",
+   "path": "/api/Challenges/?category=Injection%20",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "preview": "{\"status\":\"success\",\"data\":[]}"
+  },
+  {
+   "label": "P3 A-leading%20",
+   "path": "/api/Challenges/?category=%20Injection",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "preview": "{\"status\":\"success\",\"data\":[]}"
+  },
+  {
+   "label": "P4 A-plus",
+   "path": "/api/Challenges/?category=Injection+",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "preview": "{\"status\":\"success\",\"data\":[]}"
+  },
+  {
+   "label": "P5 A-empty",
+   "path": "/api/Challenges/?category=",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "preview": "{\"status\":\"success\",\"data\":[]}"
+  },
+  {
+   "label": "P6 truth-anchor key-exact",
+   "path": "/api/Challenges/?key=passwordHashLeakChallenge",
+   "status": 200,
+   "len": 582,
+   "sha256": "7460e4a24a1d84ce07acffea4260d487c092537794ef3097a70e8ef87ac5bdee",
+   "preview": "{\"status\":\"success\",\"data\":[{\"id\":1,\"key\":\"passwordHashLeakChallenge\",\"name\":\"Password Hash Leak\",\"category\":\"Sensitive "
+  },
+  {
+   "label": "P7 difficulty-exact",
+   "path": "/api/Challenges/?difficulty=1",
+   "status": 200,
+   "len": 6893,
+   "sha256": "61a0f213e2a28f02e6cd90a300039a6b0605c538352d4ae5419aca82cac44742",
+   "preview": "{\"status\":\"success\",\"data\":[{\"id\":12,\"key\":\"web3SandboxChallenge\",\"name\":\"Web3 Sandbox\",\"category\":\"Broken Access Contro"
+  },
+  {
+   "label": "P8 difficulty-trailing%20",
+   "path": "/api/Challenges/?difficulty=1%20",
+   "status": 200,
+   "len": 6893,
+   "sha256": "61a0f213e2a28f02e6cd90a300039a6b0605c538352d4ae5419aca82cac44742",
+   "preview": "{\"status\":\"success\",\"data\":[{\"id\":12,\"key\":\"web3SandboxChallenge\",\"name\":\"Web3 Sandbox\",\"category\":\"Broken Access Contro"
+  },
+  {
+   "label": "P9 unknown-param",
+   "path": "/api/Challenges/?foo=bar",
+   "status": 200,
+   "len": 67662,
+   "sha256": "4b64d321e12b4429bdda266859ef6488dc49050e5d56dd3f589a86d586088c23",
+   "preview": "{\"status\":\"success\",\"data\":[{\"id\":1,\"key\":\"passwordHashLeakChallenge\",\"name\":\"Password Hash Leak\",\"category\":\"Sensitive "
+  },
+  {
+   "label": "P10 P1-repro",
+   "path": "/api/Challenges/?category=Injection",
+   "status": 200,
+   "len": 8509,
+   "sha256": "205dc9e4a0a53c76e88cf32c0b4749e60a6ea147c699b28f36403000a002241f",
+   "preview": "{\"status\":\"success\",\"data\":[{\"id\":16,\"key\":\"christmasSpecialChallenge\",\"name\":\"Christmas Special\",\"category\":\"Injection\""
+  },
+  {
+   "label": "P11 root",
+   "path": "/",
+   "status": 200,
+   "len": 9393,
+   "sha256": "aa97229042ece5a31ad318e31c256a15ec51a5005a5295580af6bcf6bdf36783",
+   "preview": "<!--\n  ~ Copyright (c) 2014-2026 Bjoern Kimminich & the OWASP Juice Shop contributors.\n  ~ SPDX-License-Identifier: MIT\n"
+  }
+ ]
+}

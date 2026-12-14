@@ -1,0 +1,114 @@
+{
+ "ts": "2026-12-14T00-01-47Z",
+ "base": "http://lab-mutator:3000",
+ "probes": [
+  {
+   "label": "P0 baseline no-param",
+   "path": "/api/Challenges/",
+   "status": 200,
+   "len": 67662,
+   "sha256": "4b64d321e12b4429bdda266859ef6488dc49050e5d56dd3f589a86d586088c23",
+   "ct": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[{\"id\":1,\"key\":\"passwordHashLeakChallenge\",\"name\":\"Password Hash Leak\",\"category\":\"Sensitive Data Exposure\",\"tags\":null,\"description\":\"Obtain the password (hash) of the currently logged-in user directly from a REST API endpoint.\",\"difficulty\":2,\"mitigationUrl\":\"https://owa"
+  },
+  {
+   "label": "P1 exact key",
+   "path": "/api/Challenges/?key=passwordHashLeakChallenge",
+   "status": 200,
+   "len": 582,
+   "sha256": "7460e4a24a1d84ce07acffea4260d487c092537794ef3097a70e8ef87ac5bdee",
+   "ct": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[{\"id\":1,\"key\":\"passwordHashLeakChallenge\",\"name\":\"Password Hash Leak\",\"category\":\"Sensitive Data Exposure\",\"tags\":null,\"description\":\"Obtain the password (hash) of the currently logged-in user directly from a REST API endpoint.\",\"difficulty\":2,\"mitigationUrl\":\"https://owa"
+  },
+  {
+   "label": "P2 key+trailing-space %20",
+   "path": "/api/Challenges/?key=passwordHashLeakChallenge%20",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "ct": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[]}"
+  },
+  {
+   "label": "P3 key+leading-space %20",
+   "path": "/api/Challenges/?key=%20passwordHashLeakChallenge",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "ct": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[]}"
+  },
+  {
+   "label": "P4 key+plus (space in query)",
+   "path": "/api/Challenges/?key=passwordHashLeakChallenge+",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "ct": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[]}"
+  },
+  {
+   "label": "P5 empty value",
+   "path": "/api/Challenges/?key=",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "ct": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[]}"
+  },
+  {
+   "label": "P6 whitespace-only value",
+   "path": "/api/Challenges/?key=%20",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "ct": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[]}"
+  },
+  {
+   "label": "P7 key+comma separator",
+   "path": "/api/Challenges/?key=passwordHashLeakChallenge,",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "ct": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[]}"
+  },
+  {
+   "label": "P8 key+semicolon",
+   "path": "/api/Challenges/?key=passwordHashLeakChallenge;",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "ct": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[]}"
+  },
+  {
+   "label": "P9 null control unknown param",
+   "path": "/api/Challenges/?foo=bar",
+   "status": 200,
+   "len": 67662,
+   "sha256": "4b64d321e12b4429bdda266859ef6488dc49050e5d56dd3f589a86d586088c23",
+   "ct": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[{\"id\":1,\"key\":\"passwordHashLeakChallenge\",\"name\":\"Password Hash Leak\",\"category\":\"Sensitive Data Exposure\",\"tags\":null,\"description\":\"Obtain the password (hash) of the currently logged-in user directly from a REST API endpoint.\",\"difficulty\":2,\"mitigationUrl\":\"https://owa"
+  },
+  {
+   "label": "P2-repro key+trailing-space",
+   "path": "/api/Challenges/?key=passwordHashLeakChallenge%20",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "ct": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[]}"
+  },
+  {
+   "label": "P1-repro exact key",
+   "path": "/api/Challenges/?key=passwordHashLeakChallenge",
+   "status": 200,
+   "len": 582,
+   "sha256": "7460e4a24a1d84ce07acffea4260d487c092537794ef3097a70e8ef87ac5bdee",
+   "ct": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[{\"id\":1,\"key\":\"passwordHashLeakChallenge\",\"name\":\"Password Hash Leak\",\"category\":\"Sensitive Data Exposure\",\"tags\":null,\"description\":\"Obtain the password (hash) of the currently logged-in user directly from a REST API endpoint.\",\"difficulty\":2,\"mitigationUrl\":\"https://owa"
+  }
+ ]
+}

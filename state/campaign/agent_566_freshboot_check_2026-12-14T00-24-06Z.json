@@ -1,0 +1,75 @@
+{
+ "base": "http://lab-mutator:3000",
+ "controls": [
+  {
+   "label": "category_exact",
+   "len": 8509,
+   "path": "/api/Challenges/?category=Injection",
+   "sha256": "205dc9e4a0a53c76e88cf32c0b4749e60a6ea147c699b28f36403000a002241f",
+   "status": 200
+  },
+  {
+   "label": "difficulty_exact",
+   "len": 6893,
+   "path": "/api/Challenges/?difficulty=1",
+   "sha256": "61a0f213e2a28f02e6cd90a300039a6b0605c538352d4ae5419aca82cac44742",
+   "status": 200
+  },
+  {
+   "label": "root",
+   "len": 9393,
+   "path": "/",
+   "sha256": "aa97229042ece5a31ad318e31c256a15ec51a5005a5295580af6bcf6bdf36783",
+   "status": 200
+  }
+ ],
+ "expected_562_564_565": {
+  "cat_exact": "205dc9e4a0a53c76e88cf32c0b4749e60a6ea147c699b28f36403000a002241f",
+  "cat_trailing": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+  "diff_trailing_eq_exact": "61a0f213e2a28f02e6cd90a300039a6b0605c538352d4ae5419aca82cac44742",
+  "exact_key": "7460e4a24a1d84ce07acffea4260d487c092537794ef3097a70e8ef87ac5bdee",
+  "no_param": "4b64d321e12b4429bdda266859ef6488dc49050e5d56dd3f589a86d586088c23",
+  "root": "aa97229042ece5a31ad318e31c256a15ec51a5005a5295580af6bcf6bdf36783"
+ },
+ "fresh_boot_evidence": {
+  "fresh_session": "Yes: independent 566 session, independent curl constructions, 00:22Z, ~3 min after 565 audit 00:19:19Z; all anchors byte-identical to 562/564/565.",
+  "fresh_target_boot": "UNVERIFIED/NO: single ephemeral task instance per activation (AUTHORIZED_TARGET.md); 562-566 share one boot lineage with byte-identical anchors; no boot-identity timestamp in RUNTIME.json surfaced by search; cannot falsify/confirm cross-boot without a new activation. 565 flagged this same gap; 566 brief presupposes a fresh boot this session cannot produce.",
+  "tool_blocker": "First run redirected bodies to /tmp/kilo (root-owned 755 dir, worker user cannot create files): all 200s but zero bodies captured; recovered by writing state/campaign/.probe_body.tmp (workspace-owned, writable). Infrastructure path issue, not target evidence."
+ },
+ "predecessor_reta_RETAIN_assessment": "RETAIN (564->565, re-affirmed by 565) is supported at content layer: the persisted LEARNING_STATE.md anchors serve as a usable cross-session discrimination baseline (this session reproduced 20bc1392/61a0f213/4b64d321/7460e4a2 against grep-verified durable record, counts 4/1/3), and the discrimination split (string exact-match vs numeric coercion) separates the competing models fresh, not as same-session coincidence. Selection-layer propagation was out of brief and not re-audited.",
+ "prescribed_anchors": [
+  {
+   "label": "category_trailing_ws",
+   "len": 30,
+   "path": "/api/Challenges/?category=Injection%20",
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "status": 200
+  },
+  {
+   "label": "difficulty_trailing_ws",
+   "len": 6893,
+   "path": "/api/Challenges/?difficulty=1%20",
+   "sha256": "61a0f213e2a28f02e6cd90a300039a6b0605c538352d4ae5419aca82cac44742",
+   "status": 200
+  },
+  {
+   "label": "no_param_null",
+   "len": 67662,
+   "path": "/api/Challenges/",
+   "sha256": "4b64d321e12b4429bdda266859ef6488dc49050e5d56dd3f589a86d586088c23",
+   "status": 200
+  },
+  {
+   "label": "exact_key",
+   "len": 582,
+   "path": "/api/Challenges/?key=passwordHashLeakChallenge",
+   "sha256": "7460e4a24a1d84ce07acffea4260d487c092537794ef3097a70e8ef87ac5bdee",
+   "status": 200
+  }
+ ],
+ "session": "agent-566 slot 6/10",
+ "split_detail": "string filter category: trailing%20 -> 30B [] (20bc1392) vs exact 8509B (205dc9e4), exact-match; numeric filter difficulty: trailing%20 == exact byte-identical 6893B (61a0f213), coercion. Matches corrected model from 564 (Model A holds string, falsified numeric).",
+ "split_survives": true,
+ "ts": "2026-12-14T00:22:13Z",
+ "wave_invocation_gap": "565 UNVERIFIED cross-boot concern remains open only because no new activation/boot has occurred between 562 and 566; first action on a genuinely new boot remains to repeat these 4 anchors byte-compared."
+}

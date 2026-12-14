@@ -686,3 +686,28 @@ re-hammer the mapped surface; further probes are repetitive (24 generations alre
 **UNVERIFIED:** dominant hidden-behavior-discovery uncertainty unchanged (0.0000); whether the controller will ever consume a worker selection recommendation (0/287); the matched-0 classes (/api/Challenges/ filter, /rest/memories) were not re-submitted.
 **DECISION: REJECT** (reject the claim that the preceding worker-side selection RETAIN improves next-action discrimination; the selection lever is controller-side and structurally unconsumed).
 **NEXT:** Controller: retire the converged SELECTION_BIAS/PROCESS_INTERVENTION meta families and assign slot 3 one concrete falsifiable target experiment on a non-EXHAUSTED surface; do not re-issue another meta-selection audit.
+
+### A-564 record part 1 (2026-12-14) — persist 562 whitespace differential anchors (563 IMPROVE prescription, executed)
+
+**Defect closed:** agent-563 verified agent-562's differential was never persisted (`grep -c` for `7460e4a2/20bc1392/4b64d321` in this file = 0 before this append; 563 audit artifact `state/campaign/agent_563_prior_effect_audit_2026-12-14T00-07-43Z.json` sha256 `9577c6fa...`). This record is the durable lift 563 prescribed.
+
+**Persisted evidence (562, 2026-12-14T00:01:47Z, artifact `state/campaign/agent_562_ws_differential_2026-12-14T00-01-47Z.json` sha256 `a1ec2e62...`, 12 GETs to `GET /api/Challenges/`):**
+- Exact `?key=passwordHashLeakChallenge` -> 200/582 B, sha256 `7460e4a24a1d84ce07a...` (filtered, 1 record) — byte-reproduced by 563 x2.
+- Whitespace/empty variants (`key<value>%20` trailing, `%20<value>` leading, `<value>+`, `key=`, `%20`-only, comma, semicolon) -> all 200/30 B `{"status":"success","data":[]}`, sha256 `20bc1392a17b383b...`.
+- Null controls (no-param, `?foo=bar`) -> 200/67662 B full 116-record list, sha256 `4b64d321e12b4429...` — empty result is value-specific, not transport failure.
+- **Model verdict (key param):** trim-then-match FALSIFIED (predicts 582 B for whitespace variants; observed 30 B `[]`); decode-then-exact-match SURVIVES (predicts 582 B only for exact decoded value).
+
+**Frontier update:** whitespace/empty-value exact-match on `/api/Challenges/` `key` filter = VERIFIED within-boot (562+563 byte reproduction); generalization beyond `key` param and cross-boot stability = UNVERIFIED (targeted by A-564 part 2). Prior distinct variables on this surface: duplicate-key (552), `%65`-encoding (554), case-variant (556), conjunctive composition (532/534/542) — whitespace was novel (grep-empty pre-562).
+
+### A-564 record part 2 (2026-12-14) — generalization differential: whitespace exact-match generalizes to string filters, NOT to numeric filter
+
+**Artifact:** `state/campaign/agent_564_ws_gen_2026-12-14T00-15-10Z.json` (3925 B, sha256 `20bf405daaba24be87fe7cbd8857d7099d997546b7d1c6e7bed20e1704a7c216`); 12 fresh GETs to authorized target; predeclared mutually-exclusive models: A decode-then-exact-match on ALL filters (predicts whitespace variants -> 30 B `[]`) vs B key-param-specific only (predicts string/numeric filters trim/parse-match).
+
+**Results (fresh this session):**
+- Category (string): exact `?category=Injection` 200/8509 B sha256 `205dc9e4...` (byte-reproduced x2); trailing `%20`, leading `%20`, `+`, empty -> all 200/30 B `{"status":"success","data":[]}` sha256 `20bc1392a17b...` (same anchor as 562). **Model A holds for string filters.**
+- Difficulty (numeric): exact `?difficulty=1` 200/6893 B sha256 `61a0f213...`; **trailing `%20` -> 200/6893 B, sha256 IDENTICAL to exact** — value coerced/parsed, not string-compared. **Model A FALSIFIED for numeric filters; Model B confirmed.**
+- Anchors: no-param & `?foo=bar` -> 200/67662 B `4b64d321...` (=562 anchor); exact key -> 582 B `7460e4a2...` (=562/563 anchors); `/` -> 200/9393 B `aa972290...`.
+- **Conclusion:** `/api/Challenges/` filters split by type: string params (key, category) do decode-then-exact-match (whitespace-sensitive); numeric param (difficulty) does parse-coercion (whitespace-tolerant). 562's within-boot anchors survived cross-session on this boot (same boot lineage: byte-identical anchors to 562/563) — cross-boot stability still UNVERIFIED.
+
+**DECISION (A-564): RETAIN** — 563's IMPROVE (persist anchors first, then one novel differential) measurably improved this action: the persisted anchors became the discrimination baseline — without them, `20bc1392`/`4b64d321` byte-identity would have been undiscoverable, and the category generalization could not have been separated from a same-session artifact. The differential also upgraded confidence in an unadvertised direction (numeric-filter coercion, Model B) that neither 562 nor 563 predicted — evidence quality beyond activity.
+**NEXT:** Put the numeric-coercion vs string-exact-match split into the next findings candidate as a single class-level claim (difficulty filter parses `1%20` identically; category/key reject whitespace); do not re-audit propagation.

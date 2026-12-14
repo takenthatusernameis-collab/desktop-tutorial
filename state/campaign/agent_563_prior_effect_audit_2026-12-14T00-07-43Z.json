@@ -1,0 +1,92 @@
+{
+ "ts": "2026-12-14T00-07-43Z",
+ "base": "http://lab-mutator:3000",
+ "source_artifact": "state/campaign/agent_562_ws_differential_2026-12-14T00-01-47Z.json",
+ "probes": [
+  {
+   "label": "P0 baseline",
+   "path": "/api/Challenges/",
+   "status": 200,
+   "len": 67662,
+   "sha256": "4b64d321e12b4429bdda266859ef6488dc49050e5d56dd3f589a86d586088c23",
+   "ct": "application/json"
+  },
+  {
+   "label": "P1 exact",
+   "path": "/api/Challenges/?key=passwordHashLeakChallenge",
+   "status": 200,
+   "len": 582,
+   "sha256": "7460e4a24a1d84ce07acffea4260d487c092537794ef3097a70e8ef87ac5bdee",
+   "ct": "application/json"
+  },
+  {
+   "label": "P2 trailing%20",
+   "path": "/api/Challenges/?key=passwordHashLeakChallenge%20",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "ct": "application/json"
+  },
+  {
+   "label": "P3 leading%20",
+   "path": "/api/Challenges/?key=%20passwordHashLeakChallenge",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "ct": "application/json"
+  },
+  {
+   "label": "P4 plus",
+   "path": "/api/Challenges/?key=passwordHashLeakChallenge+",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "ct": "application/json"
+  },
+  {
+   "label": "P5 empty",
+   "path": "/api/Challenges/?key=",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "ct": "application/json"
+  },
+  {
+   "label": "P9 null-unknown",
+   "path": "/api/Challenges/?foo=bar",
+   "status": 200,
+   "len": 67662,
+   "sha256": "4b64d321e12b4429bdda266859ef6488dc49050e5d56dd3f589a86d586088c23",
+   "ct": "application/json"
+  },
+  {
+   "label": "P1-repro exact",
+   "path": "/api/Challenges/?key=passwordHashLeakChallenge",
+   "status": 200,
+   "len": 582,
+   "sha256": "7460e4a24a1d84ce07acffea4260d487c092537794ef3097a70e8ef87ac5bdee",
+   "ct": "application/json"
+  },
+  {
+   "label": "P2-repro trailing",
+   "path": "/api/Challenges/?key=passwordHashLeakChallenge%20",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "ct": "application/json"
+  },
+  {
+   "label": "GET /",
+   "path": "/",
+   "status": 200,
+   "len": 9393,
+   "sha256": "aa97229042ece5a31ad318e31c256a15ec51a5005a5295580af6bcf6bdf36783",
+   "ct": "text/html"
+  }
+ ],
+ "anchors_expected": {
+  "P1": "7460e4a2",
+  "P2": "20bc1392",
+  "P0": "4b64d321"
+ }
+}
