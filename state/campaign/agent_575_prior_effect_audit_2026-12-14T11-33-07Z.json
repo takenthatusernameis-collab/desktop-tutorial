@@ -1,0 +1,84 @@
+{
+  "auditor": "agent_575",
+  "timestamp_utc": "2026-12-14T11-33-07Z",
+  "subject": "agent_574_array_valueless_differential_2026-12-14T11-27-51Z.json",
+  "subject_claimed_sha256": "8f9fcccae77999d908c896e71e938ec9d8a1eb83540d7c556da4a580a294beb7",
+  "fresh_repro_probes": [
+    {
+      "label": "P1_exact_key",
+      "path": "/api/Challenges/?key=errorHandlingChallenge",
+      "status": 200,
+      "bytes": 570,
+      "sha256": "03af31d96468d031e970544c410a4fa8fab8219b021cc790a863f315c9591bf4"
+    },
+    {
+      "label": "P2_array_key",
+      "path": "/api/Challenges/?key[]=errorHandlingChallenge",
+      "status": 200,
+      "bytes": 570,
+      "sha256": "03af31d96468d031e970544c410a4fa8fab8219b021cc790a863f315c9591bf4"
+    },
+    {
+      "label": "P3_valueless_key",
+      "path": "/api/Challenges/?key",
+      "status": 200,
+      "bytes": 30,
+      "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639"
+    },
+    {
+      "label": "P5_empty_key",
+      "path": "/api/Challenges/?key=",
+      "status": 200,
+      "bytes": 30,
+      "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639"
+    },
+    {
+      "label": "P4_unknown_param_null",
+      "path": "/api/Challenges/?foo=bar",
+      "status": 200,
+      "bytes": 67662,
+      "sha256": "acfd405eec9d140f02b148a63863756b61f78c6e83c3ac745c99e5154e5e0a78"
+    }
+  ],
+  "checks": {
+    "all_match_574_anchors": true,
+    "array_equals_exact": true,
+    "valueless_equals_empty": true,
+    "valueless_equals_baseline": false,
+    "null_equals_baseline": true
+  },
+  "novelty_scan_before_574": {
+    "key[]_hits": 0,
+    "valueless_hits": 0,
+    "scope": "state/campaign/agent_*-RESULT.md + agent_*.json/txt with agent_number<574"
+  },
+  "timing_deltas_seconds": {
+    "574TASK_minus_573RESULT": 0.06018471717834473,
+    "575TASK_minus_574RESULT": 0.07453370094299316,
+    "573TASK_minus_572RESULT": 0.06552672386169434
+  },
+  "lineage": [
+    {
+      "pair": "551->552",
+      "prev_decision": "REJECT",
+      "next_executed": "concrete duplicate-key differential (552 RETAIN)"
+    },
+    {
+      "pair": "561->562",
+      "prev_decision": "REJECT",
+      "next_executed": "concrete whitespace differential (562 RETAIN)"
+    },
+    {
+      "pair": "571->572",
+      "prev_decision": "IMPROVE",
+      "next_executed": "concrete Accept differential (572 RETAIN)"
+    },
+    {
+      "pair": "573->574",
+      "prev_decision": "IMPROVE",
+      "next_executed": "concrete array/valueless differential (574 RETAIN)"
+    }
+  ],
+  "token_causation_discriminated": false,
+  "content_discrimination_confirmed": true
+}

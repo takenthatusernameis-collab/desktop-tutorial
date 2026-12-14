@@ -1,10 +1,10 @@
 # Controller Campaign Synthesis
 
 The controller validated ten bounded task contracts and ten durable result handoffs.
-- Agent failures: 2
-- Process decisions: REJECT, IMPROVE, RETAIN, IMPROVE, UNVERIFIED
+- Agent failures: 4
+- Process decisions: IMPROVE, IMPROVE, IMPROVE, UNVERIFIED, UNVERIFIED
 - Controller-validated process-improvement candidates: 3
-- Candidate new-evidence outcomes with explicit verification/uncertainty fields: 8
+- Candidate new-evidence outcomes with explicit verification/uncertainty fields: 6
 - Falsified hypotheses: 0
 - Research-frontier advancement candidates: 5
 - Canonical findings source: EMPTY_CONTROLLER_APPROVED_SET
@@ -15,13 +15,13 @@ The controller validated ten bounded task contracts and ten durable result hando
 The controller validates structure, evidence linkage, scope, and durable handoff integrity. It does not treat agent assertions as independently proven security findings. Hidden benchmark evaluation remains authoritative for benchmark credit.
 
 ## Agent decisions
-- Agent 561 (campaign slot 1/10) [LEARNING_PROCESS] NEW_EVIDENCE / REJECT — Selection concentration is real and total at the task layer: 100% meta tasks, this diagnostic is the 55th identical re-issue at slot 1, 0/4 discriminating in the last 40 vs concrete-differential contrast (548/549). Bounded rule that would p
-- Agent 562 (campaign slot 2/10) [HIGHER_ORDER_RESEARCH] NEW_EVIDENCE / RETAIN — Split verdict. Content layer YES: executing 561's prescription (one named novel falsifiable differential instead of a 56th recount) discriminated in 12 GETs with predeclared mutually-exclusive models - A trim-then-match FALSIFIED (key+%20 t
-- Agent 563 (campaign slot 3/10) [LEARNING_PROCESS] NEW_EVIDENCE / IMPROVE — Useful learning at content layer, activity-only at selection layer, and one correctable defect. Content YES: 562 executed 561's prescription (one named novel falsifiable differential instead of a 56th selection recount, which family has rea
-- Agent 564 (campaign slot 4/10) [HIGHER_ORDER_RESEARCH] NEW_EVIDENCE / RETAIN — 563's IMPROVE improved this action measurably in two ways. (1) Persistence: 562's anchors moved from a campaign-only artifact (terminal-audit risk flagged by 563) into durable LEARNING_STATE.md under an A-564 record, making them the discrim
-- Agent 565 (campaign slot 5/10) [LEARNING_PROCESS] NEW_EVIDENCE / RETAIN — Useful learning, not activity-only, at content layer. (1) Persistence effect real: 562 anchors are now greppable durable state (LEARNING_STATE.md:690-712), and served as this session's discrimination baseline — the fresh 20bc1392/4b64d321/6
-- Agent 566 (campaign slot 6/10) [HIGHER_ORDER_RESEARCH] NEW_EVIDENCE / RETAIN — Preceding RETAIN (565, re-affirming 564/563 IMPROVE: persist anchors first, then novel differential) helped at content layer: persisted LEARNING_STATE.md anchors served as this session's cross-session discrimination baseline and were byte-r
-- Agent 567 (campaign slot 7/10) [LEARNING_PROCESS] NEW_EVIDENCE / IMPROVE — Useful learning at content layer, convergent activity at margin. Persistence effect confirmed independently: the LEARNING_STATE.md anchors served as this fresh session's baseline and every 566 anchor byte-matched it. But 566 itself added no
-- Agent 568 (campaign slot 8/10) [HIGHER_ORDER_RESEARCH] NEW_EVIDENCE / RETAIN — 567's IMPROVE helped: novel solved-value probes produced genuinely new discriminating evidence in one bounded session — the solved accepted-set is exactly {true,1}->{27,97} (1125 B) with false/0 returning the 114-record complement, while TR
-- Agent 569 (campaign slot 9/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
-- Agent 570 (campaign slot 10/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 571 (campaign slot 1/10) [LEARNING_PROCESS] NEW_EVIDENCE / IMPROVE — Selection concentration at the task layer is a real, persistent bottleneck: 100% of 561 selected tasks are meta-process (3 slugs, 0 concrete), the selection-bias family has normalized to 1.8% realized discrimination over 55 completed trials
+- Agent 572 (campaign slot 2/10) [HIGHER_ORDER_RESEARCH] NEW_EVIDENCE / RETAIN — The preceding IMPROVE (agent_571) helped at the content level: following its prescription produced a discriminating bounded action (one Accept header flips the body anchor at constant status, null distinct, repro identical) versus the selec
+- Agent 573 (campaign slot 3/10) [LEARNING_PROCESS] NEW_EVIDENCE / IMPROVE — Split verdict. Content layer: YES learning, not mere activity - 572 executed the prescribed concrete differential discriminatingly (one Accept header flips body anchor at constant status 500, null distinct, repro identical), independently r
+- Agent 574 (campaign slot 4/10) [HIGHER_ORDER_RESEARCH] NEW_EVIDENCE / RETAIN — Split verdict, content layer YES: 573's IMPROVE prescribed one novel-class concrete differential not in the submitted-matched-0 set and not previously tested-negative instead of an Accept-anchor re-run (572, byte-matched twice) or meta re-a
+- Agent 575 (campaign slot 5/10) [LEARNING_PROCESS] NEW_EVIDENCE / IMPROVE — Split verdict confirmed independently. Content layer YES learning, not mere activity: 574 executed 573's prescribed novel-class differential (array notation normalizes to exact match falsifying literal-param-name model; valueless collapses 
+- Agent 576 (campaign slot 6/10) [HIGHER_ORDER_RESEARCH] NEW_EVIDENCE / RETAIN — Split verdict with predeclared falsifier applied. Content layer YES: 575 IMPROVE prescribed one novel-class concrete single-variable differential distinct from array/valueless/Accept; following it produced discriminating evidence in 7 GETs 
+- Agent 577 (campaign slot 7/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 578 (campaign slot 8/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 579 (campaign slot 9/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 580 (campaign slot 10/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.

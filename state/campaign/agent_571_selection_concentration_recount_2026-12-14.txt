@@ -1,0 +1,9 @@
+agent_571 selection-concentration independent recount (fresh parse this session, 2026-12-14)
+tasks: 561 files (agents 11-571) results: 560 (11-570); slugs: test-prior-process-intervention=280 evaluate-prior-research-effect=225 task-selection-bias=56 (3 distinct, 0 concrete target-research tasks ever)
+roles: LEARNING_PROCESS=281 HIGHER_ORDER_RESEARCH=280 (parity alternation; all meta)
+selection-bias family: 55 completed outcomes INFRA_FAILURE=22 NEW_EVIDENCE=31 NO_NEW_INFO=1 NEW_HYPOTHESIS=1 FALSIFIED=0 ; decisions IMPROVE=26 UNVERIFIED=22 REJECT=6 RETAIN=1 ; realized discrimination 1/55 (1/33 valid-only; sole discriminator agent_461 NO_NEW_INFORMATION/REJECT)
+other meta families: 45/302 valid-only discrimination (14.9%)
+worker decision -> next-slot concrete (non-meta): 0/554 across IMPROVE=171 RETAIN=83 REJECT=80 UNVERIFIED=225 (concrete set is empty, so propagation is structurally 0)
+slot-1 chain (blank previous_task_id at every block start): 501 IMPROVE, 511 INFRA, 521 IMPROVE, 531 REJECT, 541 REJECT, 551 REJECT, 561 REJECT, 571 pending(blank) — identical task-selection-bias contract re-issued at each activation start with no pointer to the prior REJECT
+recent block 551-570: 0 concrete; FALSIFIED contrasts 548/549 are concrete Accept-header differentials executed under meta framing (content discriminates, selection does not)
+prior independent artifacts corroborated: agent_561 recount (551 tasks, 3 slugs, sel 1/54), agent_551, agent_541, agent_531 audits; candidate-layer breadth (agent_12) is a different layer and does not contradict task-layer concentration

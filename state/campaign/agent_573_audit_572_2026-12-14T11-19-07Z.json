@@ -1,0 +1,60 @@
+{
+  "target": "http://lab-mutator:3000",
+  "timestamp_utc": "2026-12-14T11-19-07Z",
+  "auditor": "agent_573",
+  "subject": "agent_572_accept_differential_2026-12-14T11-14-35Z.json",
+  "probes": [
+    {
+      "label": "P0_baseline_root",
+      "path": "/",
+      "request_headers": {},
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 9393,
+      "sha256": "aa97229042ece5a31ad318e31c256a15ec51a5005a5295580af6bcf6bdf36783"
+    },
+    {
+      "label": "P1_noAccept",
+      "path": "/rest/user/security-question",
+      "request_headers": {},
+      "status": 500,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 2946,
+      "sha256": "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b"
+    },
+    {
+      "label": "P2_AcceptJSON",
+      "path": "/rest/user/security-question",
+      "request_headers": {
+        "Accept": "application/json"
+      },
+      "status": 500,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 1804,
+      "sha256": "20eec46aa7555e7df9a45e29f3ef1a525bfc60e64645def1e662c629c0419b9e"
+    },
+    {
+      "label": "P3_null",
+      "path": "/api/Nonexistent/1",
+      "request_headers": {},
+      "status": 500,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 2436,
+      "sha256": "5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718"
+    },
+    {
+      "label": "P1_repro",
+      "path": "/rest/user/security-question",
+      "request_headers": {},
+      "status": 500,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 2946,
+      "sha256": "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b"
+    }
+  ],
+  "all_match_572": true,
+  "body_anchor_flips": true,
+  "status_constant_P1P2": true,
+  "P1_repro_identical": true,
+  "null_distinct": true
+}

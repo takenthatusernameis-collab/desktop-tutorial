@@ -1,0 +1,7 @@
+AGENT_NUMBER: 578
+TASK_ID: task-578-test-prior-process-intervention-8fc147efca
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-14T11:45:25Z
