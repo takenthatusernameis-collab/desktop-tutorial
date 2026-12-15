@@ -1,0 +1,7 @@
+AGENT_NUMBER: 590
+TASK_ID: task-590-test-prior-process-intervention-bfee013a3c
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-15T08:45:37Z

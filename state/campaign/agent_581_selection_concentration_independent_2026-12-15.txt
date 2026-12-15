@@ -1,0 +1,5 @@
+agent581 independent recount 2026-12-15
+slugs: {'test-prior-process-intervention': 285, 'evaluate-prior-research-effect': 229, 'task-selection-bias': 57}
+selection-bias results: total=58 valid=36 discriminating(FALSIFIED/NO_NEW_INFO)=1
+recent501-581 bottleneck repeated-bias=9 unwarranted-repeat-of-same-question (571,581 blank prev pointer)
+VERDICT: concentration real; slot1 family 56 trials 1 discriminator (agent461) per 571; REJECT verdicts 531/541/551/561 non-propagated -> IMPROVE rule: retire family, require named unresolved falsifiable differential not in prior 40 tasks

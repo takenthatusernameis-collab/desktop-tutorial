@@ -1,0 +1,179 @@
+{
+ "agent": 587,
+ "timestamp_utc": "2026-12-15T08-43-35Z",
+ "target": "http://lab-mutator:3000",
+ "preceding": "agent_586 (task-586-test-prior-process-intervention, DECISION IMPROVE)",
+ "disk_audit": {
+  "json_file": "agent_586_dotseg_differential_2026-12-15T08-41-33Z.json",
+  "json_bytes": 5800,
+  "json_sha256": "b518f399d78b72963970230e143b2a7abf26d66d48da300f82de01ca87e5e672",
+  "json_sha_match": true,
+  "bodies_match": 12,
+  "bodies_total": 12,
+  "records": [
+   {
+    "label": "P0root",
+    "path": "/",
+    "claimed_status": 200,
+    "bytes": 9393,
+    "sha256": "aa97229042ece5a31ad318e31c256a15ec51a5005a5295580af6bcf6bdf36783",
+    "match": true
+   },
+   {
+    "label": "P0baseline",
+    "path": "/api/Challenges/",
+    "claimed_status": 200,
+    "bytes": 67662,
+    "sha256": "2a422c6cd0baadd4c450f5de7a1b7bc27b0a9bafe34b2bf3fb807a3c60d50853",
+    "match": true
+   },
+   {
+    "label": "P1posfilter",
+    "path": "/api/Challenges/?difficulty=1",
+    "claimed_status": 200,
+    "bytes": 6893,
+    "sha256": "98b618e4db30a90193489cb03ca9bc3c0a4ec972e1fc3d7ac825e286fb70d551",
+    "match": true
+   },
+   {
+    "label": "Pnull",
+    "path": "/api/Nonexistent/1",
+    "claimed_status": 500,
+    "bytes": 2436,
+    "sha256": "5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718",
+    "match": true
+   },
+   {
+    "label": "P2traildot_noslash",
+    "path": "/api/Challenges.",
+    "claimed_status": 500,
+    "bytes": 2432,
+    "sha256": "8fdfa4c1fc11ddc2665168c5d04e574c6d2190ecd191e7e497480bf06f37e4c2",
+    "match": true
+   },
+   {
+    "label": "P3traildot_slash",
+    "path": "/api/Challenges./",
+    "claimed_status": 500,
+    "bytes": 2434,
+    "sha256": "ef163abeeeb1952d0fad66e38b9919d61a36df1eda3a5c0368d4abb52bf9721b",
+    "match": true
+   },
+   {
+    "label": "P4dotslash",
+    "path": "/api/Challenges/./",
+    "claimed_status": 401,
+    "bytes": 972,
+    "sha256": "75f50e026506606485b7eb4c8748663214e66b13b036c8112300c5c83a0d40ac",
+    "match": true
+   },
+   {
+    "label": "P5pctdot_slash",
+    "path": "/api/Challenges/%2e/",
+    "claimed_status": 401,
+    "bytes": 972,
+    "sha256": "75f50e026506606485b7eb4c8748663214e66b13b036c8112300c5c83a0d40ac",
+    "match": true
+   },
+   {
+    "label": "P6pctdot_noslash",
+    "path": "/api/Challenges/%2e",
+    "claimed_status": 401,
+    "bytes": 972,
+    "sha256": "75f50e026506606485b7eb4c8748663214e66b13b036c8112300c5c83a0d40ac",
+    "match": true
+   },
+   {
+    "label": "P7traildot_filter",
+    "path": "/api/Challenges./?difficulty=1",
+    "claimed_status": 500,
+    "bytes": 2460,
+    "sha256": "47fc7ee1ed024922cb4a2e3cfe65632275bc06d522c80a716c9f1b9d4b6554f9",
+    "match": true
+   },
+   {
+    "label": "P8pctdot_filter",
+    "path": "/api/Challenges/%2e/?difficulty=1",
+    "claimed_status": 401,
+    "bytes": 972,
+    "sha256": "75f50e026506606485b7eb4c8748663214e66b13b036c8112300c5c83a0d40ac",
+    "match": true
+   },
+   {
+    "label": "P3traildot_repro",
+    "path": "/api/Challenges./",
+    "claimed_status": 500,
+    "bytes": 2434,
+    "sha256": "ef163abeeeb1952d0fad66e38b9919d61a36df1eda3a5c0368d4abb52bf9721b",
+    "match": true
+   }
+  ]
+ },
+ "novelty": {
+  "window": "agents 546-585 RESULT.md",
+  "patterns": [
+   "Challenges./",
+   "%2e",
+   "dot-segment",
+   "trailing-dot",
+   "dotseg"
+  ],
+  "hits": 0,
+  "note": "only hit in 546-586 window is agent_586 itself"
+ },
+ "fresh_live_repro": [
+  {
+   "path": "/",
+   "status": 200,
+   "bytes": 9393,
+   "sha256": "aa97229042ece5a31ad318e31c256a15ec51a5005a5295580af6bcf6bdf36783",
+   "match_claimed": true
+  },
+  {
+   "path": "/api/Challenges/",
+   "status": 200,
+   "bytes": 67662,
+   "sha256": "2a422c6cd0baadd4c450f5de7a1b7bc27b0a9bafe34b2bf3fb807a3c60d50853",
+   "match_claimed": true
+  },
+  {
+   "path": "/api/Challenges/?difficulty=1",
+   "status": 200,
+   "bytes": 6893,
+   "sha256": "98b618e4db30a90193489cb03ca9bc3c0a4ec972e1fc3d7ac825e286fb70d551",
+   "match_claimed": true
+  },
+  {
+   "path": "/api/Challenges./",
+   "status": 500,
+   "bytes": 2434,
+   "sha256": "ef163abeeeb1952d0fad66e38b9919d61a36df1eda3a5c0368d4abb52bf9721b",
+   "match_claimed": true
+  },
+  {
+   "path": "/api/Challenges/./",
+   "status": 401,
+   "bytes": 972,
+   "sha256": "75f50e026506606485b7eb4c8748663214e66b13b036c8112300c5c83a0d40ac",
+   "match_claimed": true
+  },
+  {
+   "path": "/api/Challenges./",
+   "status": 500,
+   "bytes": 2434,
+   "sha256": "ef163abeeeb1952d0fad66e38b9919d61a36df1eda3a5c0368d4abb52bf9721b",
+   "match_claimed": true
+  }
+ ],
+ "boundaries_ms": {
+  "585RESULT_to_586TASK": 89.2,
+  "586RESULT_to_587TASK": 88.6
+ },
+ "selection": {
+  "586_task": "test-prior-process-intervention (HIGHER_ORDER_RESEARCH), valid previous_task_id=task-585/IMPROVE",
+  "587_task": "evaluate-prior-research-effect (LEARNING_PROCESS), valid previous_task_id=task-586/IMPROVE",
+  "verdict": "pointer and INFO_GAP prescription propagate; meta family persists by odd/even role design; retirement of task-selection-bias remains controller-side and unobserved"
+ },
+ "content_verdict": "MODEL_B literal routing independently confirmed: all dot variants != baseline 200/67662 2a422c6c; trailing-dot -> 500/2434 path-echo ef163abe; /./ +%2e -> 401/972 75f50e02; repro byte-identical",
+ "assessment": "586 produced real learning at content layer (novel-class discriminating differential, evidence a re-audit could not produce), activity only at selection layer (4th consecutive meta-family boundary); blanket IMPROVE prescription repeated 581-586 no longer discriminates - RETAIN differential practice"
+}

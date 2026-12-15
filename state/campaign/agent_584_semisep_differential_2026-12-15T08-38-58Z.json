@@ -1,0 +1,129 @@
+{
+ "ts": "2026-12-15T08-38-58Z",
+ "target": "http://lab-mutator:3000",
+ "class": "query-separator (; vs &) on /api/Challenges/",
+ "models": "A ;-aware separator: ?difficulty=1;solved=true == & conjunction (n=2 [27,97]); B ;-literal value char: n=0 empty 20bc1392; C ;-truncates/drops-param: == single-param body (n=13 or n=2-difficulty-alone size)",
+ "probes": [
+  {
+   "name": "P0_baseline",
+   "path": "/api/Challenges/",
+   "status": 200,
+   "content_type": "application/json",
+   "size": 67662,
+   "sha256": "2a422c6cd0baadd4c450f5de7a1b7bc27b0a9bafe34b2bf3fb807a3c60d50853",
+   "n": 116,
+   "ids_sample": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "file": "state/campaign/agent_584_body_P0_baseline_2026-12-15T08-38-58Z.bin",
+   "file_size": 67662
+  },
+  {
+   "name": "P1_amp_pos",
+   "path": "/api/Challenges/?difficulty=1&solved=true",
+   "status": 200,
+   "content_type": "application/json",
+   "size": 1125,
+   "sha256": "cad9bbc24540055f106b31339791d08568c973f8458c4a66b5d5b0b39d6dab12",
+   "n": 2,
+   "ids_sample": [
+    27,
+    97
+   ],
+   "file": "state/campaign/agent_584_body_P1_amp_pos_2026-12-15T08-38-58Z.bin",
+   "file_size": 1125
+  },
+  {
+   "name": "P2_semi_pos",
+   "path": "/api/Challenges/?difficulty=1;solved=true",
+   "status": 200,
+   "content_type": "application/json",
+   "size": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "n": 0,
+   "ids_sample": [],
+   "file": "state/campaign/agent_584_body_P2_semi_pos_2026-12-15T08-38-58Z.bin",
+   "file_size": 30
+  },
+  {
+   "name": "P3_semi_pos_rev",
+   "path": "/api/Challenges/?solved=true;difficulty=1",
+   "status": 200,
+   "content_type": "application/json",
+   "size": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "n": 0,
+   "ids_sample": [],
+   "file": "state/campaign/agent_584_body_P3_semi_pos_rev_2026-12-15T08-38-58Z.bin",
+   "file_size": 30
+  },
+  {
+   "name": "P4_amp_neg",
+   "path": "/api/Challenges/?difficulty=2&solved=true",
+   "status": 200,
+   "content_type": "application/json",
+   "size": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "n": 0,
+   "ids_sample": [],
+   "file": "state/campaign/agent_584_body_P4_amp_neg_2026-12-15T08-38-58Z.bin",
+   "file_size": 30
+  },
+  {
+   "name": "P5_empty",
+   "path": "/api/Challenges/?key=nonexistent584",
+   "status": 200,
+   "content_type": "application/json",
+   "size": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "n": 0,
+   "ids_sample": [],
+   "file": "state/campaign/agent_584_body_P5_empty_2026-12-15T08-38-58Z.bin",
+   "file_size": 30
+  },
+  {
+   "name": "P2b_semi_repro",
+   "path": "/api/Challenges/?difficulty=1;solved=true",
+   "status": 200,
+   "content_type": "application/json",
+   "size": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "n": 0,
+   "ids_sample": [],
+   "file": "state/campaign/agent_584_body_P2b_semi_repro_2026-12-15T08-38-58Z.bin",
+   "file_size": 30
+  },
+  {
+   "name": "P6_exact_after",
+   "path": "/api/Challenges/?difficulty=1",
+   "status": 200,
+   "content_type": "application/json",
+   "size": 6893,
+   "sha256": "98b618e4db30a90193489cb03ca9bc3c0a4ec972e1fc3d7ac825e286fb70d551",
+   "n": 13,
+   "ids_sample": [
+    12,
+    19,
+    20,
+    27,
+    59
+   ],
+   "file": "state/campaign/agent_584_body_P6_exact_after_2026-12-15T08-38-58Z.bin",
+   "file_size": 6893
+  }
+ ],
+ "checks": {
+  "amp_pos_n2": true,
+  "semi_equals_amp": false,
+  "semi_equals_empty": true,
+  "semi_equals_difficulty_alone": false,
+  "semi_rev_equals_semi": true,
+  "repro_identical": true,
+  "amp_neg_empty": true
+ },
+ "verdict": "MODEL_B ;-literal value char (string exact-match fails)"
+}

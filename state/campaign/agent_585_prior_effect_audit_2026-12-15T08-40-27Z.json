@@ -1,0 +1,59 @@
+{
+ "ts": "2026-12-15T08-40-27Z",
+ "target": "http://lab-mutator:3000",
+ "audits": "584 ;-separator MODEL_B",
+ "probes": [
+  {
+   "name": "P1_amp_pos",
+   "path": "/api/Challenges/?difficulty=1&solved=true",
+   "status": 200,
+   "size": 1125,
+   "sha256": "cad9bbc24540055f106b31339791d08568c973f8458c4a66b5d5b0b39d6dab12",
+   "n": 2,
+   "file": "state/campaign/agent_585_body_P1_amp_pos_2026-12-15T08-40-27Z.bin"
+  },
+  {
+   "name": "P2_semi",
+   "path": "/api/Challenges/?difficulty=1;solved=true",
+   "status": 200,
+   "size": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "n": 0,
+   "file": "state/campaign/agent_585_body_P2_semi_2026-12-15T08-40-27Z.bin"
+  },
+  {
+   "name": "P2b_semi_repro",
+   "path": "/api/Challenges/?difficulty=1;solved=true",
+   "status": 200,
+   "size": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "n": 0,
+   "file": "state/campaign/agent_585_body_P2b_semi_repro_2026-12-15T08-40-27Z.bin"
+  },
+  {
+   "name": "P6_diffalone",
+   "path": "/api/Challenges/?difficulty=1",
+   "status": 200,
+   "size": 6893,
+   "sha256": "98b618e4db30a90193489cb03ca9bc3c0a4ec972e1fc3d7ac825e286fb70d551",
+   "n": 13,
+   "file": "state/campaign/agent_585_body_P6_diffalone_2026-12-15T08-40-27Z.bin"
+  },
+  {
+   "name": "P0_root",
+   "path": "/",
+   "status": 200,
+   "size": 9393,
+   "sha256": "aa97229042ece5a31ad318e31c256a15ec51a5005a5295580af6bcf6bdf36783",
+   "n": null,
+   "file": "state/campaign/agent_585_body_P0_root_2026-12-15T08-40-27Z.bin"
+  }
+ ],
+ "expected": {
+  "P1": "cad9bbc24540055f106b31339791d08568c973f8458c4a66b5d5b0b39d6dab12",
+  "P2": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+  "P6": "98b618e4db30a90193489cb03ca9bc3c0a4ec972e1fc3d7ac825e286fb70d551",
+  "root": "aa972290"
+ },
+ "note": "n = len(data) array count (envelope parsed); sha256 anchors primary"
+}

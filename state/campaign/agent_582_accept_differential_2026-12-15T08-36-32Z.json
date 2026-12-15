@@ -1,0 +1,94 @@
+{
+  "ts_utc": "2026-12-15T08-36-32Z",
+  "base": "http://lab-mutator:3000",
+  "sequence": [
+    "P1a",
+    "P2a",
+    "P1b",
+    "P2b",
+    "P1c",
+    "P3null"
+  ],
+  "p1_unique_sha256": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  ],
+  "p2_unique_sha256": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  ],
+  "p1_match_durable": false,
+  "p2_match_durable": false,
+  "p3_match_durable": false,
+  "status_constant_500": true,
+  "body_anchor_flips": false,
+  "tracks_header_not_position": true,
+  "null_distinct": false,
+  "discriminating": false,
+  "results": [
+    {
+      "label": "P1a",
+      "method": "GET",
+      "path": "/rest/user/security-question",
+      "headers": "curl-default(no explicit Accept)",
+      "status": 500,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "curl_stderr": ""
+    },
+    {
+      "label": "P2a",
+      "method": "GET",
+      "path": "/rest/user/security-question",
+      "headers": "curl-default(no explicit Accept)",
+      "status": 500,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "curl_stderr": ""
+    },
+    {
+      "label": "P1b",
+      "method": "GET",
+      "path": "/rest/user/security-question",
+      "headers": "curl-default(no explicit Accept)",
+      "status": 500,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "curl_stderr": ""
+    },
+    {
+      "label": "P2b",
+      "method": "GET",
+      "path": "/rest/user/security-question",
+      "headers": "curl-default(no explicit Accept)",
+      "status": 500,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "curl_stderr": ""
+    },
+    {
+      "label": "P1c",
+      "method": "GET",
+      "path": "/rest/user/security-question",
+      "headers": "curl-default(no explicit Accept)",
+      "status": 500,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "curl_stderr": ""
+    },
+    {
+      "label": "P3null",
+      "method": "GET",
+      "path": "/api/Nonexistent/1",
+      "headers": "curl-default(no explicit Accept)",
+      "status": 500,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "curl_stderr": ""
+    }
+  ]
+}

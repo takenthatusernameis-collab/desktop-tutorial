@@ -1,0 +1,39 @@
+{
+  "audit_of": "agent_582",
+  "body_hashes_recomputed": [
+    [
+      "P1a",
+      2946,
+      "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b"
+    ],
+    [
+      "P1b",
+      2946,
+      "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b"
+    ],
+    [
+      "P1c",
+      2946,
+      "0b84d83c08cc28421da7b67c32d997676e490f8bd4016854f849200c2e11a90b"
+    ],
+    [
+      "P2a",
+      1804,
+      "20eec46aa7555e7df9a45e29f3ef1a525bfc60e64645def1e662c629c0419b9e"
+    ],
+    [
+      "P2b",
+      1804,
+      "20eec46aa7555e7df9a45e29f3ef1a525bfc60e64645def1e662c629c0419b9e"
+    ],
+    [
+      "P3null",
+      2436,
+      "5b9004f21283f4ac5240d03066c6cd5d19aa7891c8f2d30011651dbbb01f3718"
+    ]
+  ],
+  "delta_581result_to_582task_ms": 88.2,
+  "delta_582result_to_583task_ms": 89.2,
+  "583_prev_pointer": "task-582-test-prior-process-intervention-59f1ce9316/RETAIN",
+  "verdict": "content discriminates (hashes match, interleaved, null distinct); selection pointer propagates but meta family persists - IMPROVE gate enforcement, RETAIN differential practice"
+}

@@ -1,0 +1,169 @@
+{
+  "agent": 588,
+  "timestamp_utc": "2026-12-15T08-44-41Z",
+  "target": "http://lab-mutator:3000",
+  "class": "encoded-ampersand %26 in query value on /api/Challenges (not ;-separator, not dot-segment, not matched-0/tested-negative: dupkey/case/ws/Accept/array/valueless/doublepct)",
+  "predeclared_models": {
+    "A_decode_then_parse": "%26 decoded to & before parsing -> P2/P3 byte-match P6pos (200/1125 n=2 [27,97])",
+    "B_literal_value": "%26 stays literal in value -> exact-match fails -> P2 200/30 n=0 (20bc1392), != P1diffalone(6893 n=13) and != P6pos; reversed also n=0/non-equal",
+    "C_value_decode_only/truncate": "%26 decodes only inside value/truncates at %26 -> P2 byte-match P1diffalone (200/6893 n=13) or P5 solved-alone"
+  },
+  "records": [
+    {
+      "label": "P6pos_amp_conj",
+      "path": "/api/Challenges/?difficulty=1&solved=true",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 1125,
+      "sha256": "cad9bbc24540055f106b31339791d08568c973f8458c4a66b5d5b0b39d6dab12",
+      "n": 2,
+      "ids_sample": [
+        27,
+        97
+      ],
+      "artifact": "state/campaign/agent_588_body_P6pos_amp_conj_2026-12-15T08-44-41Z.bin"
+    },
+    {
+      "label": "P0baseline",
+      "path": "/api/Challenges/",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 67662,
+      "sha256": "2a422c6cd0baadd4c450f5de7a1b7bc27b0a9bafe34b2bf3fb807a3c60d50853",
+      "n": 116,
+      "ids_sample": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "artifact": "state/campaign/agent_588_body_P0baseline_2026-12-15T08-44-41Z.bin"
+    },
+    {
+      "label": "P1diffalone",
+      "path": "/api/Challenges/?difficulty=1",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 6893,
+      "sha256": "98b618e4db30a90193489cb03ca9bc3c0a4ec972e1fc3d7ac825e286fb70d551",
+      "n": 13,
+      "ids_sample": [
+        12,
+        19,
+        20,
+        27,
+        59,
+        63
+      ],
+      "artifact": "state/campaign/agent_588_body_P1diffalone_2026-12-15T08-44-41Z.bin"
+    },
+    {
+      "label": "P2encamp",
+      "path": "/api/Challenges/?difficulty=1%26solved=true",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 30,
+      "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+      "n": 0,
+      "ids_sample": [],
+      "artifact": "state/campaign/agent_588_body_P2encamp_2026-12-15T08-44-41Z.bin"
+    },
+    {
+      "label": "P2encamp_repro",
+      "path": "/api/Challenges/?difficulty=1%26solved=true",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 30,
+      "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+      "n": 0,
+      "ids_sample": [],
+      "artifact": "state/campaign/agent_588_body_P2encamp_repro_2026-12-15T08-44-41Z.bin"
+    },
+    {
+      "label": "P3encamp_rev",
+      "path": "/api/Challenges/?solved=true%26difficulty=1",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 30,
+      "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+      "n": 0,
+      "ids_sample": [],
+      "artifact": "state/campaign/agent_588_body_P3encamp_rev_2026-12-15T08-44-41Z.bin"
+    },
+    {
+      "label": "P4encamp_known",
+      "path": "/api/Challenges/?difficulty=1%26solved=false",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 30,
+      "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+      "n": 0,
+      "ids_sample": [],
+      "artifact": "state/campaign/agent_588_body_P4encamp_known_2026-12-15T08-44-41Z.bin"
+    },
+    {
+      "label": "Pnull",
+      "path": "/api/Challenges/?search=zzzz",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 67662,
+      "sha256": "2a422c6cd0baadd4c450f5de7a1b7bc27b0a9bafe34b2bf3fb807a3c60d50853",
+      "n": 116,
+      "ids_sample": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "artifact": "state/campaign/agent_588_body_Pnull_2026-12-15T08-44-41Z.bin"
+    },
+    {
+      "label": "P5basic",
+      "path": "/api/Challenges/?solved=true",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 1125,
+      "sha256": "cad9bbc24540055f106b31339791d08568c973f8458c4a66b5d5b0b39d6dab12",
+      "n": 2,
+      "ids_sample": [
+        27,
+        97
+      ],
+      "artifact": "state/campaign/agent_588_body_P5basic_2026-12-15T08-44-41Z.bin"
+    },
+    {
+      "label": "P7encamp_repro2",
+      "path": "/api/Challenges/?difficulty=1%26solved=true",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 30,
+      "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+      "n": 0,
+      "ids_sample": [],
+      "artifact": "state/campaign/agent_588_body_P7encamp_repro2_2026-12-15T08-44-41Z.bin"
+    },
+    {
+      "label": "P0root",
+      "path": "/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 9393,
+      "sha256": "aa97229042ece5a31ad318e31c256a15ec51a5005a5295580af6bcf6bdf36783",
+      "n": null,
+      "ids_sample": null,
+      "artifact": "state/campaign/agent_588_body_P0root_2026-12-15T08-44-41Z.bin"
+    }
+  ],
+  "models": {
+    "A_decode_then_parse": false,
+    "B_literal_value": true,
+    "C_deepdecode_or_truncate": false
+  },
+  "verdict": "MODEL_B",
+  "P2_repro_identical": true,
+  "baseline_sha256": "2a422c6cd0baadd4c450f5de7a1b7bc27b0a9bafe34b2bf3fb807a3c60d50853"
+}
