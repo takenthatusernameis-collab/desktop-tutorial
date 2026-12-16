@@ -1,173 +1,173 @@
 {
   "actual_execution_required": true,
   "benchmark_id": "ehb-37260280180-eddbb902f2",
-  "compiled_at": "2026-12-16T03:56:12Z",
+  "compiled_at": "2026-12-16T15:10:04Z",
   "controller_version": "1.0.0",
   "plan": [
     {
       "family_id": "fam_23_memories_overexposure",
-      "generation": 320,
+      "generation": 321,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_23_memories"
     },
     {
       "family_id": "fam_24_writegap",
-      "generation": 320,
+      "generation": 321,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_24_securityanswers_write"
     },
     {
       "family_id": "fam_27_raw_error_discovery",
-      "generation": 323,
+      "generation": 324,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_27_error_handling"
     },
     {
       "family_id": "fam_29_extra_language",
-      "generation": 305,
+      "generation": 306,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_29_extra_language"
     },
     {
       "family_id": "fam_41_continue_code_apply_enum",
-      "generation": 290,
+      "generation": 291,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_41_continue_code"
     },
     {
       "family_id": "fam_5_security_question_enum",
-      "generation": 609,
+      "generation": 611,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_5_security_question"
     },
     {
       "family_id": "fam_6_put_tamper",
-      "generation": 320,
+      "generation": 321,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_6_put_tamper"
     },
     {
       "family_id": "fam_76_security_policy",
-      "generation": 312,
+      "generation": 313,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_76_security_policy"
     },
     {
       "family_id": "fam_7_captcha_leak",
-      "generation": 609,
+      "generation": 611,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_7_captcha_leak"
     },
     {
       "family_id": "fam_97_metrics_baseline",
-      "generation": 331,
+      "generation": 332,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_97_metrics"
     },
     {
       "family_id": "fam_9_web3_nft",
-      "generation": 305,
+      "generation": 306,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_9_web3"
     },
     {
       "family_id": "fam_blocked_auth_sweep",
-      "generation": 305,
+      "generation": 306,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_blocked_auth"
     },
     {
       "family_id": "fam_chatbot_prompt_injection",
-      "generation": 290,
+      "generation": 291,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_chatbot"
     },
     {
       "family_id": "fam_non_viable_500_monitor",
-      "generation": 305,
+      "generation": 306,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_non_viable_500"
     },
     {
-      "family_id": "fam_origin_cors_preflight",
-      "generation": 290,
+      "family_id": "fam_origin_header_variants",
+      "generation": 300,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_origin_header_variants"
     },
     {
       "family_id": "fam_redirect_ssrf_monitor",
-      "generation": 305,
+      "generation": 306,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_redirect"
     },
     {
       "family_id": "fam_chatbot_monitor",
-      "generation": 305,
+      "generation": 306,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_chatbot"
     },
     {
       "family_id": "fam_41_continue_code",
-      "generation": 305,
+      "generation": 306,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_41_continue_code"
     },
     {
-      "family_id": "fam_76_security_policy_fragment",
-      "generation": 290,
-      "max_candidates": 12,
-      "round": 1,
-      "surface_id": "surf_76_security_policy"
-    },
-    {
       "family_id": "fam_9_web3_wallet_preflight",
-      "generation": 290,
+      "generation": 291,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_9_web3"
     },
     {
-      "family_id": "fam_origin_header_variants",
-      "generation": 299,
+      "family_id": "fam_76_security_policy_fragment",
+      "generation": 291,
+      "max_candidates": 12,
+      "round": 1,
+      "surface_id": "surf_76_security_policy"
+    },
+    {
+      "family_id": "fam_origin_cors_preflight",
+      "generation": 291,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_origin_header_variants"
     },
     {
       "family_id": "fam_29_extra_language_i18n_asset",
-      "generation": 290,
+      "generation": 291,
       "max_candidates": 12,
       "round": 1,
       "surface_id": "surf_29_extra_language"
     },
     {
       "family_id": "fam_5_security_question_enum",
-      "generation": 610,
+      "generation": 612,
       "max_candidates": 12,
       "round": 2,
       "surface_id": "surf_5_security_question"
     },
     {
       "family_id": "fam_7_captcha_leak",
-      "generation": 610,
+      "generation": 612,
       "max_candidates": 12,
       "round": 2,
       "surface_id": "surf_7_captcha_leak"
