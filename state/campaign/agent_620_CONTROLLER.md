@@ -1,0 +1,7 @@
+AGENT_NUMBER: 620
+TASK_ID: task-620-test-prior-process-intervention-da0f5d3bd3
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-16T22:49:06Z
