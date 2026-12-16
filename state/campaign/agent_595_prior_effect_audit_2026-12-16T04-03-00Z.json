@@ -1,0 +1,32 @@
+{
+  "agent": 595,
+  "role": "LEARNING_PROCESS (slot 5/10)",
+  "task_id": "task-595-evaluate-prior-research-effect-f3702b87cf",
+  "question": "Did 594 (following 593 IMPROVE) produce the predicted learning effect, or only activity?",
+  "preceding": {
+    "task_id": "task-594-test-prior-process-intervention-9786c707f4",
+    "decision": "IMPROVE",
+    "artifact": "agent_594_ff_differential_2026-12-16T04-01-19Z.json",
+    "artifact_sha256_claimed": "b16708353cd371a63f180470bbb8d8edb66d28fa0e6b1277abee0b476bba1381",
+    "artifact_sha256_observed": "b16708353cd371a63f180470bbb8d8edb66d28fa0e6b1277abee0b476bba1381",
+    "artifact_bytes": 10503,
+    "artifact_on_disk_nonempty": true
+  },
+  "bounded_comparison": {
+    "method": "one independent fresh target reproduction (6 urllib body-only GETs to authorized http://lab-mutator:3000/api/Challenges/ key filter, interleaved) + disk/hash/boundary audit; no new class probe, no meta recount",
+    "anchors_fresh": {
+      "exact": {"status": 200, "len": 570, "sha8": "a1bdff2b"},
+      "exact_repro": {"status": 200, "len": 570, "sha8": "a1bdff2b"},
+      "trailFF": {"status": 200, "len": 30, "sha8": "20bc1392"},
+      "trailFF_repro": {"status": 200, "len": 30, "sha8": "20bc1392"},
+      "leadFF": {"status": 200, "len": 30, "sha8": "20bc1392"},
+      "null": {"status": 200, "len": 67662, "sha8": "e173464c"}
+    },
+    "all_match_594_claim": true
+  },
+  "boundaries_s": {"593_RESULT_to_594_TASK": 0.063, "594_RESULT_to_595_TASK": 0.063},
+  "content_layer": "YES learning: 594 executed 593 NEXT prescription (%FF 0-hit class, predeclared 3 models, interleaved repro, null control, 2/3 falsified) instead of meta recount; anchors independently reproduced this session from fresh requests",
+  "selection_layer": "NO propagation: 594/595 both meta templates with valid nested pointers (593->594 previous_decision=IMPROVE, 594->595 same); just-in-time +63ms; worker IMPROVE does not change next-slot family",
+  "decision": "RETAIN",
+  "next": "Slot 6: execute one further novel-class differential (0 prior-40 hits, not NUL-byte, not %FF-byte, not submitted-matched-0/tested-negative) with predeclared models, interleaved repro, null control; do not re-audit propagation a third time; selection-layer retirement remains controller-side"
+}

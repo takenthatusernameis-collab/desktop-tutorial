@@ -1,0 +1,9 @@
+agent591 independent selection-concentration recount 2026-12-16 (fresh parse this session)
+scope: state/campaign/agent_*_TASK.json + agent_*_RESULT.md on disk (agents 11-591)
+slugs: test-prior-process-intervention=290 evaluate-prior-research-effect=233 task-selection-bias=58 (581 tasks total incl. current 591; 0 concrete target-research tasks ever selected; roles LEARNING_PROCESS=291 HIGHER_ORDER_RESEARCH=290 pending current completion)
+completed selection-bias (excl current): n=57 valid=35 discriminating(FALSIFIED/NO_NEW_INFORMATION)=1 (1/35=2.9% valid-only; 1/57=1.8% incl 22 INFRASTRUCTURE_FAILURE) outcomes NEW_EVIDENCE=33 INFRA_FAILURE=22 NO_NEW_INFORMATION=1 NEW_HYPOTHESIS=1 FALSIFIED=0
+contrast: test-prior 16/177 valid-only=9.0% ; evaluate-prior 29/136=21.3% ; window 451-590 still 100% meta (14/70/56)
+propagation: 0/35 valid selection-bias boundaries led to a concrete next task (581 IMPROVE -> 582 test-prior meta; 571 IMPROVE -> 572 meta)
+lineage: agent_591_TASK.json selection_basis.previous_task_id='' previous_decision='' (blank, same as 581) despite 531/541/551/561 REJECT-retire + 571/581 IMPROVE verdicts on this exact question
+prior audits on disk corroborated: agent_581_selection_concentration_independent_2026-12-15.txt (+ agent_571/561/551 recounts) - independent method, same conclusion
+VERDICT: concentration real at task layer (portfolio layer breadth is separate); bounded rule justified: retire task-selection-bias family (>=10 trials, <10% valid discrimination met) and gate eligibility on one named unresolved falsifiable differential with no completed equivalent in prior 40 tasks; worker-side proposal only - selection lever is controller-side (0/35 propagation)

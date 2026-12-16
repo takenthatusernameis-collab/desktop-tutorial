@@ -1,0 +1,273 @@
+{
+ "agent": 594,
+ "class": "invalid-UTF8-percent-FF (%FF) on /api/Challenges/ key filter",
+ "ts_utc_file": "2026-12-16T04-01-19Z",
+ "predeclared_models": {
+  "M_strip_or_TOSTRING (FF=>exact)": "if survives, trailFF==exact",
+  "M_looseSQL_like (FF=>null-like)": "if survives, trailFF==null==full list",
+  "M_strict_containment (FF=>empty miss)": "predicted trailFF==leadFF==30B empty envelope, exact distinct"
+ },
+ "rows": [
+  {
+   "path": "/api/Challenges/?key=errorHandlingChallenge",
+   "status": 200,
+   "len": 570,
+   "sha256": "a1bdff2b6501622b1785a92f1f3da46a3d4da94adb9fab402eb672a78e805789",
+   "sha8": "a1bdff2b",
+   "content_type": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[{\"id\":27,\"key\":\"errorHandlingChallenge\",\"name\":\"Error Handling\",\"category\":\"Security Misconfiguration\",\"tags\":\"Prerequisite\",\"description\":\"Provoke an error that is neither very gracefully nor consistently handled.\",\"difficulty\":1,\"mitigationUrl\":\"https://cheatsheetseries",
+   "label": "exact"
+  },
+  {
+   "path": "/api/Challenges/?key=errorHandlingChallenge%FF",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "sha8": "20bc1392",
+   "content_type": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[]}",
+   "label": "trailFF"
+  },
+  {
+   "path": "/api/Challenges/?key=errorHandlingChallenge",
+   "status": 200,
+   "len": 570,
+   "sha256": "a1bdff2b6501622b1785a92f1f3da46a3d4da94adb9fab402eb672a78e805789",
+   "sha8": "a1bdff2b",
+   "content_type": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[{\"id\":27,\"key\":\"errorHandlingChallenge\",\"name\":\"Error Handling\",\"category\":\"Security Misconfiguration\",\"tags\":\"Prerequisite\",\"description\":\"Provoke an error that is neither very gracefully nor consistently handled.\",\"difficulty\":1,\"mitigationUrl\":\"https://cheatsheetseries",
+   "label": "exact_repro"
+  },
+  {
+   "path": "/api/Challenges/?key=errorHandlingChallenge%FF",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "sha8": "20bc1392",
+   "content_type": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[]}",
+   "label": "trailFF_repro"
+  },
+  {
+   "path": "/api/Challenges/?key=%FFerrorHandlingChallenge",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "sha8": "20bc1392",
+   "content_type": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[]}",
+   "label": "leadFF"
+  },
+  {
+   "path": "/api/Challenges/?foo=bar",
+   "status": 200,
+   "len": 67662,
+   "sha256": "e173464c37eeaf7a285026ffd22e94c5ecbe6edda3e4a9616dccb1f0d43d2166",
+   "sha8": "e173464c",
+   "content_type": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[{\"id\":1,\"key\":\"passwordHashLeakChallenge\",\"name\":\"Password Hash Leak\",\"category\":\"Sensitive Data Exposure\",\"tags\":null,\"description\":\"Obtain the password (hash) of the currently logged-in user directly from a REST API endpoint.\",\"difficulty\":2,\"mitigationUrl\":\"https://owa",
+   "label": "null"
+  },
+  {
+   "path": "/api/Challenges/?key=errorHandlingChallenge%FF",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "sha8": "20bc1392",
+   "content_type": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[]}",
+   "label": "trailFF_repro2"
+  },
+  {
+   "path": "/api/Challenges/?key=errorHandlingChallenge",
+   "status": 200,
+   "len": 570,
+   "sha256": "a1bdff2b6501622b1785a92f1f3da46a3d4da94adb9fab402eb672a78e805789",
+   "sha8": "a1bdff2b",
+   "content_type": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[{\"id\":27,\"key\":\"errorHandlingChallenge\",\"name\":\"Error Handling\",\"category\":\"Security Misconfiguration\",\"tags\":\"Prerequisite\",\"description\":\"Provoke an error that is neither very gracefully nor consistently handled.\",\"difficulty\":1,\"mitigationUrl\":\"https://cheatsheetseries",
+   "label": "exact_repro2"
+  },
+  {
+   "path": "/api/Challenges/?key=%FFerrorHandlingChallenge",
+   "status": 200,
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "sha8": "20bc1392",
+   "content_type": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[]}",
+   "label": "leadFF_repro"
+  },
+  {
+   "path": "/api/Challenges/",
+   "status": 200,
+   "len": 67662,
+   "sha256": "e173464c37eeaf7a285026ffd22e94c5ecbe6edda3e4a9616dccb1f0d43d2166",
+   "sha8": "e173464c",
+   "content_type": "application/json; charset=utf-8",
+   "body_preview": "{\"status\":\"success\",\"data\":[{\"id\":1,\"key\":\"passwordHashLeakChallenge\",\"name\":\"Password Hash Leak\",\"category\":\"Sensitive Data Exposure\",\"tags\":null,\"description\":\"Obtain the password (hash) of the currently logged-in user directly from a REST API endpoint.\",\"difficulty\":2,\"mitigationUrl\":\"https://owa",
+   "label": "noparam"
+  },
+  {
+   "label": "curl_exact",
+   "path": "/api/Challenges/?key=errorHandlingChallenge",
+   "status": 200,
+   "len": 571,
+   "sha256": "57c75e17390c55d4ef122bd180003d79cf31554f67050769afff9818d5eb935e",
+   "sha8": "57c75e17",
+   "body_preview": "{\"status\":\"success\",\"data\":[{\"id\":27,\"key\":\"errorHandlingChallenge\",\"name\":\"Error Handling\",\"category\":\"Security Misconfiguration\",\"tags\":\"Prerequisite\",\"description\":\"Provoke an error that is neither very gracefully nor consistently handled.\",\"difficulty\":1,\"mitigationUrl\":\"https://cheatsheetseries"
+  },
+  {
+   "label": "curl_trailFF",
+   "path": "/api/Challenges/?key=errorHandlingChallenge%FF",
+   "status": 200,
+   "len": 31,
+   "sha256": "ae95db1547026a02f23a4c15794d18fecc43c2a4a38da3a12c77f822500559ce",
+   "sha8": "ae95db15",
+   "body_preview": "{\"status\":\"success\",\"data\":[]}\n"
+  },
+  {
+   "label": "curl_leadFF",
+   "path": "/api/Challenges/?key=%FFerrorHandlingChallenge",
+   "status": 200,
+   "len": 31,
+   "sha256": "ae95db1547026a02f23a4c15794d18fecc43c2a4a38da3a12c77f822500559ce",
+   "sha8": "ae95db15",
+   "body_preview": "{\"status\":\"success\",\"data\":[]}\n"
+  },
+  {
+   "label": "curl_null",
+   "path": "/api/Challenges/?foo=bar",
+   "status": 200,
+   "len": 67663,
+   "sha256": "dc00527068dfbad187db0b4c5c67c3e5e2aac0941eaed9c32689c13aaf848d0f",
+   "sha8": "dc005270",
+   "body_preview": "{\"status\":\"success\",\"data\":[{\"id\":1,\"key\":\"passwordHashLeakChallenge\",\"name\":\"Password Hash Leak\",\"category\":\"Sensitive Data Exposure\",\"tags\":null,\"description\":\"Obtain the password (hash) of the currently logged-in user directly from a REST API endpoint.\",\"difficulty\":2,\"mitigationUrl\":\"https://owa"
+  },
+  {
+   "status_note": "body-only capture; status from urllib leg",
+   "len": 570,
+   "sha256": "a1bdff2b6501622b1785a92f1f3da46a3d4da94adb9fab402eb672a78e805789",
+   "sha8": "a1bdff2b",
+   "preview": "{\"status\":\"success\",\"data\":[{\"id\":27,\"key\":\"errorHandlingChallenge\",\"name\":\"Error Handling\",\"category\":\"Security Misconf",
+   "label": "curl_exact_bodyonly",
+   "path": "/api/Challenges/?key=errorHandlingChallenge"
+  },
+  {
+   "status_note": "body-only capture; status from urllib leg",
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "sha8": "20bc1392",
+   "preview": "{\"status\":\"success\",\"data\":[]}",
+   "label": "curl_trailFF_bodyonly",
+   "path": "/api/Challenges/?key=errorHandlingChallenge%FF"
+  },
+  {
+   "status_note": "body-only capture; status from urllib leg",
+   "len": 30,
+   "sha256": "20bc1392a17b383b46fffc33c8e796755452883bfcfc2d33c90342ea70227639",
+   "sha8": "20bc1392",
+   "preview": "{\"status\":\"success\",\"data\":[]}",
+   "label": "curl_leadFF_bodyonly",
+   "path": "/api/Challenges/?key=%FFerrorHandlingChallenge"
+  },
+  {
+   "status_note": "body-only capture; status from urllib leg",
+   "len": 67662,
+   "sha256": "e173464c37eeaf7a285026ffd22e94c5ecbe6edda3e4a9616dccb1f0d43d2166",
+   "sha8": "e173464c",
+   "preview": "{\"status\":\"success\",\"data\":[{\"id\":1,\"key\":\"passwordHashLeakChallenge\",\"name\":\"Password Hash Leak\",\"category\":\"Sensitive ",
+   "label": "curl_null_bodyonly",
+   "path": "/api/Challenges/?foo=bar"
+  }
+ ],
+ "checks": {
+  "exact_stable_urllib": true,
+  "trail_stable_urllib": true,
+  "lead_stable_urllib": true,
+  "null_eq_noparam_urllib": true,
+  "trail_eq_exact": false,
+  "trail_eq_leadFF": true,
+  "trail_eq_null": false,
+  "curl_exact_matches_urllib_exact": true,
+  "curl_trailFF_matches_urllib_trail": true,
+  "curl_leadFF_matches_urllib_lead": true,
+  "curl_null_matches_urllib_null": true,
+  "statuses_urllib": {
+   "exact": [
+    200,
+    570,
+    "a1bdff2b"
+   ],
+   "trailFF": [
+    200,
+    30,
+    "20bc1392"
+   ],
+   "exact_repro": [
+    200,
+    570,
+    "a1bdff2b"
+   ],
+   "trailFF_repro": [
+    200,
+    30,
+    "20bc1392"
+   ],
+   "leadFF": [
+    200,
+    30,
+    "20bc1392"
+   ],
+   "null": [
+    200,
+    67662,
+    "e173464c"
+   ],
+   "trailFF_repro2": [
+    200,
+    30,
+    "20bc1392"
+   ],
+   "exact_repro2": [
+    200,
+    570,
+    "a1bdff2b"
+   ],
+   "leadFF_repro": [
+    200,
+    30,
+    "20bc1392"
+   ],
+   "noparam": [
+    200,
+    67662,
+    "e173464c"
+   ],
+   "curl_exact": [
+    200,
+    571,
+    "57c75e17"
+   ],
+   "curl_trailFF": [
+    200,
+    31,
+    "ae95db15"
+   ],
+   "curl_leadFF": [
+    200,
+    31,
+    "ae95db15"
+   ],
+   "curl_null": [
+    200,
+    67663,
+    "dc005270"
+   ]
+  }
+ },
+ "discriminating": true,
+ "verdict_basis": "M_strict_containment survives uniquely; M_strip and M_loose falsified",
+ "note_curl_status_rows": "Rows curl_exact/trailFF/leadFF/null used curl -w __CODE__ appended inside captured body (+1 B) and are retained only as status evidence; body-only curl_*_bodyonly rows are the independent byte anchors and match urllib sha256 for all 4 groups.",
+ "note_invocation_errors": "Two worker-side invocation errors during this session (subprocess bufsize TypeError; curl -w mixing) were corrected and re-run body-only; neither is target behavior. First urllib leg completed before the bufsize error and its rows were superseded by the full corrected rerun in same artifact."
+}
