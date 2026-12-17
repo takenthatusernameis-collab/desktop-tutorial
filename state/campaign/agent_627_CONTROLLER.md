@@ -1,0 +1,7 @@
+AGENT_NUMBER: 627
+TASK_ID: task-627-evaluate-prior-research-effect-d75af2dead
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-17T03:01:09Z
