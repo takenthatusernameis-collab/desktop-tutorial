@@ -1,0 +1,7 @@
+AGENT_NUMBER: 690
+TASK_ID: task-690-test-prior-process-intervention-4dd9bae2bb
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-18T09:00:30Z

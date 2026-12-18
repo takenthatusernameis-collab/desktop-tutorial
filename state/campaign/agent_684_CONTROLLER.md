@@ -1,0 +1,7 @@
+AGENT_NUMBER: 684
+TASK_ID: task-684-test-prior-process-intervention-e9aeb98d1d
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-18T08:58:34Z
