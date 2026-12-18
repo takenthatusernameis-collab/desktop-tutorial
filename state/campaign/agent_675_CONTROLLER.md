@@ -1,0 +1,7 @@
+AGENT_NUMBER: 675
+TASK_ID: task-675-evaluate-prior-research-effect-a0eafafceb
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-18T02:48:26Z

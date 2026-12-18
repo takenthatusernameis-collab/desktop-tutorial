@@ -1,0 +1,7 @@
+AGENT_NUMBER: 680
+TASK_ID: task-680-test-prior-process-intervention-fdda5cc4da
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-18T02:49:55Z
