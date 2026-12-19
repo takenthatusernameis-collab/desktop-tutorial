@@ -1,0 +1,12 @@
+{
+  "behavioral_differences": 0,
+  "candidate_count": 1,
+  "family_id": "fam_chatbot_monitor",
+  "generation": 319,
+  "generation_id": "gen-0319-fam_chatbot_monitor",
+  "information_gain": 0.5,
+  "observed_at": "2026-12-19T14:37:31Z",
+  "promising_candidates": [],
+  "repeat_reproductions": 0,
+  "surface_id": "surf_chatbot"
+}

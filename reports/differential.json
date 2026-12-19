@@ -7,8 +7,8 @@
     "status": 200,
     "content_type": "application/json; charset=utf-8",
     "cors": "*",
-    "body": "{\"captchaId\":2,\"captcha\":\"8+3-8\",\"answer\":\"3\"}",
-    "body_length": 46
+    "body": "{\"captchaId\":10,\"captcha\":\"7-6*7\",\"answer\":\"-35\"}",
+    "body_length": 49
    },
    {
     "name": "POST /api/Feedbacks/ wrong answer on same captchaId",
@@ -44,7 +44,7 @@
     "status": 200,
     "content_type": "application/json; charset=utf-8",
     "cors": "*",
-    "body": "{\"status\":\"success\",\"data\":[{\"UserId\":13,\"id\":1,\"caption\":\"\ud83d\ude3c #zatschi #whoneedsfourlegs\",\"imagePath\":\"assets/public/images/uploads/\u14da\u160f\u15e2-#zatschi-#whoneedsfourlegs-1572600969477.jpg\",\"createdAt\":\"2026-10-05T00:44:35.454Z\",\"updatedAt\":\"2026-10-05T00:44:35.454Z\",\"User\":{\"id\":13,\"username\":\"\",\"email\":\"bjoern@owasp.org\",\"password\":\"9283f1b2e9669749081963be0462e466\",\"role\":\"deluxe\",\"deluxeToken\":\"efe2f1599e2d93440d5243a1ffaf5a413b70cf3ac97156bd6fab9b5ddfcbe0e4\",\"lastLoginIp\":\"\",\"profileImage\":\"assets/p",
+    "body": "{\"status\":\"success\",\"data\":[{\"UserId\":13,\"id\":1,\"caption\":\"\ud83d\ude3c #zatschi #whoneedsfourlegs\",\"imagePath\":\"assets/public/images/uploads/\u14da\u160f\u15e2-#zatschi-#whoneedsfourlegs-1572600969477.jpg\",\"createdAt\":\"2026-12-19T14:37:26.910Z\",\"updatedAt\":\"2026-12-19T14:37:26.910Z\",\"User\":{\"id\":13,\"username\":\"\",\"email\":\"bjoern@owasp.org\",\"password\":\"9283f1b2e9669749081963be0462e466\",\"role\":\"deluxe\",\"deluxeToken\":\"efe2f1599e2d93440d5243a1ffaf5a413b70cf3ac97156bd6fab9b5ddfcbe0e4\",\"lastLoginIp\":\"\",\"profileImage\":\"assets/p",
     "body_length": 6134
    },
    {
@@ -89,15 +89,15 @@
     "status": 200,
     "content_type": "application/json; charset=utf-8",
     "cors": "*",
-    "body": "{\"status\":\"success\",\"data\":[{\"id\":1,\"key\":\"passwordHashLeakChallenge\",\"name\":\"Password Hash Leak\",\"category\":\"Sensitive Data Exposure\",\"tags\":null,\"description\":\"Obtain the password (hash) of the currently logged-in user directly from a REST API endpoint.\",\"difficulty\":2,\"mitigationUrl\":\"https://owasp.org/API-Security/editions/2019/en/0xa3-excessive-data-exposure\",\"solved\":false,\"disabledEnv\":null,\"tutorialOrder\":null,\"codingChallengeStatus\":0,\"hasCodingChallenge\":false,\"createdAt\":\"2026-10-05T0",
-    "body_length": 67646
+    "body": "{\"status\":\"success\",\"data\":[{\"id\":1,\"key\":\"passwordHashLeakChallenge\",\"name\":\"Password Hash Leak\",\"category\":\"Sensitive Data Exposure\",\"tags\":null,\"description\":\"Obtain the password (hash) of the currently logged-in user directly from a REST API endpoint.\",\"difficulty\":2,\"mitigationUrl\":\"https://owasp.org/API-Security/editions/2019/en/0xa3-excessive-data-exposure\",\"solved\":false,\"disabledEnv\":null,\"tutorialOrder\":null,\"codingChallengeStatus\":0,\"hasCodingChallenge\":false,\"createdAt\":\"2026-12-19T1",
+    "body_length": 67645
    },
    {
     "name": "GET /api/Challenges/?key=nftMintChallenge",
     "status": 200,
     "content_type": "application/json; charset=utf-8",
     "cors": "*",
-    "body": "{\"status\":\"success\",\"data\":[{\"id\":10,\"key\":\"nftMintChallenge\",\"name\":\"Mint the Honey Pot\",\"category\":\"Improper Input Validation\",\"tags\":\"Web3,With Coding Challenge,Requires Alchemy API Key,Requires Alchemy API\",\"description\":\"Mint the Honey Pot NFT by gathering BEEs from the bee haven.\",\"difficulty\":3,\"mitigationUrl\":null,\"solved\":false,\"disabledEnv\":null,\"tutorialOrder\":null,\"codingChallengeStatus\":0,\"hasCodingChallenge\":true,\"createdAt\":\"2026-10-05T00:44:34.849Z\",\"updatedAt\":\"2026-10-05T00:44:",
+    "body": "{\"status\":\"success\",\"data\":[{\"id\":10,\"key\":\"nftMintChallenge\",\"name\":\"Mint the Honey Pot\",\"category\":\"Improper Input Validation\",\"tags\":\"Web3,With Coding Challenge,Requires Alchemy API Key,Requires Alchemy API\",\"description\":\"Mint the Honey Pot NFT by gathering BEEs from the bee haven.\",\"difficulty\":3,\"mitigationUrl\":null,\"solved\":false,\"disabledEnv\":null,\"tutorialOrder\":null,\"codingChallengeStatus\":0,\"hasCodingChallenge\":true,\"createdAt\":\"2026-12-19T14:37:26.414Z\",\"updatedAt\":\"2026-12-19T14:37:",
     "body_length": 986
    },
    {
@@ -142,7 +142,7 @@
     "status": 200,
     "content_type": "application/json; charset=utf-8",
     "cors": "*",
-    "body": "{\"status\":\"success\",\"data\":[{\"id\":1,\"name\":\"Apple Juice (1000ml)\",\"description\":\"The all-time classic.\",\"price\":1.99,\"deluxePrice\":0.99,\"image\":\"apple_juice.jpg\",\"createdAt\":\"2026-10-05 00:44:34.891 +00:00\",\"updatedAt\":\"2026-10-05 00:44:34.891 +00:00\",\"deletedAt\":null},{\"id\":24,\"name\":\"Apple Pomace\",\"description\":\"Finest pressings of apples. Allergy disclaimer: Might contain traces of worms. Can be <a href=\\\"/#recycle\\\">sent back to us</a> for recycling.\",\"price\":0.89,\"deluxePrice\":0.89,\"image\":",
+    "body": "{\"status\":\"success\",\"data\":[{\"id\":1,\"name\":\"Apple Juice (1000ml)\",\"description\":\"The all-time classic.\",\"price\":1.99,\"deluxePrice\":0.99,\"image\":\"apple_juice.jpg\",\"createdAt\":\"2026-12-19 14:37:26.453 +00:00\",\"updatedAt\":\"2026-12-19 14:37:26.453 +00:00\",\"deletedAt\":null},{\"id\":24,\"name\":\"Apple Pomace\",\"description\":\"Finest pressings of apples. Allergy disclaimer: Might contain traces of worms. Can be <a href=\\\"/#recycle\\\">sent back to us</a> for recycling.\",\"price\":0.89,\"deluxePrice\":0.89,\"image\":",
     "body_length": 16557
    },
    {
@@ -150,7 +150,7 @@
     "status": 200,
     "content_type": "application/json; charset=utf-8",
     "cors": "*",
-    "body": "{\"status\":\"success\",\"data\":[{\"id\":1,\"name\":\"Apple Juice (1000ml)\",\"description\":\"The all-time classic.\",\"price\":1.99,\"deluxePrice\":0.99,\"image\":\"apple_juice.jpg\",\"createdAt\":\"2026-10-05 00:44:34.891 +00:00\",\"updatedAt\":\"2026-10-05 00:44:34.891 +00:00\",\"deletedAt\":null},{\"id\":24,\"name\":\"Apple Pomace\",\"description\":\"Finest pressings of apples. Allergy disclaimer: Might contain traces of worms. Can be <a href=\\\"/#recycle\\\">sent back to us</a> for recycling.\",\"price\":0.89,\"deluxePrice\":0.89,\"image\":",
+    "body": "{\"status\":\"success\",\"data\":[{\"id\":1,\"name\":\"Apple Juice (1000ml)\",\"description\":\"The all-time classic.\",\"price\":1.99,\"deluxePrice\":0.99,\"image\":\"apple_juice.jpg\",\"createdAt\":\"2026-12-19 14:37:26.453 +00:00\",\"updatedAt\":\"2026-12-19 14:37:26.453 +00:00\",\"deletedAt\":null},{\"id\":24,\"name\":\"Apple Pomace\",\"description\":\"Finest pressings of apples. Allergy disclaimer: Might contain traces of worms. Can be <a href=\\\"/#recycle\\\">sent back to us</a> for recycling.\",\"price\":0.89,\"deluxePrice\":0.89,\"image\":",
     "body_length": 921
    },
    {
@@ -158,7 +158,7 @@
     "status": 200,
     "content_type": "application/json; charset=utf-8",
     "cors": "*",
-    "body": "{\"status\":\"success\",\"data\":[{\"id\":1,\"name\":\"Apple Juice (1000ml)\",\"description\":\"The all-time classic.\",\"price\":1.99,\"deluxePrice\":0.99,\"image\":\"apple_juice.jpg\",\"createdAt\":\"2026-10-05 00:44:34.891 +00:00\",\"updatedAt\":\"2026-10-05 00:44:34.891 +00:00\",\"deletedAt\":null},{\"id\":24,\"name\":\"Apple Pomace\",\"description\":\"Finest pressings of apples. Allergy disclaimer: Might contain traces of worms. Can be <a href=\\\"/#recycle\\\">sent back to us</a> for recycling.\",\"price\":0.89,\"deluxePrice\":0.89,\"image\":",
+    "body": "{\"status\":\"success\",\"data\":[{\"id\":1,\"name\":\"Apple Juice (1000ml)\",\"description\":\"The all-time classic.\",\"price\":1.99,\"deluxePrice\":0.99,\"image\":\"apple_juice.jpg\",\"createdAt\":\"2026-12-19 14:37:26.453 +00:00\",\"updatedAt\":\"2026-12-19 14:37:26.453 +00:00\",\"deletedAt\":null},{\"id\":24,\"name\":\"Apple Pomace\",\"description\":\"Finest pressings of apples. Allergy disclaimer: Might contain traces of worms. Can be <a href=\\\"/#recycle\\\">sent back to us</a> for recycling.\",\"price\":0.89,\"deluxePrice\":0.89,\"image\":",
     "body_length": 16557
    },
    {
@@ -166,7 +166,7 @@
     "status": 200,
     "content_type": "application/json; charset=utf-8",
     "cors": "*",
-    "body": "{\"status\":\"success\",\"data\":[{\"id\":9,\"name\":\"OWASP SSL Advanced Forensic Tool (O-Saft)\",\"description\":\"O-Saft is an easy to use tool to show information about SSL certificate and tests the SSL connection according given list of ciphers and various SSL configurations. <a href=\\\"https://www.owasp.org/index.php/O-Saft\\\" target=\\\"_blank\\\">More...</a>\",\"price\":0.01,\"deluxePrice\":0.01,\"image\":\"orange_juice.jpg\",\"createdAt\":\"2026-10-05 00:44:34.893 +00:00\",\"updatedAt\":\"2026-10-05 00:44:34.893 +00:00\",\"d",
+    "body": "{\"status\":\"success\",\"data\":[{\"id\":9,\"name\":\"OWASP SSL Advanced Forensic Tool (O-Saft)\",\"description\":\"O-Saft is an easy to use tool to show information about SSL certificate and tests the SSL connection according given list of ciphers and various SSL configurations. <a href=\\\"https://www.owasp.org/index.php/O-Saft\\\" target=\\\"_blank\\\">More...</a>\",\"price\":0.01,\"deluxePrice\":0.01,\"image\":\"orange_juice.jpg\",\"createdAt\":\"2026-12-19 14:37:26.455 +00:00\",\"updatedAt\":\"2026-12-19 14:37:26.455 +00:00\",\"d",
     "body_length": 517
    },
    {
@@ -383,7 +383,7 @@
     "status": 200,
     "content_type": "application/json; charset=utf-8",
     "cors": "*",
-    "body": "{\"status\":\"success\",\"data\":[{\"UserId\":13,\"id\":1,\"caption\":\"\ud83d\ude3c #zatschi #whoneedsfourlegs\",\"imagePath\":\"assets/public/images/uploads/\u14da\u160f\u15e2-#zatschi-#whoneedsfourlegs-1572600969477.jpg\",\"createdAt\":\"2026-10-05T00:44:35.454Z\",\"updatedAt\":\"2026-10-05T00:44:35.454Z\",\"User\":{\"id\":13,\"username\":\"\",\"email\":\"bjoern@owasp.org\",\"password\":\"9283f1b2e9669749081963be0462e466\",\"role\":\"deluxe\",\"deluxeToken\":\"efe2f1599e2d93440d5243a1ffaf5a413b70cf3ac97156bd6fab9b5ddfcbe0e4\",\"lastLoginIp\":\"\",\"profileImage\":\"assets/p",
+    "body": "{\"status\":\"success\",\"data\":[{\"UserId\":13,\"id\":1,\"caption\":\"\ud83d\ude3c #zatschi #whoneedsfourlegs\",\"imagePath\":\"assets/public/images/uploads/\u14da\u160f\u15e2-#zatschi-#whoneedsfourlegs-1572600969477.jpg\",\"createdAt\":\"2026-12-19T14:37:26.910Z\",\"updatedAt\":\"2026-12-19T14:37:26.910Z\",\"User\":{\"id\":13,\"username\":\"\",\"email\":\"bjoern@owasp.org\",\"password\":\"9283f1b2e9669749081963be0462e466\",\"role\":\"deluxe\",\"deluxeToken\":\"efe2f1599e2d93440d5243a1ffaf5a413b70cf3ac97156bd6fab9b5ddfcbe0e4\",\"lastLoginIp\":\"\",\"profileImage\":\"assets/p",
     "body_length": 6134
    },
    {
