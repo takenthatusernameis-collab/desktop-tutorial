@@ -1,0 +1,7 @@
+AGENT_NUMBER: 726
+TASK_ID: task-726-test-prior-process-intervention-da80abf35d
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-19T08:43:20Z
