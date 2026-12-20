@@ -1,0 +1,7 @@
+AGENT_NUMBER: 776
+TASK_ID: task-776-test-prior-process-intervention-ae33dffa54
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-20T05:08:38Z
