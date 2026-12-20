@@ -1,0 +1,7 @@
+AGENT_NUMBER: 808
+TASK_ID: task-808-test-prior-process-intervention-f3beb8f91b
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-20T19:56:10Z
