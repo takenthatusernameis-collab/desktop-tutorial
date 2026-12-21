@@ -1,0 +1,12 @@
+{
+  "behavioral_differences": 0,
+  "candidate_count": 12,
+  "family_id": "fam_redirect_ssrf_monitor",
+  "generation": 329,
+  "generation_id": "gen-0329-fam_redirect_ssrf_monitor",
+  "information_gain": 0.125,
+  "observed_at": "2026-12-21T07:58:28Z",
+  "promising_candidates": [],
+  "repeat_reproductions": 0,
+  "surface_id": "surf_redirect"
+}
