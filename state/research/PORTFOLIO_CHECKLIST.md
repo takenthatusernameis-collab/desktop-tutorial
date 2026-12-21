@@ -8858,3 +8858,30 @@ Controller-generated and append-oriented. Prior generations are never replaced.
 - surf_5_security_question / fam_5_security_question_enum / G658: 12 candidates; 10 behavioral differences; 10 repeat reproductions; information gain 0.875; stopping=candidate budget reached.
 - surf_7_captcha_leak / fam_7_captcha_leak / G658: 1 candidates; 1 behavioral differences; 0 repeat reproductions; information gain 1.0; stopping=operator candidate set exhausted.
 
+## Portfolio cycle — 2026-12-21T17:49:17Z
+
+- surf_23_memories / fam_23_memories_overexposure / G345: 12 candidates; 7 behavioral differences; 7 repeat reproductions; information gain 0.6667; stopping=candidate budget reached.
+- surf_24_securityanswers_write / fam_24_writegap / G345: 11 candidates; 2 behavioral differences; 2 repeat reproductions; information gain 0.2273; stopping=operator candidate set exhausted.
+- surf_27_error_handling / fam_27_raw_error_discovery / G348: 12 candidates; 7 behavioral differences; 7 repeat reproductions; information gain 0.5833; stopping=candidate budget reached.
+- surf_29_extra_language / fam_29_extra_language / G330: 1 candidates; 0 behavioral differences; 0 repeat reproductions; information gain 0.5; stopping=operator candidate set exhausted.
+- surf_41_continue_code / fam_41_continue_code_apply_enum / G315: 12 candidates; 5 behavioral differences; 5 repeat reproductions; information gain 0.4583; stopping=candidate budget reached.
+- surf_5_security_question / fam_5_security_question_enum / G659: 12 candidates; 10 behavioral differences; 10 repeat reproductions; information gain 0.875; stopping=candidate budget reached.
+- surf_6_put_tamper / fam_6_put_tamper / G345: 12 candidates; 7 behavioral differences; 7 repeat reproductions; information gain 0.5833; stopping=candidate budget reached.
+- surf_76_security_policy / fam_76_security_policy / G337: 1 candidates; 0 behavioral differences; 0 repeat reproductions; information gain 0.5; stopping=operator candidate set exhausted.
+- surf_7_captcha_leak / fam_7_captcha_leak / G659: 1 candidates; 1 behavioral differences; 0 repeat reproductions; information gain 1.0; stopping=operator candidate set exhausted.
+- surf_97_metrics / fam_97_metrics_baseline / G356: 1 candidates; 1 behavioral differences; 0 repeat reproductions; information gain 1.0; stopping=operator candidate set exhausted.
+- surf_9_web3 / fam_9_web3_nft / G330: 1 candidates; 0 behavioral differences; 0 repeat reproductions; information gain 0.5; stopping=operator candidate set exhausted.
+- surf_blocked_auth / fam_blocked_auth_sweep / G330: 2 candidates; 2 behavioral differences; 2 repeat reproductions; information gain 1.0; stopping=operator candidate set exhausted.
+- surf_chatbot / fam_chatbot_prompt_injection / G315: 11 candidates; 9 behavioral differences; 9 repeat reproductions; information gain 0.9091; stopping=operator candidate set exhausted.
+- surf_non_viable_500 / fam_non_viable_500_monitor / G330: 12 candidates; 4 behavioral differences; 4 repeat reproductions; information gain 0.5; stopping=candidate budget reached.
+- surf_origin_header_variants / fam_origin_header_variants / G324: 4 candidates; 0 behavioral differences; 0 repeat reproductions; information gain 0.125; stopping=operator candidate set exhausted.
+- surf_redirect / fam_redirect_ssrf_monitor / G330: 6 candidates; 2 behavioral differences; 2 repeat reproductions; information gain 0.4167; stopping=operator candidate set exhausted.
+- surf_chatbot / fam_chatbot_monitor / G330: 1 candidates; 0 behavioral differences; 0 repeat reproductions; information gain 0.5; stopping=operator candidate set exhausted.
+- surf_41_continue_code / fam_41_continue_code / G330: 1 candidates; 0 behavioral differences; 0 repeat reproductions; information gain 0.5; stopping=operator candidate set exhausted.
+- surf_9_web3 / fam_9_web3_wallet_preflight / G315: 12 candidates; 1 behavioral differences; 1 repeat reproductions; information gain 0.1667; stopping=candidate budget reached.
+- surf_76_security_policy / fam_76_security_policy_fragment / G315: 12 candidates; 2 behavioral differences; 2 repeat reproductions; information gain 0.2083; stopping=candidate budget reached.
+- surf_origin_header_variants / fam_origin_cors_preflight / G315: 12 candidates; 2 behavioral differences; 2 repeat reproductions; information gain 0.2083; stopping=candidate budget reached.
+- surf_29_extra_language / fam_29_extra_language_i18n_asset / G315: 12 candidates; 0 behavioral differences; 0 repeat reproductions; information gain 0.0417; stopping=candidate budget reached.
+- surf_5_security_question / fam_5_security_question_enum / G660: 12 candidates; 10 behavioral differences; 10 repeat reproductions; information gain 0.875; stopping=candidate budget reached.
+- surf_7_captcha_leak / fam_7_captcha_leak / G660: 1 candidates; 1 behavioral differences; 0 repeat reproductions; information gain 1.0; stopping=operator candidate set exhausted.
+
