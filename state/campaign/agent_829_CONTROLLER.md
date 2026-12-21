@@ -1,0 +1,7 @@
+AGENT_NUMBER: 829
+TASK_ID: task-829-evaluate-prior-research-effect-c9e5eca8da
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-21T01:57:54Z
