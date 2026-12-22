@@ -2,9 +2,9 @@
 
 The controller validated ten bounded task contracts and ten durable result handoffs.
 - Agent failures: 9
-- Process decisions: UNVERIFIED, UNVERIFIED, UNVERIFIED, UNVERIFIED, UNVERIFIED
-- Controller-validated process-improvement candidates: 0
-- Candidate new-evidence outcomes with explicit verification/uncertainty fields: 1
+- Process decisions: IMPROVE, UNVERIFIED, UNVERIFIED, UNVERIFIED, UNVERIFIED
+- Controller-validated process-improvement candidates: 1
+- Candidate new-evidence outcomes with explicit verification/uncertainty fields: 0
 - Falsified hypotheses: 0
 - Research-frontier advancement candidates: 5
 - Canonical findings source: EMPTY_CONTROLLER_APPROVED_SET
@@ -15,13 +15,13 @@ The controller validated ten bounded task contracts and ten durable result hando
 The controller validates structure, evidence linkage, scope, and durable handoff integrity. It does not treat agent assertions as independently proven security findings. Hidden benchmark evaluation remains authoritative for benchmark credit.
 
 ## Agent decisions
-- Agent 861 (campaign slot 1/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
-- Agent 862 (campaign slot 2/10) [HIGHER_ORDER_RESEARCH] NEW_EVIDENCE / IMPROVE — Baseline pre-AGUE: selection-concentration over-favoring 97% process validation, discovery 0.0000 despite 1.0000 evidence; post-AGUE: selection focus 50% discovery questions + 50% process validation, discovery capability enabled (>0.0500 ta
-- Agent 863 (campaign slot 3/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
-- Agent 864 (campaign slot 4/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
-- Agent 865 (campaign slot 5/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
-- Agent 866 (campaign slot 6/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
-- Agent 867 (campaign slot 7/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
-- Agent 868 (campaign slot 8/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
-- Agent 869 (campaign slot 9/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
-- Agent 870 (campaign slot 10/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 871 (campaign slot 1/10) [LEARNING_PROCESS] NEW_HYPOTHESIS / IMPROVE — High behavioral differences (0.4195–0.6638), high repeat reproductions (up to 2641), candidate requests (4144), but zero matched discovery (0.0000), zero falsification coverage, zero learning yield; repeated probes on drift-resilient surfac
+- Agent 872 (campaign slot 2/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 873 (campaign slot 3/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 874 (campaign slot 4/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 875 (campaign slot 5/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 876 (campaign slot 6/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 877 (campaign slot 7/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 878 (campaign slot 8/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 879 (campaign slot 9/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 880 (campaign slot 10/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
