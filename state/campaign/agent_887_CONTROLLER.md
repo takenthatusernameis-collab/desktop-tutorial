@@ -1,0 +1,7 @@
+AGENT_NUMBER: 887
+TASK_ID: task-887-evaluate-prior-research-effect-9d5f2bbcde
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-22T19:30:39Z

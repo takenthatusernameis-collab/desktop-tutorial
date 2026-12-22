@@ -1,0 +1,7 @@
+AGENT_NUMBER: 888
+TASK_ID: task-888-test-prior-process-intervention-f9e5cf2d2f
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-22T19:30:55Z
