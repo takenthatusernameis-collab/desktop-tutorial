@@ -1,0 +1,7 @@
+AGENT_NUMBER: 924
+TASK_ID: task-924-test-prior-process-intervention-fa8df3bfb7
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-23T18:45:19Z
