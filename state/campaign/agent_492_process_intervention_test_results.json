@@ -1,27 +1,27 @@
 {
-  "total_tasks": 482,
-  "total_results": 481,
+  "total_tasks": 942,
+  "total_results": 941,
   "family_trials": {
-    "evaluate-prior-research-effect": 193,
-    "test-prior-process-intervention": 240,
-    "task-selection-bias": 48
+    "evaluate-prior-research-effect": 377,
+    "test-prior-process-intervention": 470,
+    "task-selection-bias": 94
   },
   "family_falsified_or_reject": {
-    "test-prior-process-intervention": 34,
-    "evaluate-prior-research-effect": 36,
-    "task-selection-bias": 2
+    "test-prior-process-intervention": 46,
+    "evaluate-prior-research-effect": 44,
+    "task-selection-bias": 6
   },
   "family_realized_discrimination": {
-    "evaluate-prior-research-effect": 0.1865,
-    "test-prior-process-intervention": 0.1417,
-    "task-selection-bias": 0.0417
+    "evaluate-prior-research-effect": 0.1167,
+    "test-prior-process-intervention": 0.0979,
+    "task-selection-bias": 0.0638
   },
-  "worker_improve_count": 160,
-  "improve_to_concrete_propagation": "0/160",
+  "worker_improve_count": 215,
+  "improve_to_concrete_propagation": "0/215",
   "boundary_491_to_492": {
-    "result_491_mtime_ns": 1796579422685419440,
-    "task_492_mtime_ns": 1796579422773081178,
-    "delta_seconds": 0.087662,
+    "result_491_mtime_ns": 1798133769493422690,
+    "task_492_mtime_ns": 1798133769494422699,
+    "delta_seconds": 0.001,
     "just_in_time": true,
     "task_492_id": "task-492-test-prior-process-intervention-929707fe68",
     "task_492_family": "test-prior-process-intervention",

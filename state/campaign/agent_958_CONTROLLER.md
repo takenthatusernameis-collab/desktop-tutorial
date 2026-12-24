@@ -1,0 +1,7 @@
+AGENT_NUMBER: 958
+TASK_ID: task-958-test-prior-process-intervention-a7cee7bb52
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-24T17:48:49Z
