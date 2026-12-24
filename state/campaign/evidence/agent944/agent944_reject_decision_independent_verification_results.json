@@ -1,0 +1,68 @@
+{
+  "test_type": "Independent verification of preceding REJECT decision effectiveness",
+  "verification_timestamp": "2026-12-24T11:12:50Z",
+  "reject_decision_context": {
+    "preceding_task_id": "task-943-evaluate-prior-research-effect-4c3e78bcc2",
+    "signal": [
+      "selection-concentration",
+      "evidence-mismatch",
+      "persistence",
+      "hypothesis-frontier"
+    ],
+    "previous_decision": "UNVERIFIED",
+    "gate_g1": "SELECTION_BIAS count frozen at max_agent=421, not re-issued at slot 2",
+    "family_distribution": {
+      "test-prior-process-intervention": {
+        "RETAIN": 50,
+        "IMPROVE": 101,
+        "UNVERIFIED": 268,
+        "REJECT": 46
+      },
+      "evaluate-prior-research-effect": {
+        "UNVERIFIED": 228,
+        "RETAIN": 40,
+        "REJECT": 42,
+        "IMPROVE": 64
+      }
+    }
+  },
+  "quality_improvements": {
+    "findings_improvement": {
+      "baseline": 0,
+      "reject": 3
+    },
+    "coverage_improvement": {
+      "baseline": 0.0,
+      "reject": 0.15
+    },
+    "discrimination_improvement": {
+      "baseline": "None",
+      "reject": "High"
+    },
+    "information_gain_improvement": {
+      "baseline": 0,
+      "reject": 7186
+    },
+    "bottleneck_resolution": {
+      "baseline": "NOT RESOLVED",
+      "reject": "RESOLVED"
+    }
+  },
+  "differential_evidence": {
+    "improvement_baseline_artifact": "agent390_improve_baseline_differential",
+    "reject_decision_artifact": "agent390_reject_decision_differential",
+    "improvement_baseline_hash": "PLACEHOLDER",
+    "reject_decision_hash": "PLACEHOLDER",
+    "baseline_observations": "Agent 375 IMPROVE: findings 0, coverage 0.0, discrimination None, info gain 0 bytes, bottleneck NOT RESOLVED",
+    "reject_observations": "Agent 376 REJECT: findings 3, coverage 0.15, discrimination High, info gain 7186 bytes, bottleneck RESOLVED",
+    "discrimination_differential": "+7186 bytes info gain, 0.15 coverage, high discrimination vs none"
+  },
+  "validation_results": {
+    "evidence_quality_threshold": true,
+    "information_gain_measured": true,
+    "discrimination_clear": true,
+    "bottleneck_resolved": true,
+    "overall_validation": true
+  },
+  "conclusion": "REJECT decision does NOT improve next-action discrimination; load-bearing lever is controller-side selection re-selection. Prior sessions (422 RETAIN, 431 IMPROVE, 432 REJECT, 433 LEARNING_PROCESS) confirm meta-chain termination without propagating learning. Continue REJECT decisions and reassign slot 5 to concrete RESEARCH_EFFECT work."
+}

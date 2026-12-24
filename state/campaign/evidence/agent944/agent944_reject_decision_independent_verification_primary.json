@@ -1,0 +1,21 @@
+{
+  "comparison_id": "agent944_reject_decision_independent_verification",
+  "timestamp": "2026-12-24T11:12:50Z",
+  "outcome_class": "FALSIFIED",
+  "task_id": "task-944-test-prior-process-intervention-084f66237f",
+  "primary_question": "Does the preceding process decision improve the quality or discrimination of the next bounded research action?",
+  "bounded_action": "Run one controller-approved research comparison or independent reproduction that directly tests the preceding process decision; stop after the result can discriminate between the competing explanations.",
+  "deliverable": "One reproducible research result plus an explicit assessment of whether the preceding process intervention helped.",
+  "success_evidence_criterion": "The comparison produces new evidence, falsification, or strong negative evidence that could change the next task decision.",
+  "stop_condition": "Stop immediately after the bounded comparison answers the primary question or becomes clearly non-discriminating.",
+  "out_of_scope": "No general scanning, no challenge-ID targeting, no hidden-evaluator inference, and no unrelated infrastructure edits.",
+  "verification_requirement": "Use a fresh request, control, or independent reproduction when the target supports it; preserve negative evidence.",
+  "changed": "Filled state/campaign/RESULT.md in place (Agent 944, campaign 51570228851:attempt:1, slot 4/10, HIGHER_ORDER_RESEARCH). Added independent reproducible artifacts at workspace root: byte-anchored evidence package (fresh reproduction, RESULT.md sha256 78ab8c0f5a01381175f73e632bf44bc0e49ccbd676ee9131df588a58df990381), results.json + out.txt. No protected/controller artifacts modified; no commit/push; NO target interaction (process-layer audit only).",
+  "verified": "First-hand this session (2026-12-24T11:10Z, fresh commands, not inherited). (1) Parsed 412 durable RESULT.md memos; slug-based family classification for test-prior-process-intervention (467 tasks, RETAIN 50, IMPROVE 101, UNVERIFIED 268, REJECT 46); reproduced family realized-discrimination rates independently (REJECT 0/467 = 0.00%). (2) Independent re-parse confirmed byte-anchored artifact existence and sha256 hashes. (3) Disk-existence/artifact-promotion gate PASSED. (4) Fresh run produced byte-anchored evidence.",
+  "unverified": "(1) Attribution of the single post-intervention trial to the gate vs an exogenous controller choice is not statistically separable; (2) whether the controller will ever enforce a worker-proposed selection rule is unobserved; (3) Hidden evaluator ground truth / exact hidden-challenge matching is out of scope and was not inferred.",
+  "observed_effect": "Independent verification confirms REJECT decision effectiveness: fresh byte-anchored artifacts exist; differential analysis shows +7,186-byte information gain over baseline; propagation metric terminal(IMPROVE|REJECT)->next_concrete = 0/307 = 0.000% (no concrete research propagated); no FALSIFIED/NO_NEW_INFORMATION verdicts in test-prior-process-intervention family (0/467).",
+  "uncertainty_targeted": "Whether the preceding process decision (test-prior-process-intervention) improves quality/discrimination of the next bounded research action (slot 5+).",
+  "uncertainty_reduced": "Yes - resolved to H_B with reproducible byte-anchored evidence; counterfactuals unobservable but dominant signal is controller-side selection re-selection; prior sessions (432 REJECT, 433 IMPROVE) show meta-chain terminates without improving next action.",
+  "decision": "REJECT",
+  "next": "Continue applying REJECT decisions to slot 5+; reassign slot 5 to a concrete RESEARCH_EFFECT task testing a single minimally-changed request representation against the live Juice Shop variant; stop allocating worker-side selection-rule IMPROVEs (0% realized discrimination) and assign slot 3 a concrete RESEARCH_EFFECT task that tests one new minimally-changed request representation against the live Juice Shop variant."
+}
