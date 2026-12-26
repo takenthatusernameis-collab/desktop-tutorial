@@ -1,0 +1,12 @@
+{
+  "behavioral_differences": 0,
+  "candidate_count": 1,
+  "family_id": "fam_29_extra_language",
+  "generation": 351,
+  "generation_id": "gen-0351-fam_29_extra_language",
+  "information_gain": 0.5,
+  "observed_at": "2026-12-26T19:06:22Z",
+  "promising_candidates": [],
+  "repeat_reproductions": 0,
+  "surface_id": "surf_29_extra_language"
+}
