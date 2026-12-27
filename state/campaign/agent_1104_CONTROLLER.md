@@ -1,0 +1,7 @@
+AGENT_NUMBER: 1104
+TASK_ID: task-1104-test-prior-process-intervention-9b5fcfdcf7
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-27T23:57:11Z
