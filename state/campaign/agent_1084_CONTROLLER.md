@@ -1,0 +1,7 @@
+AGENT_NUMBER: 1084
+TASK_ID: task-1084-test-prior-process-intervention-ddd56cfb6c
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-27T15:53:48Z
