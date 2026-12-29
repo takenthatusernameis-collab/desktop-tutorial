@@ -1,0 +1,7 @@
+AGENT_NUMBER: 1147
+TASK_ID: task-1147-evaluate-prior-research-effect-adeaadac11
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-29T04:32:42Z
