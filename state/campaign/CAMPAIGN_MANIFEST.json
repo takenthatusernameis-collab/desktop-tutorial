@@ -1,8 +1,8 @@
 {
   "agent_count": 10,
   "allocation": "RESERVED",
-  "campaign_id": "52655919434:attempt:1",
-  "ending_agent_number": 1180,
+  "campaign_id": "52713509483:attempt:1",
+  "ending_agent_number": 1190,
   "schema_version": 1,
-  "starting_agent_number": 1171
+  "starting_agent_number": 1181
 }
