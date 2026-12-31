@@ -1,0 +1,7 @@
+AGENT_NUMBER: 1224
+TASK_ID: task-1224-test-prior-process-intervention-bf1efce94b
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-31T10:40:32Z
