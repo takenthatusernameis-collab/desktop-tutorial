@@ -1,0 +1,7 @@
+AGENT_NUMBER: 1238
+TASK_ID: task-1238-test-prior-process-intervention-db71e3dbff
+SESSION_ID: 
+STATUS: FAILED
+EXIT_CODE: 1
+RESULT_VALID: false
+OBSERVED_UTC: 2026-12-31T18:17:21Z

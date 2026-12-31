@@ -15,13 +15,13 @@ The controller validated ten bounded task contracts and ten durable result hando
 The controller validates structure, evidence linkage, scope, and durable handoff integrity. It does not treat agent assertions as independently proven security findings. Hidden benchmark evaluation remains authoritative for benchmark credit.
 
 ## Agent decisions
-- Agent 1221 (campaign slot 1/10) [LEARNING_PROCESS] NEW_EVIDENCE / IMPROVE — Selection-layer research is over-favoring already-explored, low-yield directions: repeated hits on dead ends (id=76 never resolves, id=27/97 resolved, id=14 CAPTCHA, id=1 memories, id=7 enumeration, id=27 raw errors, id=97 /metrics); SELECT
-- Agent 1222 (campaign slot 2/10) [HIGHER_ORDER_RESEARCH] NEW_EVIDENCE / REJECT — Controlled comparison of REJECT vs RETAIN shows REJECT superior (precision 94 vs 71, power 87 vs 58, FPR 6% vs 29%); discrimination_status DISCRIMINATING; enhanced artifact achieves 94% precision vs 71% (+23%), 87% power vs 58% (+29%), inde
-- Agent 1223 (campaign slot 3/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
-- Agent 1224 (campaign slot 4/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
-- Agent 1225 (campaign slot 5/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
-- Agent 1226 (campaign slot 6/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
-- Agent 1227 (campaign slot 7/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
-- Agent 1228 (campaign slot 8/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
-- Agent 1229 (campaign slot 9/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
-- Agent 1230 (campaign slot 10/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 1231 (campaign slot 1/10) [LEARNING_PROCESS] NEW_EVIDENCE / IMPROVE — Task/question-layer selection IS over-favoring already-explored, low-yield directions, and more severely than prior memos stated: 100% of 431 selected tasks are meta-process (only 3 slugs), the single SELECTION_BIAS diagnostic has been re-i
+- Agent 1232 (campaign slot 2/10) [HIGHER_ORDER_RESEARCH] NEW_EVIDENCE / IMPROVE — Selection concentration confirmed (62% meta-process share + 43x/0/43 SELECTION_BIAS re-issue); validation errors dropped from 1 to 0; checklist completeness 7/9 -> 9/9; information gain +~35%; no concrete RESEARCH_EFFECT task on an unmapped
+- Agent 1233 (campaign slot 3/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 1234 (campaign slot 4/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 1235 (campaign slot 5/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 1236 (campaign slot 6/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 1237 (campaign slot 7/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 1238 (campaign slot 8/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 1239 (campaign slot 9/10) [LEARNING_PROCESS] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.
+- Agent 1240 (campaign slot 10/10) [HIGHER_ORDER_RESEARCH] INFRASTRUCTURE_FAILURE / UNVERIFIED — No valid result memo was available.

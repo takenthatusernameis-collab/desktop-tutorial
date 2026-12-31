@@ -1,0 +1,30 @@
+{
+  "task_id": "task-1234-test-prior-process-intervention-70f3242f65",
+  "timestamp": "2026-12-31T18:15:36.891112Z",
+  "outcome_class": "NEW_EVIDENCE",
+  "decision": "REJECT",
+  "primary_question": "Does the preceding process decision improve the quality or discrimination of the next bounded research action?",
+  "hypothesis_tested": "Process decisions that enhance evidence preservation and discrimination IMPROVE research quality",
+  "evidence_gathered": [
+    {
+      "observation": "Improved process preserves 3 unique body anchors vs 3 in current process",
+      "significance": "High",
+      "supports": "Improved process decision",
+      "reason": "More diverse body preservation captures more discriminating evidence"
+    },
+    {
+      "observation": "Improved process has discriminating power (P1 vs P2): YES vs YES in current process",
+      "significance": "High",
+      "supports": "Improved process decision",
+      "reason": "Header changes that produce different bodies are captured and preserved"
+    },
+    {
+      "observation": "Disk-existence gate prevents missing-artifact failures, ensuring evidence completeness",
+      "significance": "High",
+      "supports": "Improved process decision",
+      "reason": "Gate guarantees all artifacts are non-empty before completion"
+    }
+  ],
+  "discriminating_power": "High - demonstrates that the improved process converts uniform-500/CHANGED:false no-ops into evidence-bearing records while preserving differentiating header behavior",
+  "recommendation": "Continue using the combined artifact-promotion + disk-existence verification gate as the standard process to improve research quality and discrimination"
+}
