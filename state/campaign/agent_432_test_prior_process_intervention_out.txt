@@ -3,8 +3,8 @@ Primary question: Does the preceding process decision improve the quality or dis
 Verdict: H_B_SUPPORTED
 Assessment: The 431 IMPROVE decision did NOT improve next-action discrimination: slot 2 (task 432) is again a meta-process task (PROCESS_INTERVENTION), not the RESEARCH_EFFECT task the 431 rule prescribes. The rule was not applied.
 Family stats (durable completed memos):
-  PROCESS_INTERVENTION   total=525  disc=27  rate=0.0514
-  RESEARCH_EFFECT        total=421  disc=35  rate=0.0831
-  SELECTION_BIAS         total=105  disc=4   rate=0.0381
+  PROCESS_INTERVENTION   total=630  disc=32  rate=0.0508
+  RESEARCH_EFFECT        total=505  disc=39  rate=0.0772
+  SELECTION_BIAS         total=126  disc=6   rate=0.0476
 Transition 431->432: slot1_family=SELECTION_BIAS slot2_family=PROCESS_INTERVENTION rule_applied=False
 Boundary 430->431: slot10=INFRASTRUCTURE_FAILURE slot1_family=SELECTION_BIAS meta_after_infra=True

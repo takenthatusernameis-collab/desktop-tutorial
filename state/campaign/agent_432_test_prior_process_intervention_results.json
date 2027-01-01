@@ -14,54 +14,54 @@
   "discriminator": "family(slot 2 task 432) == RESEARCH_EFFECT -> H_A; meta-process -> H_B",
   "family_stats": {
     "PROCESS_INTERVENTION": {
-      "discriminating": 27,
+      "discriminating": 32,
       "outcomes": {
-        "FALSIFIED": 24,
-        "INFRASTRUCTURE_FAILURE": 320,
-        "NEW_EVIDENCE": 177,
+        "FALSIFIED": 29,
+        "INFRASTRUCTURE_FAILURE": 415,
+        "NEW_EVIDENCE": 182,
         "NEW_HYPOTHESIS": 1,
         "NO_NEW_INFORMATION": 3
       },
-      "realized_discrimination_rate": 0.0514,
-      "total": 525
+      "realized_discrimination_rate": 0.0508,
+      "total": 630
     },
     "RESEARCH_EFFECT": {
-      "discriminating": 35,
+      "discriminating": 39,
       "outcomes": {
-        "FALSIFIED": 31,
-        "INFRASTRUCTURE_FAILURE": 274,
+        "FALSIFIED": 34,
+        "INFRASTRUCTURE_FAILURE": 354,
         "NEW_EVIDENCE": 112,
-        "NO_NEW_INFORMATION": 4
+        "NO_NEW_INFORMATION": 5
       },
-      "realized_discrimination_rate": 0.0831,
-      "total": 421
+      "realized_discrimination_rate": 0.0772,
+      "total": 505
     },
     "SELECTION_BIAS": {
-      "discriminating": 4,
+      "discriminating": 6,
       "outcomes": {
-        "FALSIFIED": 1,
-        "INFRASTRUCTURE_FAILURE": 40,
-        "NEW_EVIDENCE": 51,
-        "NEW_HYPOTHESIS": 10,
+        "FALSIFIED": 3,
+        "INFRASTRUCTURE_FAILURE": 49,
+        "NEW_EVIDENCE": 60,
+        "NEW_HYPOTHESIS": 11,
         "NO_NEW_INFORMATION": 3
       },
-      "realized_discrimination_rate": 0.0381,
-      "total": 105
+      "realized_discrimination_rate": 0.0476,
+      "total": 126
     }
   },
   "method": "independent re-parse of durable agent_*_TASK.json + agent_*_RESULT.md; no target interaction",
-  "n_result_memos_parsed": 1051,
-  "n_task_memos_parsed": 1052,
+  "n_result_memos_parsed": 1261,
+  "n_task_memos_parsed": 1262,
   "predeclared_hypotheses": {
     "H_A": "431 IMPROVE rule enforced -> slot 2 is RESEARCH_EFFECT (decision helped)",
     "H_B": "431 IMPROVE rule not enforced -> slot 2 is meta-process (decision did not help)"
   },
   "primary_question": "Does the preceding process decision improve the quality or discrimination of the next bounded research action?",
   "role_distribution": {
-    "HIGHER_ORDER_RESEARCH": 525,
-    "LEARNING_PROCESS": 526
+    "HIGHER_ORDER_RESEARCH": 630,
+    "LEARNING_PROCESS": 631
   },
-  "task_id": "task-1062-test-prior-process-intervention-1998bbcc4c",
+  "task_id": "task-1272-test-prior-process-intervention-47dc3d1db3",
   "transition_431_to_432": {
     "rule_applied": false,
     "rule_prescribes_slot2_family": "RESEARCH_EFFECT",
@@ -71,10 +71,10 @@
     "slot1_outcome_class": "NEW_EVIDENCE",
     "slot1_role": "LEARNING_PROCESS",
     "slot1_task_id": "task-431-task-selection-bias-4371405774",
-    "slot2_agent": 1062,
+    "slot2_agent": 1272,
     "slot2_family": "PROCESS_INTERVENTION",
     "slot2_role": "HIGHER_ORDER_RESEARCH",
-    "slot2_task_id": "task-1062-test-prior-process-intervention-1998bbcc4c"
+    "slot2_task_id": "task-1272-test-prior-process-intervention-47dc3d1db3"
   },
   "verdict": "H_B_SUPPORTED"
 }

@@ -1,30 +1,30 @@
 === FAMILY DISTRIBUTION (distinct task_id slugs) ===
-  PROCESS_INTERVENTION   245
-  RESEARCH_EFFECT        197
-  SELECTION_BIAS         49
+  PROCESS_INTERVENTION   630
+  RESEARCH_EFFECT        505
+  SELECTION_BIAS         126
   distinct slugs total: 3
 
 === TOP SLUGS ===
-   245  test-prior-process-intervention
-   197  evaluate-prior-research-effect
-    49  task-selection-bias
+   630  test-prior-process-intervention
+   505  evaluate-prior-research-effect
+   126  task-selection-bias
 
 === REALIZED DISCRIMINATION PER FAMILY ===
-  SELECTION_BIAS         n=  49 realized(FALS+NO_NEW)=  1 rate=0.020  detail={'FALSIFIED': 0, 'NO_NEW_INFORMATION': 1, 'NEW_EVIDENCE': 26, 'NEW_HYPOTHESIS': 0, 'INFRASTRUCTURE_FAILURE': 21, 'OTHER': 1}
-  PROCESS_INTERVENTION   n= 245 realized(FALS+NO_NEW)= 14 rate=0.057  detail={'FALSIFIED': 12, 'NO_NEW_INFORMATION': 2, 'NEW_EVIDENCE': 136, 'NEW_HYPOTHESIS': 0, 'INFRASTRUCTURE_FAILURE': 95, 'OTHER': 0}
-  RESEARCH_EFFECT        n= 197 realized(FALS+NO_NEW)= 27 rate=0.137  detail={'FALSIFIED': 24, 'NO_NEW_INFORMATION': 3, 'NEW_EVIDENCE': 89, 'NEW_HYPOTHESIS': 0, 'INFRASTRUCTURE_FAILURE': 81, 'OTHER': 0}
+  SELECTION_BIAS         n= 126 realized(FALS+NO_NEW)=  6 rate=0.048  detail={'FALSIFIED': 3, 'NO_NEW_INFORMATION': 3, 'NEW_EVIDENCE': 60, 'NEW_HYPOTHESIS': 11, 'INFRASTRUCTURE_FAILURE': 48, 'OTHER': 1}
+  PROCESS_INTERVENTION   n= 630 realized(FALS+NO_NEW)= 32 rate=0.051  detail={'FALSIFIED': 29, 'NO_NEW_INFORMATION': 3, 'NEW_EVIDENCE': 182, 'NEW_HYPOTHESIS': 1, 'INFRASTRUCTURE_FAILURE': 415, 'OTHER': 0}
+  RESEARCH_EFFECT        n= 505 realized(FALS+NO_NEW)= 39 rate=0.077  detail={'FALSIFIED': 34, 'NO_NEW_INFORMATION': 5, 'NEW_EVIDENCE': 112, 'NEW_HYPOTHESIS': 0, 'INFRASTRUCTURE_FAILURE': 354, 'OTHER': 0}
 
 === WORKER IMPROVE -> NEXT-SLOT PROPAGATION ===
-  IMPROVE decisions: 160
+  IMPROVE decisions: 236
   next slot CONCRETE: 0
   propagation rate: 0.0000
 
 === POINTER VALIDITY (last 8 slots) ===
-  agent 494: fam=PROCESS_INTERVENTION prev_dec=REJECT         ptr=valid_earlier
-  agent 495: fam=RESEARCH_EFFECT      prev_dec=RETAIN         ptr=valid_earlier
-  agent 496: fam=PROCESS_INTERVENTION prev_dec=UNVERIFIED     ptr=valid_earlier
-  agent 497: fam=RESEARCH_EFFECT      prev_dec=UNVERIFIED     ptr=valid_earlier
-  agent 498: fam=PROCESS_INTERVENTION prev_dec=UNVERIFIED     ptr=valid_earlier
-  agent 499: fam=RESEARCH_EFFECT      prev_dec=UNVERIFIED     ptr=valid_earlier
-  agent 500: fam=PROCESS_INTERVENTION prev_dec=UNVERIFIED     ptr=valid_earlier
-  agent 501: fam=SELECTION_BIAS       prev_dec=<blank>        ptr=blank
+  agent 1264: fam=PROCESS_INTERVENTION prev_dec=UNVERIFIED     ptr=valid_earlier
+  agent 1265: fam=RESEARCH_EFFECT      prev_dec=UNVERIFIED     ptr=valid_earlier
+  agent 1266: fam=PROCESS_INTERVENTION prev_dec=UNVERIFIED     ptr=valid_earlier
+  agent 1267: fam=RESEARCH_EFFECT      prev_dec=UNVERIFIED     ptr=valid_earlier
+  agent 1268: fam=PROCESS_INTERVENTION prev_dec=UNVERIFIED     ptr=valid_earlier
+  agent 1269: fam=RESEARCH_EFFECT      prev_dec=UNVERIFIED     ptr=valid_earlier
+  agent 1270: fam=PROCESS_INTERVENTION prev_dec=UNVERIFIED     ptr=valid_earlier
+  agent 1271: fam=SELECTION_BIAS       prev_dec=<blank>        ptr=blank
